@@ -86,3 +86,5 @@ const data = await lookupDataClient.upload({
 **lookupDataClient.uploadToTestPattern(config): Promise\<[ResourceTestPatternResponse](#resourcetestpatternresponse)>**
 
 Test parsing lookup data without storing the result in the Grail Resource Store.
+
+**Required scope:** storage:files:write

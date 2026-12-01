@@ -8,9 +8,6 @@ The `TimeframeSelector.Trigger` component is used to render the trigger that ope
 
 ```ts
 export declare type TimeframeSelectorTriggerProps = PropsWithChildren & StylingProps & DataTestId & AriaLabelingProps & BehaviorTrackingProps & {
-    /**
-     * The placeholder text displayed in the TimeframeSelector.Trigger.
-     */
     placeholder?: ReactNode;
 };
 ```
@@ -33,7 +30,6 @@ export declare type TimeframeSelectorDisplayValueProps = BehaviorTrackingProps &
 
 ```ts
 export declare type TimeframeSelectorCustomTriggerProps = AriaLabelingProps & StylingProps & DataTestId & BehaviorTrackingProps & {
-    /** Elements to be displayed in the CustomTrigger. */
     children: ReactNode | undefined | ((customTriggerProps: {
         displayValue: ReactNode;
         isInvalid: boolean;

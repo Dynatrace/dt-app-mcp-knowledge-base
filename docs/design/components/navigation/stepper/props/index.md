@@ -1,0 +1,1 @@
+Use the `Stepper` component for a multistep flow in a fixed order, such as a creation wizard. It gives users an overview of all steps and guides them through the steps one by one. Create it with `createStepper`.

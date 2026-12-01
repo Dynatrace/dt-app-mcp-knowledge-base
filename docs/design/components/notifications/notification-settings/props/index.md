@@ -4,9 +4,6 @@ NotificationSettings component
 
 ```ts
 export declare type NotificationSettingsProps = StylingProps & DataTestId & MaskingProps & DOMProps & AriaLabelingProps & BehaviorTrackingProps & NotificationSettingsConfig & {
-    /**
-     * Either a ReactNode or a render function that gets passed certain values
-     * from the currently configured notification */
     children?: (({ disabled, headingText, infoText, hasReadPermission, hasWritePermission, }: {
         disabled: boolean;
         headingText: string;
@@ -41,7 +38,6 @@ export declare type NotificationSettingsConfig = NotificationSettingsEventNotifi
 
 ```ts
 export declare type UseNotificationSettingsMenuItemProps = Pick<NotificationSettingsProps, 'type' | 'config'> & {
-    /** Either a ReactNode or a render function that gets passed certain values from the currenlty configured notification */
     content?: (({ disabled, headingText, infoText, hasReadPermission, hasWritePermission, }: {
         disabled: boolean;
         headingText: string;

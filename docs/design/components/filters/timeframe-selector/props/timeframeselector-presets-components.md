@@ -16,6 +16,6 @@ The `TimeframeSelector.PresetItem` component is used to render a preset item to 
 
 **`TimeframeSelectorPresetItemProps`**
 
-| Prop               | Type                                                                                          | Default | Description                        |
-| ------------------ | --------------------------------------------------------------------------------------------- | ------- | ---------------------------------- |
-| `value` (required) | `{ /** Start of the time frame. */ from: string; /** End of the time frame. */ to: string; }` |         | The value of the timeframe preset. |
+| Prop               | Type                            | Default | Description                        |
+| ------------------ | ------------------------------- | ------- | ---------------------------------- |
+| `value` (required) | `{ from: string; to: string; }` |         | The value of the timeframe preset. |

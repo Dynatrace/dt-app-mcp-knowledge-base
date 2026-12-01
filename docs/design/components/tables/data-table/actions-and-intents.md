@@ -1387,6 +1387,7 @@ const SortAccessor = () => {
         header: 'Host',
         accessor: 'host',
         id: 'host',
+        // Not memoized: this cell is cheap, so React.memo would cost more than it saves.
         cell: ({ value }) => (
           <DataTable.DefaultCell>
             {value.prefix + value.name}
@@ -1477,6 +1478,7 @@ const columns: DataTableColumnDef<DataEntry>[] = [
     sortType: 'text',
     sortAccessor: (row: DataEntry) => row.host.name, // Pass just host.name for builtin text sorting
     accessor: 'host',
+    // Not memoized: this cell is cheap, so React.memo would cost more than it saves.
     cell: ({ value }: { value: DataEntry['host'] }) => {
       return (
         <DataTable.DefaultCell>

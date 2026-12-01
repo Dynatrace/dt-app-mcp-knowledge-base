@@ -1,6 +1,6 @@
 ## Demo
 
-Use the `phase` prop to control the shown release phase. The component renders a condensed `Chip` with a preconfigured color and label.
+Use the `phase` prop to control the shown release phase. The component renders a condensed `Chip` with a preconfigured color and label. The component doesn't add any margin or spacing around itself. When you place it next to a feature, leave a `Spacings.Size4` gap.
 
 **Basic**
 
@@ -34,4 +34,4 @@ const Basic = () => {
 
 > **Note**
 >
-> If you need to indicate the release phase of an entire app, use the `releasePhase` prop on the [AppHeader.Logo](https://public-developer.central.internal.dynatrace.com/design/components/layouts/AppHeader.md#indicate-release-phase-of-app) instead.
+> To indicate the release phase of an entire app, use the `releasePhase` prop on the [AppHeader.Logo](https://public-developer.central.internal.dynatrace.com/design/components/layouts/AppHeader.md#indicate-release-phase-of-app) instead.

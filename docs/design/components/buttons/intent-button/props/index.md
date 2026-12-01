@@ -4,11 +4,6 @@ The `IntentButton` is a dedicated component for sending [intents](https://public
 
 ```ts
 export declare type IntentButtonProps = Exclude<IntentProps, 'onSelect' | 'icon'> & Pick<ButtonOwnProps, 'onClick' | 'color' | 'variant' | 'width' | 'aria-disabled' | 'textAlign' | 'size' | 'disabled'> & BehaviorTrackingProps & {
-    /**
-     * Enable the three dot menu for additional intents.
-     * This menu includes a fallback "Open with..." entry for cases where specific intents are unavailable.
-     * @defaultValue true
-     */
     showMenu?: boolean;
 };
 ```

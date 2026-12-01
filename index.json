@@ -3,7 +3,7 @@
   "chunks": [
     {
       "name": "What's New",
-      "description": "Heavy DataTables now scroll as smoothly as light ones (2026-11-13): Strato 3.18 makes DataTable scrolling smooth for heavy tables. Dropped frames fell from 78% to 3% on a demanding tracing table, and…",
+      "description": "Add connection management to your app (2026-11-30): Let users connect your app to Slack, Jira, or ServiceNow with named connections that they create once and reuse across all their workflows.; Heavy…",
       "path": "docs/blog/index.md"
     },
     {
@@ -25,6 +25,31 @@
       "name": "Two guides for faster apps: lazy loading and SWR: Why both matter",
       "description": "The two techniques map neatly onto Core Web Vitals: lazy loading reduces the JavaScript the browser parses before first render, which helps LCP; while SWR removes loading states from repeat…",
       "path": "docs/blog/app-performance-guides/why-both-matter.md"
+    },
+    {
+      "name": "Add connection management to your app",
+      "description": "Say your app sends alerts to Slack or creates tickets in Jira. Every user has to give it access to their own account. @dynatrace/connectors-management is a new package that takes care of this, so you…",
+      "path": "docs/blog/connectors-management-package/index.md"
+    },
+    {
+      "name": "Add connection management to your app: Set up once, reuse everywhere",
+      "description": "Users create a named connection, such as \"Production Slack workspace\", once. The connection stores the credentials. Your app and workflow actions reference it by name, so one connection works across…",
+      "path": "docs/blog/connectors-management-package/set-up-once-reuse-everywhere.md"
+    },
+    {
+      "name": "Add connection management to your app: What you get",
+      "description": "Connection form support. Build your service-specific form; the package provides a secret field and an intent wrapper that handles credential storage and form lifecycle.; A connections overview. Add a…",
+      "path": "docs/blog/connectors-management-package/what-you-get.md"
+    },
+    {
+      "name": "Add connection management to your app: See it in action",
+      "description": "Here's an example app that uses connection management. Users start from the connections overview and add a connection with a form. The form's Share access tab lets them share the connection with…",
+      "path": "docs/blog/connectors-management-package/see-it-in-action.md"
+    },
+    {
+      "name": "Add connection management to your app: Learn more",
+      "description": "Ready to try it? The Add connection management to your app guide walks you through the setup, step by step, from the connection schema to the workflow action.",
+      "path": "docs/blog/connectors-management-package/learn-more.md"
     },
     {
       "name": "Set custom browser-tab titles for your apps",
@@ -897,9 +922,24 @@
       "path": "docs/changelogs/design-system/index.md"
     },
     {
+      "name": "Components changelog: 3.19.0 (2026-11-26) {#3190}",
+      "description": "Agentic upgrade instructions",
+      "path": "docs/changelogs/design-system/components-changelog/3-19-0-2026-11-26-3190.md"
+    },
+    {
+      "name": "Components changelog: 3.18.1 (2026-11-23) {#3181}",
+      "description": "Updates; SegmentSelector",
+      "path": "docs/changelogs/design-system/components-changelog/3-18-1-2026-11-23-3181.md"
+    },
+    {
       "name": "Components changelog: 3.18.0 (2026-11-12) {#3180}",
-      "description": "Dependency updates; Updates; General; Buttons; Charts; Editors; Filters; Forms; AiResponse; AnnotationsChart; AppHeader; Chip; CodeEditor; Combobox; DataTable; DateTimePicker; DQLEditor…",
+      "description": "Agentic upgrade instructions",
       "path": "docs/changelogs/design-system/components-changelog/3-18-0-2026-11-12-3180.md"
+    },
+    {
+      "name": "Components changelog: 3.17.3 (2026-11-23) {#3173}",
+      "description": "Updates; SegmentSelector",
+      "path": "docs/changelogs/design-system/components-changelog/3-17-3-2026-11-23-3173.md"
     },
     {
       "name": "Components changelog: 3.17.2 (2026-11-04) {#3172}",
@@ -915,6 +955,11 @@
       "name": "Components changelog: 3.17.0 (2026-10-29) {#3170}",
       "description": "Agentic upgrade instructions",
       "path": "docs/changelogs/design-system/components-changelog/3-17-0-2026-10-29-3170.md"
+    },
+    {
+      "name": "Components changelog: 3.16.5 (2026-11-23) {#3165}",
+      "description": "Updates; SegmentSelector",
+      "path": "docs/changelogs/design-system/components-changelog/3-16-5-2026-11-23-3165.md"
     },
     {
       "name": "Components changelog: 3.16.4 (2026-11-04) {#3164}",
@@ -935,6 +980,11 @@
       "name": "Components changelog: 3.16.0 (2026-10-16) {#3160}",
       "description": "Agentic upgrade instructions",
       "path": "docs/changelogs/design-system/components-changelog/3-16-0-2026-10-16-3160.md"
+    },
+    {
+      "name": "Components changelog: 3.15.7 (2026-11-23) {#3157}",
+      "description": "Updates; SegmentSelector",
+      "path": "docs/changelogs/design-system/components-changelog/3-15-7-2026-11-23-3157.md"
     },
     {
       "name": "Components changelog: 3.15.6 (2026-11-04) {#3156}",
@@ -1650,6 +1700,56 @@
       "name": "Agentic upgrade guide for 3.17.0: Automated migrations",
       "description": "Run the automated migration tool first to apply all available codemods for this release",
       "path": "docs/changelogs/design-system/components-changelog/agentic-update/3-17-0/automated-migrations.md"
+    },
+    {
+      "name": "Agentic upgrade guide for 3.17.0: Modes",
+      "description": "Assume unattended mode unless the consumer is clearly present in the session.",
+      "path": "docs/changelogs/design-system/components-changelog/agentic-update/3-17-0/modes.md"
+    },
+    {
+      "name": "Agentic upgrade guide for 3.17.0: Opt-in features in this release",
+      "description": "Non-interactive DataTable rows; Size limit for automatic EmptyState; EmptyState presets",
+      "path": "docs/changelogs/design-system/components-changelog/agentic-update/3-17-0/opt-in-features-in-this-release.md"
+    },
+    {
+      "name": "Agentic upgrade guide for 3.18.0",
+      "description": "This file contains structured instructions for AI assistants helping consumers upgrade to this version of the package.",
+      "path": "docs/changelogs/design-system/components-changelog/agentic-update/3-18-0/index.md"
+    },
+    {
+      "name": "Agentic upgrade guide for 3.18.0: Automated migrations",
+      "description": "Run the automated migration tool first to apply all available codemods for this release",
+      "path": "docs/changelogs/design-system/components-changelog/agentic-update/3-18-0/automated-migrations.md"
+    },
+    {
+      "name": "Agentic upgrade guide for 3.18.0: Modes",
+      "description": "Assume unattended mode unless the consumer is clearly present in the session.",
+      "path": "docs/changelogs/design-system/components-changelog/agentic-update/3-18-0/modes.md"
+    },
+    {
+      "name": "Agentic upgrade guide for 3.18.0: Opt-in features in this release",
+      "description": "Actions menu for CodeEditor and DQLEditor; SecretInput for write-only secrets",
+      "path": "docs/changelogs/design-system/components-changelog/agentic-update/3-18-0/opt-in-features-in-this-release.md"
+    },
+    {
+      "name": "Agentic upgrade guide for 3.19.0",
+      "description": "This file contains structured instructions for AI assistants helping consumers upgrade to this version of the package.",
+      "path": "docs/changelogs/design-system/components-changelog/agentic-update/3-19-0/index.md"
+    },
+    {
+      "name": "Agentic upgrade guide for 3.19.0: Automated migrations",
+      "description": "Run the automated migration tool first to apply all available codemods for this release",
+      "path": "docs/changelogs/design-system/components-changelog/agentic-update/3-19-0/automated-migrations.md"
+    },
+    {
+      "name": "Agentic upgrade guide for 3.19.0: Modes",
+      "description": "Assume unattended mode unless the consumer is clearly present in the session.",
+      "path": "docs/changelogs/design-system/components-changelog/agentic-update/3-19-0/modes.md"
+    },
+    {
+      "name": "Agentic upgrade guide for 3.19.0: Opt-in features in this release",
+      "description": "Icon visual for EmptyState; validationMode for form controls",
+      "path": "docs/changelogs/design-system/components-changelog/agentic-update/3-19-0/opt-in-features-in-this-release.md"
     },
     {
       "name": "Components preview changelog",
@@ -3197,6 +3297,11 @@
       "path": "docs/changelogs/design-system/design-tokens-changelog/0-12-0-2023-04-11-0120.md"
     },
     {
+      "name": "Geo changelog: 4.2.0 (2026-11-26) {#420}",
+      "description": "Dependency updates; Updates; MapView",
+      "path": "docs/changelogs/design-system/geo-changelog/4-2-0-2026-11-26-420.md"
+    },
+    {
       "name": "Geo changelog: 4.1.1 (2026-11-23) {#411}",
       "description": "Dependency updates",
       "path": "docs/changelogs/design-system/geo-changelog/4-1-1-2026-11-23-411.md"
@@ -3205,6 +3310,11 @@
       "name": "Geo changelog: 4.1.0 (2026-11-12) {#410}",
       "description": "Dependency updates; Updates; ChoroplethLayer; MapView",
       "path": "docs/changelogs/design-system/geo-changelog/4-1-0-2026-11-12-410.md"
+    },
+    {
+      "name": "Geo changelog: 4.0.3 (2026-11-23) {#403}",
+      "description": "Dependency updates",
+      "path": "docs/changelogs/design-system/geo-changelog/4-0-3-2026-11-23-403.md"
     },
     {
       "name": "Geo changelog: 4.0.2 (2026-11-04) {#402}",
@@ -3220,6 +3330,11 @@
       "name": "Geo changelog: 4.0.0 (2026-10-29) {#400}",
       "description": "Agentic upgrade instructions",
       "path": "docs/changelogs/design-system/geo-changelog/4-0-0-2026-10-29-400.md"
+    },
+    {
+      "name": "Geo changelog: 3.16.5 (2026-11-23) {#3165}",
+      "description": "Dependency updates",
+      "path": "docs/changelogs/design-system/geo-changelog/3-16-5-2026-11-23-3165.md"
     },
     {
       "name": "Geo changelog: 3.16.4 (2026-11-04) {#3164}",
@@ -3240,6 +3355,11 @@
       "name": "Geo changelog: 3.16.0 (2026-10-16) {#3160}",
       "description": "Dependency updates",
       "path": "docs/changelogs/design-system/geo-changelog/3-16-0-2026-10-16-3160.md"
+    },
+    {
+      "name": "Geo changelog: 3.15.7 (2026-11-23) {#3157}",
+      "description": "Dependency updates",
+      "path": "docs/changelogs/design-system/geo-changelog/3-15-7-2026-11-23-3157.md"
     },
     {
       "name": "Geo changelog: 3.15.6 (2026-11-04) {#3156}",
@@ -9907,9 +10027,19 @@
       "path": "docs/design/components/buttons/button/a11y/icon-and-text.md"
     },
     {
+      "name": "Button - Behavior tracking",
+      "description": "Buttons let users trigger actions or events with a single click, or by pressing Enter or Space while the button has focus.",
+      "path": "docs/design/components/buttons/button/behavior-tracking/index.md"
+    },
+    {
       "name": "Button - changelog",
       "description": "Buttons let users trigger actions or events with a single click, or by pressing Enter or Space while the button has focus.",
       "path": "docs/design/components/buttons/button/changelog/index.md"
+    },
+    {
+      "name": "Button - changelog: 3.19.0 (2026-11-26) {#3190}",
+      "description": "Updates; Forms",
+      "path": "docs/design/components/buttons/button/changelog/3-19-0-2026-11-26-3190.md"
     },
     {
       "name": "Button - changelog: 3.8.0 (2026-07-01) {#380}",
@@ -10077,6 +10207,11 @@
       "path": "docs/design/components/buttons/inline-button/a11y/color-contrast.md"
     },
     {
+      "name": "InlineButton - Behavior tracking",
+      "description": "InlineButton is an inline, text-flowing action trigger. It flows with surrounding text, wraps naturally across line breaks, and supports color, loading, and disabled/aria-disabled states. Use the as…",
+      "path": "docs/design/components/buttons/inline-button/behavior-tracking/index.md"
+    },
+    {
       "name": "InlineButton - changelog",
       "description": "InlineButton is an inline, text-flowing action trigger. It flows with surrounding text, wraps naturally across line breaks, and supports color, loading, and disabled/aria-disabled states. Use the as…",
       "path": "docs/design/components/buttons/inline-button/changelog/index.md"
@@ -10180,6 +10315,11 @@
       "name": "IntentButton - Accessibility: Accessible names and roles",
       "description": "IntentButton is designed with a prefix icon and room for a text label.",
       "path": "docs/design/components/buttons/intent-button/a11y/accessible-names-and-roles.md"
+    },
+    {
+      "name": "IntentButton - Behavior tracking",
+      "description": "The IntentButton is a dedicated component for sending intents. The IntentButton only works within the AppShell context.",
+      "path": "docs/design/components/buttons/intent-button/behavior-tracking/index.md"
     },
     {
       "name": "IntentButton - changelog",
@@ -10322,6 +10462,11 @@
       "path": "docs/design/components/buttons/notify-button/a11y/state-announcements.md"
     },
     {
+      "name": "NotifyButton - Behavior tracking",
+      "description": "The NotifyButton lets users turn notifications about resource updates on or off. Common use cases include notifications about updates to saved filters, workflows, or entities. Users will be notified…",
+      "path": "docs/design/components/buttons/notify-button/behavior-tracking/index.md"
+    },
+    {
       "name": "NotifyButton - changelog",
       "description": "The NotifyButton lets users turn notifications about resource updates on or off. Common use cases include notifications about updates to saved filters, workflows, or entities. Users will be notified…",
       "path": "docs/design/components/buttons/notify-button/changelog/index.md"
@@ -10395,6 +10540,11 @@
       "name": "RunQueryButton - Overview: Demo",
       "description": "Use the queryState prop to transition between the button's four query states: idle, running, success, and error.",
       "path": "docs/design/components/buttons/run-query-button/demo.md"
+    },
+    {
+      "name": "RunQueryButton - Behavior tracking",
+      "description": "This button component is used for running queries. It supports four query states: idle, loading, success, and error.",
+      "path": "docs/design/components/buttons/run-query-button/behavior-tracking/index.md"
     },
     {
       "name": "RunQueryButton - changelog",
@@ -10515,6 +10665,11 @@
       "name": "Accordion - Accessibility: State announcements",
       "description": "Accordion handles state announcements out of the box: aria-expanded=\"true\" when expanded; aria-expanded=\"false\" when collapsed.",
       "path": "docs/design/components/content/accordion/a11y/state-announcements.md"
+    },
+    {
+      "name": "Accordion - Behavior tracking",
+      "description": "Use the Accordion to progressively disclose grouped content, letting users reveal and hide sections to reduce page length and focus on what matters.",
+      "path": "docs/design/components/content/accordion/behavior-tracking/index.md"
     },
     {
       "name": "Accordion - changelog",
@@ -10647,6 +10802,11 @@
       "path": "docs/design/components/content/ai-loading-indicator/a11y/motion-and-animation.md"
     },
     {
+      "name": "AiLoadingIndicator - Behavior tracking",
+      "description": "Use the AiLoadingIndicator component to indicate that AI-generated content is being loaded.",
+      "path": "docs/design/components/content/ai-loading-indicator/behavior-tracking/index.md"
+    },
+    {
       "name": "AiLoadingIndicator - changelog",
       "description": "Use the AiLoadingIndicator component to indicate that AI-generated content is being loaded.",
       "path": "docs/design/components/content/ai-loading-indicator/changelog/index.md"
@@ -10705,6 +10865,11 @@
       "name": "AiResponse - Overview: Platform links",
       "description": "Links to intents, apps, and documents in the current environment open inside the platform, in the same tab. These are the links that getIntentLink, getAppLink, and getDocumentLink create. For details…",
       "path": "docs/design/components/content/ai-response/platform-links.md"
+    },
+    {
+      "name": "AiResponse - Behavior tracking",
+      "description": "Use the AiResponse component to animate AI-generated content.",
+      "path": "docs/design/components/content/ai-response/behavior-tracking/index.md"
     },
     {
       "name": "AiResponse - changelog",
@@ -10770,6 +10935,11 @@
       "name": "Avatar - Overview: Make Avatar clickable",
       "description": "You can use the small size of the Avatar inside the Button.Prefix slot of the Button component to make it clickable. Additional text can be displayed in the Button.Label slot. If you can't use a…",
       "path": "docs/design/components/content/avatar/make-avatar-clickable.md"
+    },
+    {
+      "name": "Avatar - Behavior tracking",
+      "description": "Use the Avatar to display a visual representation of a user, showing their profile picture, initials, or a placeholder icon.",
+      "path": "docs/design/components/content/avatar/behavior-tracking/index.md"
     },
     {
       "name": "Avatar - changelog",
@@ -10865,6 +11035,11 @@
       "name": "AvatarGroup - Accessibility: State announcements",
       "description": "AvatarGroup handles state announcements out of the box: aria-expanded=\"true\" when open; aria-expanded=\"false\" when closed.",
       "path": "docs/design/components/content/avatar-group/a11y/state-announcements.md"
+    },
+    {
+      "name": "AvatarGroup - Behavior tracking",
+      "description": "The Avatar component can be used as a visual representation of multiple users.",
+      "path": "docs/design/components/content/avatar-group/behavior-tracking/index.md"
     },
     {
       "name": "AvatarGroup - changelog",
@@ -10967,9 +11142,14 @@
       "path": "docs/design/components/content/chip/disable-chip.md"
     },
     {
-      "name": "Chip - Overview: Polymorph chip",
-      "description": "The Chip can be polymorphed to a different component, which could be interactive. So the whole content added inside the Chip other than the Chip.DeleteButton is then polymorphed to the specified…",
-      "path": "docs/design/components/content/chip/polymorph-chip.md"
+      "name": "Chip - Overview: Make chip interactive",
+      "description": "To make a Chip interactive, polymorph it into an interactive component such as Button with the as property. The polymorphed component wraps all of the chip's content except Chip.DeleteButton. The…",
+      "path": "docs/design/components/content/chip/make-chip-interactive.md"
+    },
+    {
+      "name": "Chip - Behavior tracking",
+      "description": "Use the Chip to display compact labels that communicate the status, category, or condition of an item using semantic color and emphasis.",
+      "path": "docs/design/components/content/chip/behavior-tracking/index.md"
     },
     {
       "name": "Chip - changelog",
@@ -11122,6 +11302,11 @@
       "path": "docs/design/components/content/chip-group/a11y/state-announcements.md"
     },
     {
+      "name": "ChipGroup - Behavior tracking",
+      "description": "Use the ChipGroup to group multiple Chip components in an expandable container.",
+      "path": "docs/design/components/content/chip-group/behavior-tracking/index.md"
+    },
+    {
       "name": "ChipGroup - changelog",
       "description": "Use the ChipGroup to group multiple Chip components in an expandable container.",
       "path": "docs/design/components/content/chip-group/changelog/index.md"
@@ -11232,6 +11417,11 @@
       "path": "docs/design/components/content/code-snippet/change-size.md"
     },
     {
+      "name": "CodeSnippet - Behavior tracking",
+      "description": "Use the CodeSnippet to display a code block in a read-only context. By default, the code is formatted but not highlighted.",
+      "path": "docs/design/components/content/code-snippet/behavior-tracking/index.md"
+    },
+    {
       "name": "CodeSnippet - changelog",
       "description": "Use the CodeSnippet to display a code block in a read-only context. By default, the code is formatted but not highlighted.",
       "path": "docs/design/components/content/code-snippet/changelog/index.md"
@@ -11317,9 +11507,9 @@
       "path": "docs/design/components/content/empty-state/presets.md"
     },
     {
-      "name": "EmptyState - Overview: Visual presets",
-      "description": "Use VisualPreset within the Visual slot to use predefined illustrations. Different combinations are possible based on the context and type props.",
-      "path": "docs/design/components/content/empty-state/visual-presets.md"
+      "name": "EmptyState - Overview: Add visuals",
+      "description": "Use the Visual slot to add an illustration or an icon. Use just one EmptyState.Visual slot per EmptyState. Combining multiple visuals isn't supported. Place either EmptyState.VisualIcon or…",
+      "path": "docs/design/components/content/empty-state/add-visuals.md"
     },
     {
       "name": "EmptyState - Overview: Size",
@@ -11327,29 +11517,19 @@
       "path": "docs/design/components/content/empty-state/size.md"
     },
     {
-      "name": "EmptyState - Overview: Small",
-      "description": "SizeSmall",
-      "path": "docs/design/components/content/empty-state/small.md"
-    },
-    {
-      "name": "EmptyState - Overview: Default",
-      "description": "SizeDefault",
-      "path": "docs/design/components/content/empty-state/default.md"
-    },
-    {
-      "name": "EmptyState - Overview: Large",
-      "description": "With size=\"large\", the visual is placed next to the content. When the parent container is narrower than 704 px, the visual is stacked above the content instead.",
-      "path": "docs/design/components/content/empty-state/large.md"
-    },
-    {
-      "name": "EmptyState - Overview: Auto",
-      "description": "With size=\"auto\", the empty state adapts its size to the width of its parent container.",
-      "path": "docs/design/components/content/empty-state/auto.md"
+      "name": "EmptyState - Behavior tracking",
+      "description": "Use the EmptyState to communicate that no data is available for a section or view and guide users toward resolving the situation with a clear title, description, and actions.",
+      "path": "docs/design/components/content/empty-state/behavior-tracking/index.md"
     },
     {
       "name": "EmptyState - changelog",
       "description": "Use the EmptyState to communicate that no data is available for a section or view and guide users toward resolving the situation with a clear title, description, and actions.",
       "path": "docs/design/components/content/empty-state/changelog/index.md"
+    },
+    {
+      "name": "EmptyState - changelog: 3.19.0 (2026-11-26) {#3190}",
+      "description": "Updates",
+      "path": "docs/design/components/content/empty-state/changelog/3-19-0-2026-11-26-3190.md"
     },
     {
       "name": "EmptyState - changelog: 3.17.0 (2026-10-29) {#3170}",
@@ -11370,6 +11550,11 @@
       "name": "EmptyState - Properties",
       "description": "Use the EmptyState to communicate that no data is available for a section or view and guide users toward resolving the situation with a clear title, description, and actions.",
       "path": "docs/design/components/content/empty-state/props/index.md"
+    },
+    {
+      "name": "EmptyState - Properties: EmptyState.VisualIcon",
+      "description": "Use the EmptyState to communicate that no data is available for a section or view and guide users toward resolving the situation with a clear title, description, and actions.",
+      "path": "docs/design/components/content/empty-state/props/emptystate-visualicon.md"
     },
     {
       "name": "EmptyState - Properties: EmptyState.VisualPreset",
@@ -11462,6 +11647,11 @@
       "path": "docs/design/components/content/expandable-text/a11y/state-announcements.md"
     },
     {
+      "name": "ExpandableText - Behavior tracking",
+      "description": "The ExpandableText component provides expand and collapse functionality for inline text.",
+      "path": "docs/design/components/content/expandable-text/behavior-tracking/index.md"
+    },
+    {
       "name": "ExpandableText - changelog",
       "description": "The ExpandableText component provides expand and collapse functionality for inline text.",
       "path": "docs/design/components/content/expandable-text/changelog/index.md"
@@ -11545,6 +11735,11 @@
       "name": "FeatureHighlight - Overview: Add aria-label",
       "description": "By default, the FeatureHighlight is already correctly labeled with aria-labelledby pointing to the title and aria-describedby pointing to the provided content. Only if both title and content are not…",
       "path": "docs/design/components/content/feature-highlight/add-aria-label.md"
+    },
+    {
+      "name": "FeatureHighlight - Behavior tracking",
+      "description": "Use the FeatureHighlight to introduce new features to users or guide new users through key functionality, positioned next to the relevant interface element.",
+      "path": "docs/design/components/content/feature-highlight/behavior-tracking/index.md"
     },
     {
       "name": "FeatureHighlight - changelog",
@@ -11655,6 +11850,11 @@
       "name": "HealthIndicator - Overview: Usage of aria props",
       "description": "Add the aria-label prop to the component if it's used without a label.",
       "path": "docs/design/components/content/health-indicator/usage-of-aria-props.md"
+    },
+    {
+      "name": "HealthIndicator - Behavior tracking",
+      "description": "Use the HealthIndicator to communicate the status of a system, process, or object using semantic color and visual shape or icon indicators.",
+      "path": "docs/design/components/content/health-indicator/behavior-tracking/index.md"
     },
     {
       "name": "HealthIndicator - changelog",
@@ -11772,6 +11972,11 @@
       "path": "docs/design/components/content/information-overlay/a11y/state-announcements.md"
     },
     {
+      "name": "InformationOverlay - Behavior tracking",
+      "description": "The InformationOverlay provides additional information via an overlay, the position of which can be adjusted. According to the type of information, the variant can be set. The trigger consists of an…",
+      "path": "docs/design/components/content/information-overlay/behavior-tracking/index.md"
+    },
+    {
       "name": "InformationOverlay - changelog",
       "description": "The InformationOverlay provides additional information via an overlay, the position of which can be adjusted. According to the type of information, the variant can be set. The trigger consists of an…",
       "path": "docs/design/components/content/information-overlay/changelog/index.md"
@@ -11850,6 +12055,11 @@
       "name": "KeyboardShortcut - Overview: Change variant",
       "description": "Use the variant prop to define if the component should be rendered using the default or minimal styling.",
       "path": "docs/design/components/content/keyboard-shortcut/change-variant.md"
+    },
+    {
+      "name": "KeyboardShortcut - Behavior tracking",
+      "description": "Use the KeyboardShortcut to display one or more keys that represent a keyboard shortcut for a specific action.",
+      "path": "docs/design/components/content/keyboard-shortcut/behavior-tracking/index.md"
     },
     {
       "name": "KeyboardShortcut - changelog",
@@ -11932,6 +12142,11 @@
       "path": "docs/design/components/content/keyboard-shortcut-tooltip/disable-keyboard-shortcut.md"
     },
     {
+      "name": "KeyboardShortcutTooltip - Behavior tracking",
+      "description": "Use the KeyboardShortcutTooltip component to display a keyboard shortcut inside a tooltip.",
+      "path": "docs/design/components/content/keyboard-shortcut-tooltip/behavior-tracking/index.md"
+    },
+    {
       "name": "KeyboardShortcutTooltip - changelog",
       "description": "Use the KeyboardShortcutTooltip component to display a keyboard shortcut inside a tooltip.",
       "path": "docs/design/components/content/keyboard-shortcut-tooltip/changelog/index.md"
@@ -11992,6 +12207,11 @@
       "path": "docs/design/components/content/markdown/customize-markdown-rendering.md"
     },
     {
+      "name": "Markdown - Behavior tracking",
+      "description": "The Markdown component is a read-only way to display content formatted in markdown-style.",
+      "path": "docs/design/components/content/markdown/behavior-tracking/index.md"
+    },
+    {
       "name": "Markdown - changelog",
       "description": "The Markdown component is a read-only way to display content formatted in markdown-style.",
       "path": "docs/design/components/content/markdown/changelog/index.md"
@@ -12045,6 +12265,11 @@
       "name": "MessageContainer - Overview: Make MessageContainer dismissible",
       "description": "Pass a callback function to the onDismiss prop of MessageContainer to display a close button that calls the provided callback when clicked. You can combine that with your own state to determine when…",
       "path": "docs/design/components/content/message-container/make-messagecontainer-dismissible.md"
+    },
+    {
+      "name": "MessageContainer - Behavior tracking",
+      "description": "Use the MessageContainer to communicate important contextual information related to the current section or page, such as conditions, statuses, feedback, or changes.",
+      "path": "docs/design/components/content/message-container/behavior-tracking/index.md"
     },
     {
       "name": "MessageContainer - changelog",
@@ -12160,6 +12385,11 @@
       "name": "Microguide - Overview: Add aria-label",
       "description": "By default, the Microguide is already correctly labeled with aria-labelledby pointing to the title and aria-describedby pointing to the provided content. Only if both title and content are not…",
       "path": "docs/design/components/content/microguide/add-aria-label.md"
+    },
+    {
+      "name": "Microguide - Behavior tracking",
+      "description": "Use the Microguide to guide users through features or functionality in small steps, supporting onboarding of new users and the introduction of new features.",
+      "path": "docs/design/components/content/microguide/behavior-tracking/index.md"
     },
     {
       "name": "Microguide - changelog",
@@ -12292,6 +12522,11 @@
       "path": "docs/design/components/content/progress-bar/accessibility.md"
     },
     {
+      "name": "ProgressBar - Behavior tracking",
+      "description": "Use the ProgressBar to indicate an ongoing saving or uploading process in a specific part of the page.",
+      "path": "docs/design/components/content/progress-bar/behavior-tracking/index.md"
+    },
+    {
       "name": "ProgressBar - changelog",
       "description": "Use the ProgressBar to indicate an ongoing saving or uploading process in a specific part of the page.",
       "path": "docs/design/components/content/progress-bar/changelog/index.md"
@@ -12407,6 +12642,11 @@
       "path": "docs/design/components/content/progress-circle/accessibility.md"
     },
     {
+      "name": "ProgressCircle - Behavior tracking",
+      "description": "Use the ProgressCircle to indicate an ongoing loading process in a specific part of the page.",
+      "path": "docs/design/components/content/progress-circle/behavior-tracking/index.md"
+    },
+    {
       "name": "ProgressCircle - changelog",
       "description": "Use the ProgressCircle to indicate an ongoing loading process in a specific part of the page.",
       "path": "docs/design/components/content/progress-circle/changelog/index.md"
@@ -12468,8 +12708,13 @@
     },
     {
       "name": "ReleasePhaseIndicator - Overview: Demo",
-      "description": "Use the phase prop to control the shown release phase. The component renders a condensed Chip with a preconfigured color and label.",
+      "description": "Use the phase prop to control the shown release phase. The component renders a condensed Chip with a preconfigured color and label. The component doesn't add any margin or spacing around itself. When…",
       "path": "docs/design/components/content/release-phase-indicator/demo.md"
+    },
+    {
+      "name": "ReleasePhaseIndicator - Behavior tracking",
+      "description": "Use the ReleasePhaseIndicator to communicate the release phase of a feature (Preview, New, Early Access, Deprecated).",
+      "path": "docs/design/components/content/release-phase-indicator/behavior-tracking/index.md"
     },
     {
       "name": "ReleasePhaseIndicator - changelog",
@@ -12490,6 +12735,41 @@
       "name": "ReleasePhaseIndicator - Properties",
       "description": "Use the ReleasePhaseIndicator to communicate the release phase of a feature (Preview, New, Early Access, Deprecated).",
       "path": "docs/design/components/content/release-phase-indicator/props/index.md"
+    },
+    {
+      "name": "ReleasePhaseIndicator - Usage",
+      "description": "Use the ReleasePhaseIndicator to communicate the release phase of a feature (Preview, New, Early Access, Deprecated).",
+      "path": "docs/design/components/content/release-phase-indicator/usage/index.md"
+    },
+    {
+      "name": "ReleasePhaseIndicator - Usage: When to use",
+      "description": "To show the release phase of a feature, so users can tell preview features from production-ready ones.; To give early adopters a smooth onboarding experience.",
+      "path": "docs/design/components/content/release-phase-indicator/usage/when-to-use.md"
+    },
+    {
+      "name": "ReleasePhaseIndicator - Usage: When not to use",
+      "description": "To indicate the release phase of an entire app. Use AppHeader.Logo instead.; For established, generally available (GA) apps and features.; For changes that don't affect the UI, such as when only…",
+      "path": "docs/design/components/content/release-phase-indicator/usage/when-not-to-use.md"
+    },
+    {
+      "name": "ReleasePhaseIndicator - Usage: Preview",
+      "description": "Use phase=\"preview\" for features you release to validate assumptions, gather feedback, and refine functionality before a broader release. Users should expect",
+      "path": "docs/design/components/content/release-phase-indicator/usage/preview.md"
+    },
+    {
+      "name": "ReleasePhaseIndicator - Usage: Early access",
+      "description": "For exceptional use cases only, when specific users are invited to try out an app or feature prior to general availability, use phase=\"early-access\".",
+      "path": "docs/design/components/content/release-phase-indicator/usage/early-access.md"
+    },
+    {
+      "name": "ReleasePhaseIndicator - Usage: General availability",
+      "description": "The general availability (GA) phase communicates stable, fully supported features available to all users. Users will expect the feature to be",
+      "path": "docs/design/components/content/release-phase-indicator/usage/general-availability.md"
+    },
+    {
+      "name": "ReleasePhaseIndicator - Usage: Deprecation",
+      "description": "Deprecation tells users that a feature or app is scheduled for removal, so they have time to adapt and keep trust in the product.",
+      "path": "docs/design/components/content/release-phase-indicator/usage/deprecation.md"
     },
     {
       "name": "Skeleton - Overview",
@@ -12515,6 +12795,11 @@
       "name": "Skeleton - Overview: Change variant",
       "description": "The Skeleton can be rendered in different variants using the variant prop.",
       "path": "docs/design/components/content/skeleton/change-variant.md"
+    },
+    {
+      "name": "Skeleton - Behavior tracking",
+      "description": "Use the Skeleton to represent a loading state when the app loads for the first time or most of the page is loading.",
+      "path": "docs/design/components/content/skeleton/behavior-tracking/index.md"
     },
     {
       "name": "Skeleton - changelog",
@@ -12575,6 +12860,11 @@
       "name": "SkeletonText - Overview: Set number of lines",
       "description": "To render a given amount of lines, you can utilize the lines prop.",
       "path": "docs/design/components/content/skeleton-text/set-number-of-lines.md"
+    },
+    {
+      "name": "SkeletonText - Behavior tracking",
+      "description": "Use the SkeletonText to represent loading text content with animated placeholder lines.",
+      "path": "docs/design/components/content/skeleton-text/behavior-tracking/index.md"
     },
     {
       "name": "SkeletonText - changelog",
@@ -12652,6 +12942,11 @@
       "path": "docs/design/components/content/terminology-overlay/a11y/state-announcements.md"
     },
     {
+      "name": "TerminologyOverlay - Behavior tracking",
+      "description": "Use the TerminologyOverlay component to define or explain unusual or technical terms in the UI.",
+      "path": "docs/design/components/content/terminology-overlay/behavior-tracking/index.md"
+    },
+    {
       "name": "TerminologyOverlay - changelog",
       "description": "Use the TerminologyOverlay component to define or explain unusual or technical terms in the UI.",
       "path": "docs/design/components/content/terminology-overlay/changelog/index.md"
@@ -12715,6 +13010,11 @@
       "name": "AppRoot - Overview: Demo",
       "description": "The AppRoot takes care of detecting the users preferred color scheme depending on the preferred theme you have set in your Dynatrace account. By default, we are using the preferred color scheme you…",
       "path": "docs/design/components/core/components/app-root/demo.md"
+    },
+    {
+      "name": "AppRoot - Behavior tracking",
+      "description": "In order to have all the providers in place for rendering overlays, applying global styles or internationalization, you need to wrap your app in the AppRoot. If you're using the dt-app to create your…",
+      "path": "docs/design/components/core/components/app-root/behavior-tracking/index.md"
     },
     {
       "name": "AppRoot - Properties",
@@ -13092,6 +13392,11 @@
       "path": "docs/design/components/editors/code-editor/control-state.md"
     },
     {
+      "name": "CodeEditor - Behavior tracking",
+      "description": "The CodeEditor provides a text input field that is specifically designed for editing code. It further offers properties to configure e.g. syntax highlighting, spell checks or line wrapping. Once the…",
+      "path": "docs/design/components/editors/code-editor/behavior-tracking/index.md"
+    },
+    {
       "name": "CodeEditor - changelog",
       "description": "The CodeEditor provides a text input field that is specifically designed for editing code. It further offers properties to configure e.g. syntax highlighting, spell checks or line wrapping. Once the…",
       "path": "docs/design/components/editors/code-editor/changelog/index.md"
@@ -13262,9 +13567,19 @@
       "path": "docs/design/components/editors/dql-editor/control-state.md"
     },
     {
+      "name": "DQLEditor - Behavior tracking",
+      "description": "The DQLEditor is specifically designed for editing DQL queries.",
+      "path": "docs/design/components/editors/dql-editor/behavior-tracking/index.md"
+    },
+    {
       "name": "DQLEditor - changelog",
       "description": "The DQLEditor is specifically designed for editing DQL queries.",
       "path": "docs/design/components/editors/dql-editor/changelog/index.md"
+    },
+    {
+      "name": "DQLEditor - changelog: 3.19.0 (2026-11-26) {#3190}",
+      "description": "Updates",
+      "path": "docs/design/components/editors/dql-editor/changelog/3-19-0-2026-11-26-3190.md"
     },
     {
       "name": "DQLEditor - changelog: 3.18.0 (2026-11-12) {#3180}",
@@ -13477,6 +13792,11 @@
       "path": "docs/design/components/filters/filter-bar/a11y/state-announcements.md"
     },
     {
+      "name": "FilterBar - Behavior tracking",
+      "description": "Use the FilterBar to let users filter datasets using one or more filter controls, such as text inputs, selects, and other form elements.",
+      "path": "docs/design/components/filters/filter-bar/behavior-tracking/index.md"
+    },
+    {
       "name": "FilterBar - changelog",
       "description": "Use the FilterBar to let users filter datasets using one or more filter controls, such as text inputs, selects, and other form elements.",
       "path": "docs/design/components/filters/filter-bar/changelog/index.md"
@@ -13542,6 +13862,11 @@
       "path": "docs/design/components/filters/filter-composition/changelog/index.md"
     },
     {
+      "name": "FilterComposition - changelog: 3.19.0 (2026-11-26) {#3190}",
+      "description": "Updates",
+      "path": "docs/design/components/filters/filter-composition/changelog/3-19-0-2026-11-26-3190.md"
+    },
+    {
       "name": "FilterComposition - changelog: 3.18.0 (2026-11-12) {#3180}",
       "description": "Updates",
       "path": "docs/design/components/filters/filter-composition/changelog/3-18-0-2026-11-12-3180.md"
@@ -13555,6 +13880,11 @@
       "name": "FilterComposition - changelog: 3.15.0 (2026-10-01) {#3150}",
       "description": "Updates",
       "path": "docs/design/components/filters/filter-composition/changelog/3-15-0-2026-10-01-3150.md"
+    },
+    {
+      "name": "FilterCompositionMenuGroup - Behavior tracking",
+      "description": "Renders one menu item per filter operation available for a key/value pair, inside any Menu — a table cell menu, a chart context menu, an app-header menu. Selecting an item adds the statement to a…",
+      "path": "docs/design/components/filters/filter-composition-menu-group/behavior-tracking/index.md"
     },
     {
       "name": "FilterField - Overview",
@@ -13722,9 +14052,19 @@
       "path": "docs/design/components/filters/filter-field/related.md"
     },
     {
+      "name": "FilterField - Behavior tracking",
+      "description": "FilterField is an advanced, text-based filtering component. It supports complex data filtering with intuitive filter field syntax and auto-suggestions.",
+      "path": "docs/design/components/filters/filter-field/behavior-tracking/index.md"
+    },
+    {
       "name": "FilterField - changelog",
       "description": "FilterField is an advanced, text-based filtering component. It supports complex data filtering with intuitive filter field syntax and auto-suggestions.",
       "path": "docs/design/components/filters/filter-field/changelog/index.md"
+    },
+    {
+      "name": "FilterField - changelog: 3.19.0 (2026-11-26) {#3190}",
+      "description": "Updates",
+      "path": "docs/design/components/filters/filter-field/changelog/3-19-0-2026-11-26-3190.md"
     },
     {
       "name": "FilterField - changelog: 3.18.0 (2026-11-12) {#3180}",
@@ -14037,14 +14377,39 @@
       "path": "docs/design/components/filters/segment-selector/a11y/state-announcements.md"
     },
     {
+      "name": "SegmentSelector - Behavior tracking",
+      "description": "Use the SegmentSelector as a top-level filter to narrow data by segment, setting the scope for any additional filters applied alongside it.",
+      "path": "docs/design/components/filters/segment-selector/behavior-tracking/index.md"
+    },
+    {
       "name": "SegmentSelector - changelog",
       "description": "Use the SegmentSelector as a top-level filter to narrow data by segment, setting the scope for any additional filters applied alongside it.",
       "path": "docs/design/components/filters/segment-selector/changelog/index.md"
     },
     {
+      "name": "SegmentSelector - changelog: 3.19.0 (2026-11-26) {#3190}",
+      "description": "Updates",
+      "path": "docs/design/components/filters/segment-selector/changelog/3-19-0-2026-11-26-3190.md"
+    },
+    {
+      "name": "SegmentSelector - changelog: 3.18.1 (2026-11-23) {#3181}",
+      "description": "Updates",
+      "path": "docs/design/components/filters/segment-selector/changelog/3-18-1-2026-11-23-3181.md"
+    },
+    {
       "name": "SegmentSelector - changelog: 3.18.0 (2026-11-12) {#3180}",
       "description": "Updates",
       "path": "docs/design/components/filters/segment-selector/changelog/3-18-0-2026-11-12-3180.md"
+    },
+    {
+      "name": "SegmentSelector - changelog: 3.17.3 (2026-11-23) {#3173}",
+      "description": "Updates",
+      "path": "docs/design/components/filters/segment-selector/changelog/3-17-3-2026-11-23-3173.md"
+    },
+    {
+      "name": "SegmentSelector - changelog: 3.16.5 (2026-11-23) {#3165}",
+      "description": "Updates",
+      "path": "docs/design/components/filters/segment-selector/changelog/3-16-5-2026-11-23-3165.md"
     },
     {
       "name": "SegmentSelector - changelog: 3.16.1 (2026-10-21) {#3161}",
@@ -14055,6 +14420,11 @@
       "name": "SegmentSelector - changelog: 3.16.0 (2026-10-16) {#3160}",
       "description": "Updates",
       "path": "docs/design/components/filters/segment-selector/changelog/3-16-0-2026-10-16-3160.md"
+    },
+    {
+      "name": "SegmentSelector - changelog: 3.15.7 (2026-11-23) {#3157}",
+      "description": "Updates",
+      "path": "docs/design/components/filters/segment-selector/changelog/3-15-7-2026-11-23-3157.md"
     },
     {
       "name": "SegmentSelector - changelog: 3.15.4 (2026-10-21) {#3154}",
@@ -14327,9 +14697,19 @@
       "path": "docs/design/components/filters/timeframe-selector/a11y/state-announcements.md"
     },
     {
+      "name": "TimeframeSelector - Behavior tracking",
+      "description": "Use the TimeframeSelector to let users filter data by time, choosing from preset timeframes or entering a custom start and end time.",
+      "path": "docs/design/components/filters/timeframe-selector/behavior-tracking/index.md"
+    },
+    {
       "name": "TimeframeSelector - changelog",
       "description": "Use the TimeframeSelector to let users filter data by time, choosing from preset timeframes or entering a custom start and end time.",
       "path": "docs/design/components/filters/timeframe-selector/changelog/index.md"
+    },
+    {
+      "name": "TimeframeSelector - changelog: 3.19.0 (2026-11-26) {#3190}",
+      "description": "Updates",
+      "path": "docs/design/components/filters/timeframe-selector/changelog/3-19-0-2026-11-26-3190.md"
     },
     {
       "name": "TimeframeSelector - changelog: 3.17.0 (2026-10-29) {#3170}",
@@ -14507,6 +14887,11 @@
       "path": "docs/design/components/forms/checkbox/validate.md"
     },
     {
+      "name": "Checkbox - Behavior tracking",
+      "description": "Use the Checkbox to let users select one or more options from a list, or to confirm a selection that requires a further action such as clicking a submit button.",
+      "path": "docs/design/components/forms/checkbox/behavior-tracking/index.md"
+    },
+    {
       "name": "Checkbox - changelog",
       "description": "Use the Checkbox to let users select one or more options from a list, or to confirm a selection that requires a further action such as clicking a submit button.",
       "path": "docs/design/components/forms/checkbox/changelog/index.md"
@@ -14637,9 +15022,19 @@
       "path": "docs/design/components/forms/combobox/a11y/state-announcements.md"
     },
     {
+      "name": "Combobox - Behavior tracking",
+      "description": "The Combobox component allows users to choose one option from a collapsed dropdown, filter options by typing, or create a new one.",
+      "path": "docs/design/components/forms/combobox/behavior-tracking/index.md"
+    },
+    {
       "name": "Combobox - changelog",
       "description": "The Combobox component allows users to choose one option from a collapsed dropdown, filter options by typing, or create a new one.",
       "path": "docs/design/components/forms/combobox/changelog/index.md"
+    },
+    {
+      "name": "Combobox - changelog: 3.19.0 (2026-11-26) {#3190}",
+      "description": "Updates",
+      "path": "docs/design/components/forms/combobox/changelog/3-19-0-2026-11-26-3190.md"
     },
     {
       "name": "Combobox - changelog: 3.18.0 (2026-11-12) {#3180}",
@@ -14772,9 +15167,19 @@
       "path": "docs/design/components/forms/date-time-picker/a11y/state-announcements.md"
     },
     {
+      "name": "DateTimePicker - Behavior tracking",
+      "description": "Component to comfortably enter a date time value. The DateTimePicker component automatically uses the user's settings for the locale and timezone and formats the date and time accordingly.",
+      "path": "docs/design/components/forms/date-time-picker/behavior-tracking/index.md"
+    },
+    {
       "name": "DateTimePicker - changelog",
       "description": "Component to comfortably enter a date time value. The DateTimePicker component automatically uses the user's settings for the locale and timezone and formats the date and time accordingly.",
       "path": "docs/design/components/forms/date-time-picker/changelog/index.md"
+    },
+    {
+      "name": "DateTimePicker - changelog: 3.19.0 (2026-11-26) {#3190}",
+      "description": "Updates",
+      "path": "docs/design/components/forms/date-time-picker/changelog/3-19-0-2026-11-26-3190.md"
     },
     {
       "name": "DateTimePicker - changelog: 3.18.0 (2026-11-12) {#3180}",
@@ -14912,6 +15317,11 @@
       "path": "docs/design/components/forms/field-set/disable-fieldset.md"
     },
     {
+      "name": "FieldSet - Behavior tracking",
+      "description": "Use FieldSet to semantically group related form fields.",
+      "path": "docs/design/components/forms/field-set/behavior-tracking/index.md"
+    },
+    {
       "name": "FieldSet - changelog",
       "description": "Use FieldSet to semantically group related form fields.",
       "path": "docs/design/components/forms/field-set/changelog/index.md"
@@ -14960,6 +15370,11 @@
       "name": "FormField - Overview: Use custom layout",
       "description": "You can customize the layout to show the label in different positions relative to the FormField.",
       "path": "docs/design/components/forms/form-field/use-custom-layout.md"
+    },
+    {
+      "name": "FormField - Behavior tracking",
+      "description": "The FormField component is the outermost layout component of an input component (for example TextInput), providing support for displaying a sibling label element alongside.",
+      "path": "docs/design/components/forms/form-field/behavior-tracking/index.md"
     },
     {
       "name": "FormField - changelog",
@@ -15032,6 +15447,11 @@
       "path": "docs/design/components/forms/label/complex-label.md"
     },
     {
+      "name": "Label - Behavior tracking",
+      "description": "The Label component allows users to add an associated text to another form control by using the FormField component.",
+      "path": "docs/design/components/forms/label/behavior-tracking/index.md"
+    },
+    {
       "name": "Label - changelog",
       "description": "The Label component allows users to add an associated text to another form control by using the FormField component.",
       "path": "docs/design/components/forms/label/changelog/index.md"
@@ -15070,6 +15490,11 @@
       "name": "NumberInput - Overview: Validate",
       "description": "For validation patterns including custom hints and errors, see show custom hints and errors in the FormField documentation.",
       "path": "docs/design/components/forms/number-input/validate.md"
+    },
+    {
+      "name": "NumberInput - Behavior tracking",
+      "description": "This component is deprecated and will be removed in a future release. Please use the NumberInputV2 component instead.",
+      "path": "docs/design/components/forms/number-input/behavior-tracking/index.md"
     },
     {
       "name": "NumberInput - changelog",
@@ -15135,6 +15560,11 @@
       "name": "NumberInputV2 - Overview: Number formats and localization",
       "description": "The NumberInput uses the user's regional format (from @dynatrace-sdk/user-preferences) to interpret and display numbers. Because of this it accepts a wide range of input formats.",
       "path": "docs/design/components/forms/number-input-v2/number-formats-and-localization.md"
+    },
+    {
+      "name": "NumberInputV2 - Behavior tracking",
+      "description": "Use NumberInputV2 to let users enter integers and floating-point numbers.",
+      "path": "docs/design/components/forms/number-input-v2/behavior-tracking/index.md"
     },
     {
       "name": "NumberInputV2 - changelog",
@@ -15262,9 +15692,19 @@
       "path": "docs/design/components/forms/password-input/validation.md"
     },
     {
+      "name": "PasswordInput - Behavior tracking",
+      "description": "The PasswordInput component can be used to hide user input. Always use a PasswordInput when your app asks for sensitive data, such as a password. Users can click on the eye icon to hide or show their…",
+      "path": "docs/design/components/forms/password-input/behavior-tracking/index.md"
+    },
+    {
       "name": "PasswordInput - changelog",
       "description": "The PasswordInput component can be used to hide user input. Always use a PasswordInput when your app asks for sensitive data, such as a password. Users can click on the eye icon to hide or show their…",
       "path": "docs/design/components/forms/password-input/changelog/index.md"
+    },
+    {
+      "name": "PasswordInput - changelog: 3.19.0 (2026-11-26) {#3190}",
+      "description": "Updates; Forms",
+      "path": "docs/design/components/forms/password-input/changelog/3-19-0-2026-11-26-3190.md"
     },
     {
       "name": "PasswordInput - changelog: 3.18.0 (2026-11-12) {#3180}",
@@ -15350,6 +15790,11 @@
       "name": "Radio - Overview: Disable",
       "description": "You can disable the entire RadioGroup by adding the disabled prop to it. Alternatively, you can also disable individual items by adding the disabled prop to the Radio item.",
       "path": "docs/design/components/forms/radio/disable.md"
+    },
+    {
+      "name": "Radio - Behavior tracking",
+      "description": "Use the Radio to let users select one option from a small group of mutually exclusive choices. The choices are presented so users can compare all options at once.",
+      "path": "docs/design/components/forms/radio/behavior-tracking/index.md"
     },
     {
       "name": "Radio - changelog",
@@ -15450,6 +15895,11 @@
       "name": "SearchInput - Overview: Navigate matches with a stepper",
       "description": "The SearchInput supports a SearchInput.Stepper subcomponent that lets you navigate through search matches. The stepper displays a match position indicator (for example, \"1 / 5\") along with previous…",
       "path": "docs/design/components/forms/search-input/navigate-matches-with-a-stepper.md"
+    },
+    {
+      "name": "SearchInput - Behavior tracking",
+      "description": "Use the SearchInput component for search queries. It includes a built-in Clear button for quick resets.",
+      "path": "docs/design/components/forms/search-input/behavior-tracking/index.md"
     },
     {
       "name": "SearchInput - changelog",
@@ -15567,6 +16017,11 @@
       "path": "docs/design/components/forms/secret-input/validation.md"
     },
     {
+      "name": "SecretInput - Behavior tracking",
+      "description": "Use the SecretInput to let users enter write-only secrets, such as API tokens. After a secret is stored, the input shows a fixed mask with a \"Replace\" button, so the secret can be changed but never…",
+      "path": "docs/design/components/forms/secret-input/behavior-tracking/index.md"
+    },
+    {
       "name": "SecretInput - changelog",
       "description": "Use the SecretInput to let users enter write-only secrets, such as API tokens. After a secret is stored, the input shows a fixed mask with a \"Replace\" button, so the secret can be changed but never…",
       "path": "docs/design/components/forms/secret-input/changelog/index.md"
@@ -15678,7 +16133,7 @@
     },
     {
       "name": "Select - Overview: Add icons to options",
-      "description": "The Select.SelectOption component allows adding icons in front of the option node with the Select.Prefix or after it with the Select.Suffix. The same can be done to add prefix and suffix icons inside…",
+      "description": "You can add an icon before an option's label with Select.Prefix or after it with Select.Suffix inside Select.Option. Select.Prefix can also be used inside the Select.DisplayValue slot, as shown above.",
       "path": "docs/design/components/forms/select/add-icons-to-options.md"
     },
     {
@@ -15737,9 +16192,19 @@
       "path": "docs/design/components/forms/select/a11y/state-announcements.md"
     },
     {
+      "name": "Select - Behavior tracking",
+      "description": "The Select component allows you to choose one or multiple options from a collapsed dropdown with options.",
+      "path": "docs/design/components/forms/select/behavior-tracking/index.md"
+    },
+    {
       "name": "Select - changelog",
       "description": "The Select component allows you to choose one or multiple options from a collapsed dropdown with options.",
       "path": "docs/design/components/forms/select/changelog/index.md"
+    },
+    {
+      "name": "Select - changelog: 3.19.0 (2026-11-26) {#3190}",
+      "description": "Updates",
+      "path": "docs/design/components/forms/select/changelog/3-19-0-2026-11-26-3190.md"
     },
     {
       "name": "Select - changelog: 3.18.0 (2026-11-12) {#3180}",
@@ -15907,6 +16372,11 @@
       "path": "docs/design/components/forms/switch/validate.md"
     },
     {
+      "name": "Switch - Behavior tracking",
+      "description": "Use the Switch to let users toggle a setting between on and off. The change takes effect immediately without requiring a separate confirmation step.",
+      "path": "docs/design/components/forms/switch/behavior-tracking/index.md"
+    },
+    {
       "name": "Switch - changelog",
       "description": "Use the Switch to let users toggle a setting between on and off. The change takes effect immediately without requiring a separate confirmation step.",
       "path": "docs/design/components/forms/switch/changelog/index.md"
@@ -15980,6 +16450,11 @@
       "name": "TextArea - Overview: Validation",
       "description": "For validation patterns including custom hints and errors, see show custom hints and errors in the FormField documentation.",
       "path": "docs/design/components/forms/text-area/validation.md"
+    },
+    {
+      "name": "TextArea - Behavior tracking",
+      "description": "The TextArea component can be used as a multi-line plain-text editing control to enter free-form text, such as a comment on a form. The component uses a fallback FormFieldMessages context if it wasn't…",
+      "path": "docs/design/components/forms/text-area/behavior-tracking/index.md"
     },
     {
       "name": "TextArea - changelog",
@@ -16072,9 +16547,19 @@
       "path": "docs/design/components/forms/text-input/validation.md"
     },
     {
+      "name": "TextInput - Behavior tracking",
+      "description": "Use the TextInput component to request a small amount of information, such as a name or an email address. To let users input larger amounts of text, use a TextArea instead.",
+      "path": "docs/design/components/forms/text-input/behavior-tracking/index.md"
+    },
+    {
       "name": "TextInput - changelog",
       "description": "Use the TextInput component to request a small amount of information, such as a name or an email address. To let users input larger amounts of text, use a TextArea instead.",
       "path": "docs/design/components/forms/text-input/changelog/index.md"
+    },
+    {
+      "name": "TextInput - changelog: 3.19.0 (2026-11-26) {#3190}",
+      "description": "Updates; Forms",
+      "path": "docs/design/components/forms/text-input/changelog/3-19-0-2026-11-26-3190.md"
     },
     {
       "name": "TextInput - changelog: 3.18.0 (2026-11-12) {#3180}",
@@ -16175,6 +16660,11 @@
       "name": "ToggleButtonGroup - Overview: Validation",
       "description": "The ToggleButtonGroup supports an error state, which can be triggered in two primary ways",
       "path": "docs/design/components/forms/toggle-button-group/validation.md"
+    },
+    {
+      "name": "ToggleButtonGroup - Behavior tracking",
+      "description": "ToggleButtonGroup lets users toggle between a set of related options, typically with one preselected. It's best for switching between views or a compact group of options with immediate effect.",
+      "path": "docs/design/components/forms/toggle-button-group/behavior-tracking/index.md"
     },
     {
       "name": "ToggleButtonGroup - changelog",
@@ -16282,14 +16772,19 @@
       "path": "docs/design/components/layouts/app-header/app-navigation.md"
     },
     {
-      "name": "AppHeader - Overview: Use AppHeader.ActionItems for app-wide actions",
-      "description": "If your app needs to have one or a maximum of two actions always visible on any page, consider using AppHeader.ActionItems.",
-      "path": "docs/design/components/layouts/app-header/use-appheader-actionitems-for-app-wide-actions.md"
+      "name": "AppHeader - Overview: Add app-wide actions",
+      "description": "If your app needs app-wide actions, use AppHeader.ActionItems. See App-wide actions for usage guidance.",
+      "path": "docs/design/components/layouts/app-header/add-app-wide-actions.md"
     },
     {
-      "name": "AppHeader - Overview: Provide settings and HelpMenu buttons",
+      "name": "AppHeader - Overview: Add settings and help menus",
       "description": "To provide an app-specific help menu for users to find additional help and information, render the HelpMenu component within AppHeader.Menus. Optionally, you can also supply a custom settings button…",
-      "path": "docs/design/components/layouts/app-header/provide-settings-and-helpmenu-buttons.md"
+      "path": "docs/design/components/layouts/app-header/add-settings-and-help-menus.md"
+    },
+    {
+      "name": "AppHeader - Behavior tracking",
+      "description": "Use the AppHeader to provide a persistent responsive header with app navigation, home button, and global action items available throughout your app.",
+      "path": "docs/design/components/layouts/app-header/behavior-tracking/index.md"
     },
     {
       "name": "AppHeader - changelog",
@@ -16373,27 +16868,37 @@
     },
     {
       "name": "AppHeader - Usage: When to use",
-      "description": "When your app has multiple pages or sections that users navigate between.; To provide persistent access to app-level actions such as settings, help, or notifications from anywhere in the app.",
+      "description": "In every app built on the Dynatrace platform, so users can quickly see where they are in the product.; To give users a recognizable, familiar starting point when they switch between apps.; When your…",
       "path": "docs/design/components/layouts/app-header/usage/when-to-use.md"
     },
     {
       "name": "AppHeader - Usage: When not to use",
-      "description": "For standalone pages or simple single-page apps with no top-level navigation.",
+      "description": "For pages that aren't part of an app, such as standalone web pages outside the Dynatrace platform.",
       "path": "docs/design/components/layouts/app-header/usage/when-not-to-use.md"
     },
     {
-      "name": "AppHeader - Usage: AppNavLink (Home button)",
-      "description": "Use AppNavLink to ensure that users can quickly return to your app's home from any place within the app.; Always link AppNavLink to your app's home page.; Include AppNavLink across the entire app and…",
-      "path": "docs/design/components/layouts/app-header/usage/appnavlink-home-button.md"
+      "name": "AppHeader - Usage: Anatomy",
+      "description": "Place the app icon, app name, and tabs on the left. Place the app-wide actions, settings, and help menu on the right.",
+      "path": "docs/design/components/layouts/app-header/usage/anatomy.md"
     },
     {
-      "name": "AppHeader - Usage: NavItems",
-      "description": "Use NavItems for main navigational items that must be accessible anytime within the app. Simple, single-page apps might not require NavItems.; Include the same NavItems across the entire app and keep…",
-      "path": "docs/design/components/layouts/app-header/usage/navitems.md"
+      "name": "AppHeader - Usage: App icon and name (home button)",
+      "description": "Use AppHeader.Logo to ensure that users can quickly return to your app's home from any place within the app.; Always link AppHeader.Logo to your app's home page. The home page will differ, depending…",
+      "path": "docs/design/components/layouts/app-header/usage/app-icon-and-name-home-button.md"
+    },
+    {
+      "name": "AppHeader - Usage: Tabs",
+      "description": "Use AppHeader.Navigation for main navigational items that must be accessible anytime within the app. Simple, single-page apps don't need AppHeader.NavigationItem.; Include the same navigation items…",
+      "path": "docs/design/components/layouts/app-header/usage/tabs.md"
+    },
+    {
+      "name": "AppHeader - Usage: App-wide actions",
+      "description": "Use app-wide actions if your app needs one or two custom actions that are visible on every page and affect the whole app.",
+      "path": "docs/design/components/layouts/app-header/usage/app-wide-actions.md"
     },
     {
       "name": "AppHeader - Usage: Action items",
-      "description": "Use action items for actions that should be accessible anytime within the app. They usually affect the entire app, such as settings, help, notifications, or a TimeframeSelector.; Include the same…",
+      "description": "Use action items for settings and help, which users need to reach anytime within the app.; Include the same action items across the entire app and keep their functionality consistent.; Place the…",
       "path": "docs/design/components/layouts/app-header/usage/action-items.md"
     },
     {
@@ -16430,6 +16935,11 @@
       "name": "Container - Overview: Add layout styles",
       "description": "The container component has a default padding of 16px. This can be changed by setting any padding prop on the container. Similarly, the container also accepts any CSS margin and layout props, such as…",
       "path": "docs/design/components/layouts/container/add-layout-styles.md"
+    },
+    {
+      "name": "Container - Behavior tracking",
+      "description": "Use the Container to group related content and establish visual hierarchy through different levels of emphasis and semantic color.",
+      "path": "docs/design/components/layouts/container/behavior-tracking/index.md"
     },
     {
       "name": "Container - changelog",
@@ -16512,6 +17022,11 @@
       "path": "docs/design/components/layouts/divider/use-without-flex-styles.md"
     },
     {
+      "name": "Divider - Behavior tracking",
+      "description": "The Divider component visually separates groups of content.",
+      "path": "docs/design/components/layouts/divider/behavior-tracking/index.md"
+    },
+    {
       "name": "Divider - changelog",
       "description": "The Divider component visually separates groups of content.",
       "path": "docs/design/components/layouts/divider/changelog/index.md"
@@ -16557,9 +17072,19 @@
       "path": "docs/design/components/layouts/flex/flex-item.md"
     },
     {
+      "name": "Flex - Behavior tracking",
+      "description": "The Flex component can be used to layout its children with Flexbox. The component can be customized with flexbox props.",
+      "path": "docs/design/components/layouts/flex/behavior-tracking/index.md"
+    },
+    {
       "name": "Flex - changelog",
       "description": "The Flex component can be used to layout its children with Flexbox. The component can be customized with flexbox props.",
       "path": "docs/design/components/layouts/flex/changelog/index.md"
+    },
+    {
+      "name": "Flex - changelog: 3.19.0 (2026-11-26) {#3190}",
+      "description": "Updates; Layouts",
+      "path": "docs/design/components/layouts/flex/changelog/3-19-0-2026-11-26-3190.md"
     },
     {
       "name": "Flex - changelog: 0.84.50 (2024-07-11) {#08450}",
@@ -16597,9 +17122,19 @@
       "path": "docs/design/components/layouts/grid/grid-item.md"
     },
     {
+      "name": "Grid - Behavior tracking",
+      "description": "The Grid component can be used to layout its children with the help of CSS Grid. The component can be customized with CSS grid props.",
+      "path": "docs/design/components/layouts/grid/behavior-tracking/index.md"
+    },
+    {
       "name": "Grid - changelog",
       "description": "The Grid component can be used to layout its children with the help of CSS Grid. The component can be customized with CSS grid props.",
       "path": "docs/design/components/layouts/grid/changelog/index.md"
+    },
+    {
+      "name": "Grid - changelog: 3.19.0 (2026-11-26) {#3190}",
+      "description": "Updates; Layouts",
+      "path": "docs/design/components/layouts/grid/changelog/3-19-0-2026-11-26-3190.md"
     },
     {
       "name": "Grid - changelog: 0.84.50 (2024-07-11) {#08450}",
@@ -16650,6 +17185,11 @@
       "name": "HelpMenu - Accessibility: State announcements",
       "description": "HelpMenu handles state announcements out of the box: aria-expanded=\"true\" when open; aria-expanded=\"false\" when closed.",
       "path": "docs/design/components/layouts/help-menu/a11y/state-announcements.md"
+    },
+    {
+      "name": "HelpMenu - Behavior tracking",
+      "description": "A prebuilt menu as entrypoint for app specific help links and actions.",
+      "path": "docs/design/components/layouts/help-menu/behavior-tracking/index.md"
     },
     {
       "name": "HelpMenu - changelog",
@@ -16727,9 +17267,19 @@
       "path": "docs/design/components/layouts/input-group/classname.md"
     },
     {
+      "name": "InputGroup - Behavior tracking",
+      "description": "Use the InputGroup as the outermost layout wrapper for form field components such as TextInput to support horizontal grouping of fields.",
+      "path": "docs/design/components/layouts/input-group/behavior-tracking/index.md"
+    },
+    {
       "name": "InputGroup - changelog",
       "description": "Use the InputGroup as the outermost layout wrapper for form field components such as TextInput to support horizontal grouping of fields.",
       "path": "docs/design/components/layouts/input-group/changelog/index.md"
+    },
+    {
+      "name": "InputGroup - changelog: 3.19.0 (2026-11-26) {#3190}",
+      "description": "Updates",
+      "path": "docs/design/components/layouts/input-group/changelog/3-19-0-2026-11-26-3190.md"
     },
     {
       "name": "InputGroup - changelog: 3.18.0 (2026-11-12) {#3180}",
@@ -16825,6 +17375,11 @@
       "name": "Page - Overview: Keep Sidebar / DetailView panel mounted",
       "description": "By default, when the Page.Sidebar or Page.DetailView content is not visible to the user, it will also be removed from the DOM to prevent unwanted component updates on hidden elements. If you want to…",
       "path": "docs/design/components/layouts/page/keep-sidebar-detailview-panel-mounted.md"
+    },
+    {
+      "name": "Page - Behavior tracking",
+      "description": "The Page component is deprecated and will be removed in a future release. Please use PageLayout instead.",
+      "path": "docs/design/components/layouts/page/behavior-tracking/index.md"
     },
     {
       "name": "Page - changelog",
@@ -16980,6 +17535,11 @@
       "name": "PageLayout - Overview: Use with router",
       "description": "Slot components work correctly inside a router <Outlet />, a <Suspense> boundary, or any other wrapper, including components that conditionally render or lazy-load their children.",
       "path": "docs/design/components/layouts/page-layout/use-with-router.md"
+    },
+    {
+      "name": "PageLayout - Behavior tracking",
+      "description": "Use the PageLayout to structure app pages with persistent header, sidebar, content, and details panel slots, including responsive breakpoint handling and resizable panels.",
+      "path": "docs/design/components/layouts/page-layout/behavior-tracking/index.md"
     },
     {
       "name": "PageLayout - changelog",
@@ -17147,6 +17707,11 @@
       "path": "docs/design/components/layouts/responsive-grid/sizing.md"
     },
     {
+      "name": "ResponsiveGrid - Behavior tracking",
+      "description": "A responsive grid that wraps the Grid component and lets you define the number of columns per pre-defined breakpoints, measured against the grid's own width with CSS container queries.",
+      "path": "docs/design/components/layouts/responsive-grid/behavior-tracking/index.md"
+    },
+    {
       "name": "ResponsiveGrid - changelog",
       "description": "A responsive grid that wraps the Grid component and lets you define the number of columns per pre-defined breakpoints, measured against the grid's own width with CSS container queries.",
       "path": "docs/design/components/layouts/responsive-grid/changelog/index.md"
@@ -17183,7 +17748,7 @@
     },
     {
       "name": "Surface - Overview: Make interactive",
-      "description": "Sometimes the surface should be interactive. Polymorphing it into a button or link usually works best. However, don't nest other interactive elements inside an interactive surface, as this creates…",
+      "description": "Sometimes the surface should be interactive. Polymorphing it into a button or link usually works best. However, don't nest other interactive elements inside an interactive surface, as screen readers…",
       "path": "docs/design/components/layouts/surface/make-interactive.md"
     },
     {
@@ -17195,6 +17760,26 @@
       "name": "Surface - Overview: Add layout styles",
       "description": "Surface has a default padding of 24px. This can be changed by setting any padding prop on the container. Similarly, the container accepts any CSS margin or layout props, such as width or height.",
       "path": "docs/design/components/layouts/surface/add-layout-styles.md"
+    },
+    {
+      "name": "Surface - Accessibility",
+      "description": "Use the Surface component to structure and visually separate content on a page, or to create floating overlays such as menus, selects, and modals.",
+      "path": "docs/design/components/layouts/surface/a11y/index.md"
+    },
+    {
+      "name": "Surface - Accessibility: Interactive elements and ARIA",
+      "description": "Surface renders as a non-interactive div by default and can contain interactive elements such as buttons and links.",
+      "path": "docs/design/components/layouts/surface/a11y/interactive-elements-and-aria.md"
+    },
+    {
+      "name": "Surface - Accessibility: Drag and drop",
+      "description": "Surface doesn't implement dragging. The dragged property only applies drag styles. If you make a Surface draggable in your app",
+      "path": "docs/design/components/layouts/surface/a11y/drag-and-drop.md"
+    },
+    {
+      "name": "Surface - Behavior tracking",
+      "description": "Use the Surface component to structure and visually separate content on a page, or to create floating overlays such as menus, selects, and modals.",
+      "path": "docs/design/components/layouts/surface/behavior-tracking/index.md"
     },
     {
       "name": "Surface - changelog",
@@ -17267,6 +17852,11 @@
       "path": "docs/design/components/layouts/title-bar/use-all-titlebar-slots.md"
     },
     {
+      "name": "TitleBar - Behavior tracking",
+      "description": "The TitleBar component can be used for a consistent layout for section titles and provides layout slots for interactive and navigational elements.",
+      "path": "docs/design/components/layouts/title-bar/behavior-tracking/index.md"
+    },
+    {
       "name": "TitleBar - changelog",
       "description": "The TitleBar component can be used for a consistent layout for section titles and provides layout slots for interactive and navigational elements.",
       "path": "docs/design/components/layouts/title-bar/changelog/index.md"
@@ -17332,6 +17922,11 @@
       "path": "docs/design/components/navigation/app-link/demo.md"
     },
     {
+      "name": "AppLink - Behavior tracking",
+      "description": "AppLink renders a link that points to the specified application.",
+      "path": "docs/design/components/navigation/app-link/behavior-tracking/index.md"
+    },
+    {
       "name": "AppLink - Properties",
       "description": "AppLink renders a link that points to the specified application.",
       "path": "docs/design/components/navigation/app-link/props/index.md"
@@ -17365,6 +17960,11 @@
       "name": "Breadcrumbs - Overview: Use inside Flex component",
       "description": "When using the Breadcrumbs component inside a Flex component, make sure to set flexGrow and minWidth as shown in the example. Otherwise, the responsive collapsing and resize behavior won't work as the…",
       "path": "docs/design/components/navigation/breadcrumbs/use-inside-flex-component.md"
+    },
+    {
+      "name": "Breadcrumbs - Behavior tracking",
+      "description": "Use Breadcrumbs to show users their location within a hierarchy of more than two levels. Users can navigate back to any higher level directly.",
+      "path": "docs/design/components/navigation/breadcrumbs/behavior-tracking/index.md"
     },
     {
       "name": "Breadcrumbs - changelog",
@@ -17472,9 +18072,19 @@
       "path": "docs/design/components/navigation/menu/a11y/state-announcements.md"
     },
     {
+      "name": "Menu - Behavior tracking",
+      "description": "The Menu component displays the list of action items that are revealed when the user clicks on the trigger element.",
+      "path": "docs/design/components/navigation/menu/behavior-tracking/index.md"
+    },
+    {
       "name": "Menu - changelog",
       "description": "The Menu component displays the list of action items that are revealed when the user clicks on the trigger element.",
       "path": "docs/design/components/navigation/menu/changelog/index.md"
+    },
+    {
+      "name": "Menu - changelog: 3.19.0 (2026-11-26) {#3190}",
+      "description": "Updates",
+      "path": "docs/design/components/navigation/menu/changelog/3-19-0-2026-11-26-3190.md"
     },
     {
       "name": "Menu - changelog: 3.17.0 (2026-10-29) {#3170}",
@@ -17637,6 +18247,111 @@
       "path": "docs/design/components/navigation/menu/usage/content-guidelines.md"
     },
     {
+      "name": "Stepper - Overview",
+      "description": "Use the Stepper component for a multistep flow in a fixed order, such as a creation wizard. It gives users an overview of all steps and guides them through the steps one by one. Create it with…",
+      "path": "docs/design/components/navigation/stepper/index.md"
+    },
+    {
+      "name": "Stepper - Overview: Import",
+      "description": "Use the Stepper component for a multistep flow in a fixed order, such as a creation wizard. It gives users an overview of all steps and guides them through the steps one by one. Create it with…",
+      "path": "docs/design/components/navigation/stepper/import.md"
+    },
+    {
+      "name": "Stepper - Overview: Demo",
+      "description": "The Stepper shows the steps as a list you can navigate, the content of the current step, and a footer with Back, Next, and Finish buttons.",
+      "path": "docs/design/components/navigation/stepper/demo.md"
+    },
+    {
+      "name": "Stepper - Overview: Validate a step",
+      "description": "The Stepper does not validate values. Your app owns the validation rules and the errors. To report a result, write a status to the step with setStatus from useStep. The status has a validity, such as…",
+      "path": "docs/design/components/navigation/stepper/validate-a-step.md"
+    },
+    {
+      "name": "Stepper - Overview: Use React Hook Form",
+      "description": "If your form already uses React Hook Form, let it own the values and the validation, and use the Stepper only for the flow. In onNext, call trigger for the fields of the current step. When it reports…",
+      "path": "docs/design/components/navigation/stepper/use-react-hook-form.md"
+    },
+    {
+      "name": "Stepper - Overview: Keep step data between mounts",
+      "description": "By default, the Stepper clears its step data when it unmounts. That fits a flow that starts fresh every time, such as a creation wizard in a dialog.",
+      "path": "docs/design/components/navigation/stepper/keep-step-data-between-mounts.md"
+    },
+    {
+      "name": "Stepper - Accessibility",
+      "description": "Use the Stepper component for a multistep flow in a fixed order, such as a creation wizard. It gives users an overview of all steps and guides them through the steps one by one. Create it with…",
+      "path": "docs/design/components/navigation/stepper/a11y/index.md"
+    },
+    {
+      "name": "Stepper - Accessibility: Keyboard accessibility and focus",
+      "description": "The step list has one tab stop: the current step. Use the arrow keys to move focus between steps, and press Tab to leave the list.",
+      "path": "docs/design/components/navigation/stepper/a11y/keyboard-accessibility-and-focus.md"
+    },
+    {
+      "name": "Stepper - Accessibility: Accessible names and roles",
+      "description": "The Stepper marks the current step with aria-current=\"step\". A disabled step is marked aria-disabled. It stays reachable with the arrow keys, so screen reader users can find it and hear that it is…",
+      "path": "docs/design/components/navigation/stepper/a11y/accessible-names-and-roles.md"
+    },
+    {
+      "name": "Stepper - Accessibility: State announcements",
+      "description": "The Stepper announces changes through live regions. You do not need to add your own.",
+      "path": "docs/design/components/navigation/stepper/a11y/state-announcements.md"
+    },
+    {
+      "name": "Stepper - changelog",
+      "description": "Use the Stepper component for a multistep flow in a fixed order, such as a creation wizard. It gives users an overview of all steps and guides them through the steps one by one. Create it with…",
+      "path": "docs/design/components/navigation/stepper/changelog/index.md"
+    },
+    {
+      "name": "Stepper - changelog: 3.19.0 (2026-11-26) {#3190}",
+      "description": "Updates",
+      "path": "docs/design/components/navigation/stepper/changelog/3-19-0-2026-11-26-3190.md"
+    },
+    {
+      "name": "Stepper - changelog: 3.18.0 (2026-11-12) {#3180}",
+      "description": "Updates",
+      "path": "docs/design/components/navigation/stepper/changelog/3-18-0-2026-11-12-3180.md"
+    },
+    {
+      "name": "Stepper - Properties",
+      "description": "Use the Stepper component for a multistep flow in a fixed order, such as a creation wizard. It gives users an overview of all steps and guides them through the steps one by one. Create it with…",
+      "path": "docs/design/components/navigation/stepper/props/index.md"
+    },
+    {
+      "name": "Stepper - Properties: createStepper",
+      "description": "createStepper returns the Stepper component, the useStepper hook, and the useStep hook, all bound to one store. Pass the step values as a type parameter to type step ids and fields.",
+      "path": "docs/design/components/navigation/stepper/props/createstepper.md"
+    },
+    {
+      "name": "Stepper - Properties: Stepper",
+      "description": "The Stepper renders the step list, the content of the current step, and the footer.",
+      "path": "docs/design/components/navigation/stepper/props/stepper.md"
+    },
+    {
+      "name": "Stepper - Properties: useStepper",
+      "description": "useStepper returns the store, or the part of it that your selector picks. It works inside and outside the Stepper.",
+      "path": "docs/design/components/navigation/stepper/props/usestepper.md"
+    },
+    {
+      "name": "Stepper - Properties: useStep",
+      "description": "useStep reads and writes the values and the status of one step. Call it with a step id, with a config object, or with no argument inside a Stepper.Step.",
+      "path": "docs/design/components/navigation/stepper/props/usestep.md"
+    },
+    {
+      "name": "Stepper - Properties: StepperNavigation",
+      "description": "Use StepperNavigation, StepperPanel, and StepperFooter to build your own multistep flow without createStepper. They render from the props you pass and report user actions through callbacks. You own…",
+      "path": "docs/design/components/navigation/stepper/props/steppernavigation.md"
+    },
+    {
+      "name": "Stepper - Properties: StepperPanel",
+      "description": "StepperPanel holds the content of one step. An inactive panel stays mounted but hidden, so the fields of other steps keep their values and their validation.",
+      "path": "docs/design/components/navigation/stepper/props/stepperpanel.md"
+    },
+    {
+      "name": "Stepper - Properties: StepperFooter",
+      "description": "StepperFooter shows the step counter and the Back, Next, and Finish buttons. It hides Back on the first step and shows Finish instead of Next on the last step.",
+      "path": "docs/design/components/navigation/stepper/props/stepperfooter.md"
+    },
+    {
       "name": "Tabs - Overview",
       "description": "Use Tabs to organize related content into distinct views that users navigate one at a time. Selecting a tab replaces the entire content area.",
       "path": "docs/design/components/navigation/tabs/index.md"
@@ -17680,6 +18395,11 @@
       "name": "Tabs - Overview: Keep Tabs mounted",
       "description": "By default, when the Tab content is not visible to the user, it will also be removed from the DOM to prevent unwanted component updates on hidden elements. If you want to keep the Tab content in the…",
       "path": "docs/design/components/navigation/tabs/keep-tabs-mounted.md"
+    },
+    {
+      "name": "Tabs - Behavior tracking",
+      "description": "Use Tabs to organize related content into distinct views that users navigate one at a time. Selecting a tab replaces the entire content area.",
+      "path": "docs/design/components/navigation/tabs/behavior-tracking/index.md"
     },
     {
       "name": "Tabs - changelog",
@@ -17752,6 +18472,11 @@
       "path": "docs/design/components/notifications/notification-settings/use-in-a-menu.md"
     },
     {
+      "name": "NotificationSettings - Behavior tracking",
+      "description": "NotificationSettings component",
+      "path": "docs/design/components/notifications/notification-settings/behavior-tracking/index.md"
+    },
+    {
       "name": "NotificationSettings - changelog",
       "description": "NotificationSettings component",
       "path": "docs/design/components/notifications/notification-settings/changelog/index.md"
@@ -17820,6 +18545,11 @@
       "name": "Toast - Overview: Dismiss programmatically",
       "description": "Use the dismissToast and dismissAllToasts functions to close toasts programmatically. To close a single toast with the dismissToast function, simply pass the ID returned by the showToast function as…",
       "path": "docs/design/components/notifications/toast/dismiss-programmatically.md"
+    },
+    {
+      "name": "Toast - Behavior tracking",
+      "description": "Use Toast to show users live, time-sensitive messages about system status changes. Toast variants for four different kinds of messages are provided.",
+      "path": "docs/design/components/notifications/toast/behavior-tracking/index.md"
     },
     {
       "name": "Toast - changelog",
@@ -17917,6 +18647,11 @@
       "path": "docs/design/components/overlays/modal/nest.md"
     },
     {
+      "name": "Modal - Behavior tracking",
+      "description": "The Modal component lets you show important, additional content in an overlay.",
+      "path": "docs/design/components/overlays/modal/behavior-tracking/index.md"
+    },
+    {
       "name": "Modal - changelog",
       "description": "The Modal component lets you show important, additional content in an overlay.",
       "path": "docs/design/components/overlays/modal/changelog/index.md"
@@ -18012,6 +18747,11 @@
       "path": "docs/design/components/overlays/overlay/dynamic-content.md"
     },
     {
+      "name": "Overlay - Behavior tracking",
+      "description": "The Overlay component allows you to show additional content when the user clicks on a particular element in the UI. The Overlay is placed at the border of its trigger element. To define a UI element…",
+      "path": "docs/design/components/overlays/overlay/behavior-tracking/index.md"
+    },
+    {
       "name": "Overlay - changelog",
       "description": "The Overlay component allows you to show additional content when the user clicks on a particular element in the UI. The Overlay is placed at the border of its trigger element. To define a UI element…",
       "path": "docs/design/components/overlays/overlay/changelog/index.md"
@@ -18057,9 +18797,19 @@
       "path": "docs/design/components/overlays/sheet/accessibility.md"
     },
     {
+      "name": "Sheet - Behavior tracking",
+      "description": "The Sheet component allows you to show additional content in an overlay of your application. It is essential to add at least one focusable element inside the Sheet to be keyboard accessible. If none…",
+      "path": "docs/design/components/overlays/sheet/behavior-tracking/index.md"
+    },
+    {
       "name": "Sheet - changelog",
       "description": "The Sheet component allows you to show additional content in an overlay of your application. It is essential to add at least one focusable element inside the Sheet to be keyboard accessible. If none…",
       "path": "docs/design/components/overlays/sheet/changelog/index.md"
+    },
+    {
+      "name": "Sheet - changelog: 3.19.0 (2026-11-26) {#3190}",
+      "description": "Updates",
+      "path": "docs/design/components/overlays/sheet/changelog/3-19-0-2026-11-26-3190.md"
     },
     {
       "name": "Sheet - changelog: 3.17.0 (2026-10-29) {#3170}",
@@ -18117,9 +18867,19 @@
       "path": "docs/design/components/overlays/tooltip/accessibility.md"
     },
     {
+      "name": "Tooltip - Behavior tracking",
+      "description": "Use the Tooltip component to display extra information when users hover on a trigger element.",
+      "path": "docs/design/components/overlays/tooltip/behavior-tracking/index.md"
+    },
+    {
       "name": "Tooltip - changelog",
       "description": "Use the Tooltip component to display extra information when users hover on a trigger element.",
       "path": "docs/design/components/overlays/tooltip/changelog/index.md"
+    },
+    {
+      "name": "Tooltip - changelog: 3.19.0 (2026-11-26) {#3190}",
+      "description": "Updates",
+      "path": "docs/design/components/overlays/tooltip/changelog/3-19-0-2026-11-26-3190.md"
     },
     {
       "name": "Tooltip - changelog: 3.18.0 (2026-11-12) {#3180}",
@@ -18248,7 +19008,7 @@
     },
     {
       "name": "DataTable - Overview: Cells",
-      "description": "Format cell data; Customize cell rendering; Highlight cells",
+      "description": "Format cell data; Customize cell rendering; Memoize expensive custom cells; Highlight cells",
       "path": "docs/design/components/tables/data-table/cells.md"
     },
     {
@@ -18277,9 +19037,19 @@
       "path": "docs/design/components/tables/data-table/charts-in-tables.md"
     },
     {
+      "name": "DataTable - Behavior tracking",
+      "description": "Use DataTable to display and manage datasets with rich interactions such as sorting, filtering, pagination, and row selection.",
+      "path": "docs/design/components/tables/data-table/behavior-tracking/index.md"
+    },
+    {
       "name": "DataTable - changelog",
       "description": "Use DataTable to display and manage datasets with rich interactions such as sorting, filtering, pagination, and row selection.",
       "path": "docs/design/components/tables/data-table/changelog/index.md"
+    },
+    {
+      "name": "DataTable - changelog: 3.19.0 (2026-11-26) {#3190}",
+      "description": "Updates",
+      "path": "docs/design/components/tables/data-table/changelog/3-19-0-2026-11-26-3190.md"
     },
     {
       "name": "DataTable - changelog: 3.18.0 (2026-11-12) {#3180}",
@@ -18618,13 +19388,18 @@
     },
     {
       "name": "DataTable - Usage: When to use",
-      "description": "When users need to sort, filter, paginate, or interact with large or complex datasets.",
+      "description": "For data-heavy tables that users explore in depth.; For structured lists that give users a quick overview of available resources.",
       "path": "docs/design/components/tables/data-table/usage/when-to-use.md"
     },
     {
       "name": "DataTable - Usage: When not to use",
-      "description": "For a purely visual representation of tabular data without significant interactivity such as sorting or pagination. Use SimpleTable instead.",
+      "description": "For a purely visual representation of tabular data without interactivity such as sorting or pagination. Use SimpleTable instead.",
       "path": "docs/design/components/tables/data-table/usage/when-not-to-use.md"
+    },
+    {
+      "name": "DataTable - Usage: Use cases",
+      "description": "Data-heavy table; Structured list",
+      "path": "docs/design/components/tables/data-table/usage/use-cases.md"
     },
     {
       "name": "DataTable - Usage: Visual configuration",
@@ -18632,9 +19407,19 @@
       "path": "docs/design/components/tables/data-table/usage/visual-configuration.md"
     },
     {
+      "name": "DataTable - Usage: Switch or stay in context",
+      "description": "Switch contexts when users are ready to move on from their current task. Show the information on a new page, for example through a Link in a cell.; Stay in-context when users need to refer back to…",
+      "path": "docs/design/components/tables/data-table/usage/switch-or-stay-in-context.md"
+    },
+    {
       "name": "DataTable - Usage: Actions",
       "description": "DataTable supports actions at table, column, row, selected row(s), and cell level. Place each action at the level that matches what it affects.",
       "path": "docs/design/components/tables/data-table/usage/actions.md"
+    },
+    {
+      "name": "DataTable - Usage: Interactive elements",
+      "description": "Interactive rows; Interactive content in cells",
+      "path": "docs/design/components/tables/data-table/usage/interactive-elements.md"
     },
     {
       "name": "DataTable - Usage: Content guidelines",
@@ -18665,6 +19450,11 @@
       "name": "SimpleTable - Overview: Configure variant",
       "description": "The visual look of the SimpleTable can be adjusted using the variant prop. It allows you to configure the font style, a contained border, the row density, as well as row and column separation.",
       "path": "docs/design/components/tables/simple-table/configure-variant.md"
+    },
+    {
+      "name": "SimpleTable - Behavior tracking",
+      "description": "Use SimpleTable to display small sets of data and Markdown. It doesn't support sorting, resizing, filtering, or virtualization. It behaves like a native HTML table.",
+      "path": "docs/design/components/tables/simple-table/behavior-tracking/index.md"
     },
     {
       "name": "SimpleTable - changelog",
@@ -18727,6 +19517,11 @@
       "path": "docs/design/components/typography/blockquote/style-inheritance.md"
     },
     {
+      "name": "Blockquote - Behavior tracking",
+      "description": "The Blockquote component wraps longer text blocks and indicates that the passage is quoted from another source.",
+      "path": "docs/design/components/typography/blockquote/behavior-tracking/index.md"
+    },
+    {
       "name": "Blockquote - changelog",
       "description": "The Blockquote component wraps longer text blocks and indicates that the passage is quoted from another source.",
       "path": "docs/design/components/typography/blockquote/changelog/index.md"
@@ -18760,6 +19555,11 @@
       "name": "Code - Overview: Style inheritance",
       "description": "Code applies a monospace font family, a specific font weight, and its own background and text color, but otherwise inherits from its surrounding context. Any inheritable CSS property not explicitly…",
       "path": "docs/design/components/typography/code/style-inheritance.md"
+    },
+    {
+      "name": "Code - Behavior tracking",
+      "description": "Use the Code component to display snippets of code inline. If you want to display a block of code, use the CodeSnippet component instead.",
+      "path": "docs/design/components/typography/code/behavior-tracking/index.md"
     },
     {
       "name": "Code - changelog",
@@ -18802,6 +19602,11 @@
       "path": "docs/design/components/typography/emphasis/style-inheritance.md"
     },
     {
+      "name": "Emphasis - Behavior tracking",
+      "description": "The Emphasis component adds visual and semantic emphasis to stressed or essential content.",
+      "path": "docs/design/components/typography/emphasis/behavior-tracking/index.md"
+    },
+    {
       "name": "Emphasis - changelog",
       "description": "The Emphasis component adds visual and semantic emphasis to stressed or essential content.",
       "path": "docs/design/components/typography/emphasis/changelog/index.md"
@@ -18835,6 +19640,11 @@
       "name": "ExternalLink - Overview: Style inheritance",
       "description": "ExternalLink applies link color and underline text decoration but otherwise inherits from its surrounding context. Any inheritable CSS property not explicitly set by the component flows through from…",
       "path": "docs/design/components/typography/external-link/style-inheritance.md"
+    },
+    {
+      "name": "ExternalLink - Behavior tracking",
+      "description": "Use the ExternalLink component to link to resources outside the user's current Dynatrace environment, such as Dynatrace documentation, or third-party sites. It always opens in a new tab and displays…",
+      "path": "docs/design/components/typography/external-link/behavior-tracking/index.md"
     },
     {
       "name": "ExternalLink - changelog",
@@ -18932,6 +19742,11 @@
       "path": "docs/design/components/typography/heading/polymorph-to-html-tag.md"
     },
     {
+      "name": "Heading - Behavior tracking",
+      "description": "Use the Heading to render semantic HTML heading elements (h1, h2, etc.). The component allows you to independently define both the visual and the semantic level of the heading.",
+      "path": "docs/design/components/typography/heading/behavior-tracking/index.md"
+    },
+    {
       "name": "Heading - changelog",
       "description": "Use the Heading to render semantic HTML heading elements (h1, h2, etc.). The component allows you to independently define both the visual and the semantic level of the heading.",
       "path": "docs/design/components/typography/heading/changelog/index.md"
@@ -18975,6 +19790,11 @@
       "name": "Highlight - Overview: Style inheritance",
       "description": "Highlight inherits from its surrounding context. Any inheritable CSS property not explicitly set by the component flows through from the parent.",
       "path": "docs/design/components/typography/highlight/style-inheritance.md"
+    },
+    {
+      "name": "Highlight - Behavior tracking",
+      "description": "Use the Highlight component to highlight one or more substrings within a text.",
+      "path": "docs/design/components/typography/highlight/behavior-tracking/index.md"
     },
     {
       "name": "Highlight - changelog",
@@ -19040,6 +19860,11 @@
       "name": "Link - Overview: Style inheritance",
       "description": "Link applies link color and underline text decoration but otherwise inherits from its surrounding context. Any inheritable CSS property not explicitly set by the component flows through from the…",
       "path": "docs/design/components/typography/link/style-inheritance.md"
+    },
+    {
+      "name": "Link - Behavior tracking",
+      "description": "Use the Link component for navigational purposes within an app or view, such as navigating to another page in the same Dynatrace environment.",
+      "path": "docs/design/components/typography/link/behavior-tracking/index.md"
     },
     {
       "name": "Link - changelog",
@@ -19122,6 +19947,11 @@
       "path": "docs/design/components/typography/list/style-inheritance.md"
     },
     {
+      "name": "List - Behavior tracking",
+      "description": "The List component groups a set of related content in a list and can be arbitrarily nested. List items are preceded by either a consecutive number (for ordered lists) or a bullet point (for unordered…",
+      "path": "docs/design/components/typography/list/behavior-tracking/index.md"
+    },
+    {
       "name": "List - changelog",
       "description": "The List component groups a set of related content in a list and can be arbitrarily nested. List items are preceded by either a consecutive number (for ordered lists) or a bullet point (for unordered…",
       "path": "docs/design/components/typography/list/changelog/index.md"
@@ -19162,6 +19992,11 @@
       "path": "docs/design/components/typography/paragraph/limit-number-of-lines.md"
     },
     {
+      "name": "Paragraph - Behavior tracking",
+      "description": "The Paragraph component displays a block of text with the default text style and supports text truncation.",
+      "path": "docs/design/components/typography/paragraph/behavior-tracking/index.md"
+    },
+    {
       "name": "Paragraph - changelog",
       "description": "The Paragraph component displays a block of text with the default text style and supports text truncation.",
       "path": "docs/design/components/typography/paragraph/changelog/index.md"
@@ -19197,6 +20032,11 @@
       "path": "docs/design/components/typography/strikethrough/style-inheritance.md"
     },
     {
+      "name": "Strikethrough - Behavior tracking",
+      "description": "The Strikethrough component renders text with a line through it. Use it to represent things that are no longer relevant or accurate.",
+      "path": "docs/design/components/typography/strikethrough/behavior-tracking/index.md"
+    },
+    {
       "name": "Strikethrough - changelog",
       "description": "The Strikethrough component renders text with a line through it. Use it to represent things that are no longer relevant or accurate.",
       "path": "docs/design/components/typography/strikethrough/changelog/index.md"
@@ -19230,6 +20070,11 @@
       "name": "Strong - Overview: Style inheritance",
       "description": "Strong applies bold font weight but otherwise inherits from its surrounding context. Any inheritable CSS property not explicitly set by the component flows through from the parent.",
       "path": "docs/design/components/typography/strong/style-inheritance.md"
+    },
+    {
+      "name": "Strong - Behavior tracking",
+      "description": "Use the Strong component to render text in bold type to emphasize it.",
+      "path": "docs/design/components/typography/strong/behavior-tracking/index.md"
     },
     {
       "name": "Strong - changelog",
@@ -19272,6 +20117,21 @@
       "path": "docs/design/components/typography/text/style-inheritance.md"
     },
     {
+      "name": "Text - Behavior tracking",
+      "description": "Use the Text component for text that is rendered without any semantic markup.",
+      "path": "docs/design/components/typography/text/behavior-tracking/index.md"
+    },
+    {
+      "name": "Text - changelog",
+      "description": "Use the Text component for text that is rendered without any semantic markup.",
+      "path": "docs/design/components/typography/text/changelog/index.md"
+    },
+    {
+      "name": "Text - changelog: Updates",
+      "description": "Forms",
+      "path": "docs/design/components/typography/text/changelog/updates.md"
+    },
+    {
       "name": "Text - Properties",
       "description": "Use the Text component for text that is rendered without any semantic markup.",
       "path": "docs/design/components/typography/text/props/index.md"
@@ -19307,9 +20167,19 @@
       "path": "docs/design/components/typography/text-ellipsis/style-inheritance.md"
     },
     {
+      "name": "TextEllipsis - Behavior tracking",
+      "description": "Use the TextEllipsis component to truncate text and show an ellipsis whenever there is insufficient space to render the entire text. While some of our Strato components provide ellipsis out of the…",
+      "path": "docs/design/components/typography/text-ellipsis/behavior-tracking/index.md"
+    },
+    {
       "name": "TextEllipsis - changelog",
       "description": "Use the TextEllipsis component to truncate text and show an ellipsis whenever there is insufficient space to render the entire text. While some of our Strato components provide ellipsis out of the…",
       "path": "docs/design/components/typography/text-ellipsis/changelog/index.md"
+    },
+    {
+      "name": "TextEllipsis - changelog: 3.19.0 (2026-11-26) {#3190}",
+      "description": "Updates",
+      "path": "docs/design/components/typography/text-ellipsis/changelog/3-19-0-2026-11-26-3190.md"
     },
     {
       "name": "TextEllipsis - changelog: 1.16.0 (2026-01-22) {#1160}",
@@ -19425,6 +20295,11 @@
       "name": "AnnotationsChart - Overview: Multiple chart configuration",
       "description": "Given certain situations it can be helpful to share a common chart configuration across several AnnotationsChart instances. To avoid repeating the same configuration in all instances, the…",
       "path": "docs/design/data-visualizations/charts/annotations-chart/multiple-chart-configuration.md"
+    },
+    {
+      "name": "AnnotationsChart - Behavior tracking",
+      "description": "The AnnotationsChart is a visualization tool designed to highlight significant events or data points on a timeline or other graph types. It allows you to annotate specific moments with labels or…",
+      "path": "docs/design/data-visualizations/charts/annotations-chart/behavior-tracking/index.md"
     },
     {
       "name": "AnnotationsChart - Properties",
@@ -19570,6 +20445,11 @@
       "name": "CategoricalBarChart - Overview: Styling",
       "description": "The CategoricalBarChart also accepts custom styling, which can be set using the props className and/or style as in a regular html element.",
       "path": "docs/design/data-visualizations/charts/categorical-bar-chart/styling.md"
+    },
+    {
+      "name": "CategoricalBarChart - Behavior tracking",
+      "description": "The CategoricalBarChart visually displays the frequencies or values of distinct categories using rectangular bars. Each bar's length or height corresponds to the quantity or value associated with a…",
+      "path": "docs/design/data-visualizations/charts/categorical-bar-chart/behavior-tracking/index.md"
     },
     {
       "name": "CategoricalBarChart - Properties",
@@ -19817,6 +20697,11 @@
       "path": "docs/design/data-visualizations/charts/donut-chart/styling.md"
     },
     {
+      "name": "DonutChart - Behavior tracking",
+      "description": "The DonutChart is a variation of a pie chart with a circular shape and a hole in the center. It divides the total amount into proportional slices, each representing a category or value. The key…",
+      "path": "docs/design/data-visualizations/charts/donut-chart/behavior-tracking/index.md"
+    },
+    {
       "name": "DonutChart - Properties",
       "description": "The DonutChart is a variation of a pie chart with a circular shape and a hole in the center. It divides the total amount into proportional slices, each representing a category or value. The key…",
       "path": "docs/design/data-visualizations/charts/donut-chart/props/index.md"
@@ -19895,6 +20780,11 @@
       "name": "GaugeChart - Overview: Styling",
       "description": "The GaugeChart also accepts custom styling, which could be set using the props className and/or style, as a regular html element.",
       "path": "docs/design/data-visualizations/charts/gauge-chart/styling.md"
+    },
+    {
+      "name": "GaugeChart - Behavior tracking",
+      "description": "A Gauge Chart is a circular chart that displays information on a numeric scale. It's great for showing performance metrics or progress towards a goal.",
+      "path": "docs/design/data-visualizations/charts/gauge-chart/behavior-tracking/index.md"
     },
     {
       "name": "GaugeChart - Properties",
@@ -20010,6 +20900,11 @@
       "name": "HistogramChart - Overview: Styling",
       "description": "The HistogramChart also accepts custom styling, which can be set using the props className and/or style as in a regular html element.",
       "path": "docs/design/data-visualizations/charts/histogram-chart/styling.md"
+    },
+    {
+      "name": "HistogramChart - Behavior tracking",
+      "description": "A HistogramChart is a type of graph that represents the distribution of numerical data. It’s constructed by dividing the entire range of values into a series of intervals—known as bins and then…",
+      "path": "docs/design/data-visualizations/charts/histogram-chart/behavior-tracking/index.md"
     },
     {
       "name": "HistogramChart - Properties",
@@ -20167,6 +21062,11 @@
       "path": "docs/design/data-visualizations/charts/honeycomb-chart/formatter-and-unit.md"
     },
     {
+      "name": "HoneycombChart - Behavior tracking",
+      "description": "The HoneycombChart displays data in a grid of tiles (shaped as hexagons, squares, or circles), one tile per datapoint.",
+      "path": "docs/design/data-visualizations/charts/honeycomb-chart/behavior-tracking/index.md"
+    },
+    {
       "name": "HoneycombChart - Properties",
       "description": "The HoneycombChart displays data in a grid of tiles (shaped as hexagons, squares, or circles), one tile per datapoint.",
       "path": "docs/design/data-visualizations/charts/honeycomb-chart/props/index.md"
@@ -20262,6 +21162,11 @@
       "path": "docs/design/data-visualizations/charts/meter-bar-chart/styling.md"
     },
     {
+      "name": "MeterBarChart - Behavior tracking",
+      "description": "The MeterBarChart provides a lightweight and simple visualization progress toward a completion, consumption of a total, etc. It consists of a horizontal bar that gradually fills up with color or…",
+      "path": "docs/design/data-visualizations/charts/meter-bar-chart/behavior-tracking/index.md"
+    },
+    {
       "name": "MeterBarChart - Properties",
       "description": "The MeterBarChart provides a lightweight and simple visualization progress toward a completion, consumption of a total, etc. It consists of a horizontal bar that gradually fills up with color or…",
       "path": "docs/design/data-visualizations/charts/meter-bar-chart/props/index.md"
@@ -20345,6 +21250,11 @@
       "name": "MultiMeterBarChart - Overview: Styling",
       "description": "The MultiMeterBarChart also accepts custom styling, which could be set using the props className and/or style, as a regular html element",
       "path": "docs/design/data-visualizations/charts/multi-meter-bar-chart/styling.md"
+    },
+    {
+      "name": "MultiMeterBarChart - Behavior tracking",
+      "description": "The MultiMeterBarChart is a more complex version of the single meter bar, it allows for different data inputs to be considered when presenting progress toward a goal, consumption of a total, etc.",
+      "path": "docs/design/data-visualizations/charts/multi-meter-bar-chart/behavior-tracking/index.md"
     },
     {
       "name": "MultiMeterBarChart - Properties",
@@ -20440,6 +21350,11 @@
       "name": "PieChart - Overview: Styling",
       "description": "The PieChart also accepts custom styling, which could be set using the props className and/or style, as a regular html element",
       "path": "docs/design/data-visualizations/charts/pie-chart/styling.md"
+    },
+    {
+      "name": "PieChart - Behavior tracking",
+      "description": "The PieChart visualizes data proportions in a circular chart. It divides a circle into slices, with each slice representing a specific category or value.",
+      "path": "docs/design/data-visualizations/charts/pie-chart/behavior-tracking/index.md"
     },
     {
       "name": "PieChart - Properties",
@@ -20557,6 +21472,11 @@
       "path": "docs/design/data-visualizations/charts/single-value/render-multiple-singlevalues-in-a-grid.md"
     },
     {
+      "name": "SingleValue - Behavior tracking",
+      "description": "The SingleValue is a simple and concise representation of a single data point or metric , which can either be a text or a number.",
+      "path": "docs/design/data-visualizations/charts/single-value/behavior-tracking/index.md"
+    },
+    {
       "name": "SingleValue - Properties",
       "description": "The SingleValue is a simple and concise representation of a single data point or metric , which can either be a text or a number.",
       "path": "docs/design/data-visualizations/charts/single-value/props/index.md"
@@ -20650,6 +21570,11 @@
       "name": "Sparkline - Overview: Series range",
       "description": "The Sparkline component supports curve prop only in the line and area variant. By default, this value is set to linear showing sharp corners in the joins of the lines. It can also be set to smooth…",
       "path": "docs/design/data-visualizations/charts/sparkline/series-range.md"
+    },
+    {
+      "name": "Sparkline - Behavior tracking",
+      "description": "The Sparkline is a compact and simple data visualization that displays a trend or pattern of data in a small, condensed format. It typically consists of a single line or area graph, without axes or…",
+      "path": "docs/design/data-visualizations/charts/sparkline/behavior-tracking/index.md"
     },
     {
       "name": "Sparkline - Properties",
@@ -20812,6 +21737,11 @@
       "path": "docs/design/data-visualizations/charts/timeseries-chart/styling.md"
     },
     {
+      "name": "TimeseriesChart - Behavior tracking",
+      "description": "The TimeseriesChart visually represents data in sequential order of time. It's used to observe trends, patterns, and fluctuations in the data over a specific time period.",
+      "path": "docs/design/data-visualizations/charts/timeseries-chart/behavior-tracking/index.md"
+    },
+    {
       "name": "TimeseriesChart - Properties",
       "description": "The TimeseriesChart visually represents data in sequential order of time. It's used to observe trends, patterns, and fluctuations in the data over a specific time period.",
       "path": "docs/design/data-visualizations/charts/timeseries-chart/props/index.md"
@@ -20972,6 +21902,11 @@
       "path": "docs/design/data-visualizations/charts/top-list/size.md"
     },
     {
+      "name": "TopList - Behavior tracking",
+      "description": "Strato sets these data-dt-* attributes on the DOM elements of the component, so that Real User Monitoring can track user interactions. They cannot be changed by the consuming application.",
+      "path": "docs/design/data-visualizations/charts/top-list/behavior-tracking/index.md"
+    },
+    {
       "name": "TopList - Properties",
       "description": "TopListProps",
       "path": "docs/design/data-visualizations/charts/top-list/props/index.md"
@@ -21065,6 +22000,11 @@
       "name": "TreeMap - Overview: Styling",
       "description": "The TreeMap also accepts custom styling, which could be set using the props className and/or style, as a regular html element",
       "path": "docs/design/data-visualizations/charts/tree-map/styling.md"
+    },
+    {
+      "name": "TreeMap - Behavior tracking",
+      "description": "The TreeMap visualizes the distribution of hierarchical data. It uses nested rectangles of different sizes and colors to show how much each category or subcategory contributes to the whole data set.",
+      "path": "docs/design/data-visualizations/charts/tree-map/behavior-tracking/index.md"
     },
     {
       "name": "TreeMap - Properties",
@@ -21397,6 +22337,11 @@
       "path": "docs/design/data-visualizations/charts/xy-chart-rect-series/props/xychart-rectseries.md"
     },
     {
+      "name": "XYChart - Behavior tracking",
+      "description": "The XYChart encompasses various types of charts that utilize both x-axis and y-axis for data representation, designed to visually display and analyze data that involve two numerical variables.",
+      "path": "docs/design/data-visualizations/charts/xy-chart/behavior-tracking/index.md"
+    },
+    {
       "name": "XYChart - Properties",
       "description": "The XYChart encompasses various types of charts that utilize both x-axis and y-axis for data representation, designed to visually display and analyze data that involve two numerical variables.",
       "path": "docs/design/data-visualizations/charts/xy-chart/props/index.md"
@@ -21610,6 +22555,11 @@
       "name": "MapView - Overview: Use cases",
       "description": "The minimal representation of a MapView component is a base layer that contains a world map.",
       "path": "docs/design/data-visualizations/geo-maps/map-view/use-cases.md"
+    },
+    {
+      "name": "MapView - Browser limitation: Browser limitation",
+      "description": "The MapView component uses WebGL for rendering. Browsers impose implementation-dependent limits on simultaneous WebGL contexts. Opening many maps or browser tabs can exceed the available limit…",
+      "path": "docs/design/data-visualizations/geo-maps/map-view/browser-limitation/browser-limitation.md"
     },
     {
       "name": "MapView - Chart interactions",
@@ -24185,6 +25135,66 @@
       "name": "Design a UI for workflow actions: Deprecation of workflow actions",
       "description": "If a workflow action becomes deprecated, you will need to communicate this information to your users.",
       "path": "docs/develop/guides/workflows/design-ui-for-workflow-actions/deprecation-of-workflow-actions.md"
+    },
+    {
+      "name": "Add connection management to your app",
+      "description": "If your app integrates with a third-party service such as Slack, Jira, or ServiceNow, users need a way to authenticate to that service. With connections, users store reusable sets of credentials under…",
+      "path": "docs/develop/guides/workflows/manage-connections/index.md"
+    },
+    {
+      "name": "Add connection management to your app: What are connectors and connections?",
+      "description": "A connector defines an integration type, for example GitHub or Jira Cloud, and specifies the fields a connection needs, such as URL, API token, or authentication method.",
+      "path": "docs/develop/guides/workflows/manage-connections/what-are-connectors-and-connections.md"
+    },
+    {
+      "name": "Add connection management to your app: Prerequisites",
+      "description": "A Dynatrace app scaffolded with the App Toolkit. See First app in 5 minutes if you're starting from scratch.; Familiarity with add-on intents. The Workflows app uses them to open your connection form.",
+      "path": "docs/develop/guides/workflows/manage-connections/prerequisites.md"
+    },
+    {
+      "name": "Add connection management to your app: Install the package",
+      "description": "The package has peer dependencies that your app must include. The App Toolkit scaffolding installs most of them. Make sure all of them are available",
+      "path": "docs/develop/guides/workflows/manage-connections/install-the-package.md"
+    },
+    {
+      "name": "Add connection management to your app: 1. Define the connection settings schema",
+      "description": "Connections are stored as app settings. Create a JSON schema file in settings/schemas/ that describes what a connection requires. This guide uses connection as the schemaId. The components and intents…",
+      "path": "docs/develop/guides/workflows/manage-connections/1-define-the-connection-settings-schema.md"
+    },
+    {
+      "name": "Add connection management to your app: 2. Build the connection form",
+      "description": "The connection form is a React component that you implement with your service-specific fields. The package provides ConnectionSettingFormIntent, which wraps your form and handles the add-on intent…",
+      "path": "docs/develop/guides/workflows/manage-connections/2-build-the-connection-form.md"
+    },
+    {
+      "name": "Add connection management to your app: 3. Show a connections overview in your app",
+      "description": "The ConnectionOverview component renders a table of connections with built-in create, edit, and delete actions. Place it inside a settings widget so users can manage their connections from the app's…",
+      "path": "docs/develop/guides/workflows/manage-connections/3-show-a-connections-overview-in-your-app.md"
+    },
+    {
+      "name": "Add connection management to your app: 4. Register the connection intents in your app manifest",
+      "description": "Connection management relies on two reserved add-on intents that the Workflows engine fires when users select Create new connection or Edit connection in the AutomationConnectionPicker. Register both…",
+      "path": "docs/develop/guides/workflows/manage-connections/4-register-the-connection-intents-in-your-app-manifest.md"
+    },
+    {
+      "name": "Add connection management to your app: 5. Use connections in a workflow action",
+      "description": "After you deploy your connector app, users find the connections overview in the Settings app, in the Apps overview. Workflow action developers can let users pick a connection with…",
+      "path": "docs/develop/guides/workflows/manage-connections/5-use-connections-in-a-workflow-action.md"
+    },
+    {
+      "name": "Add connection management to your app: Troubleshoot connection management",
+      "description": "The overview shows \"Connections cannot be displayed: owner is missing\"; Saving an edited connection fails with a \"re-enter the token\" message; Users see \"You'll need some additional permissions to…",
+      "path": "docs/develop/guides/workflows/manage-connections/troubleshoot-connection-management.md"
+    },
+    {
+      "name": "Add connection management to your app: Access control",
+      "description": "By default, users can only see and manage connections they own (ownerBasedAccessControl: true). Administrators can configure additional access control in their Dynatrace environment settings. For…",
+      "path": "docs/develop/guides/workflows/manage-connections/access-control.md"
+    },
+    {
+      "name": "Add connection management to your app: Further reading",
+      "description": "Built-in connectors: ready-made connectors for common services; Design a UI for workflow actions: build the workflow action widget that uses a connection picker; Add-on intents: the overlay pattern…",
+      "path": "docs/develop/guides/workflows/manage-connections/further-reading.md"
     },
     {
       "name": "Test custom actions",
@@ -61395,6 +62405,46 @@
       "name": "Settings: Enums",
       "description": "~~BiComparableContainerConstraintType~~; Enum keys; ~~ByteSizeLimitConstraintType~~; Enum keys; ~~ComplexTypeType~~; Enum keys; ~~ConstraintViolationParameterLocation~~; Enum keys…",
       "path": "docs/develop/sdks/client-settings/enums.md"
+    },
+    {
+      "name": "Settings: V2",
+      "description": "Manage Dynatrace settings through a schema-driven API for storing, querying, and maintaining configuration objects.",
+      "path": "docs/develop/sdks/client-settings/v2/index.md"
+    },
+    {
+      "name": "Settings: V2: settingsHistoryClient",
+      "description": "listSettingsHistory; Parameters; Returns; Throws",
+      "path": "docs/develop/sdks/client-settings/v2/settingshistoryclient.md"
+    },
+    {
+      "name": "Settings: V2: settingsInteractiveEditingSupportClient",
+      "description": "generateSchemaDefaultValue; Parameters; Returns; Throws; summarizeSettingsValue; Parameters; Returns; Throws; validateSettingsContainer; Parameters; Returns; Throws; validateSettingsProperty…",
+      "path": "docs/develop/sdks/client-settings/v2/settingsinteractiveeditingsupportclient.md"
+    },
+    {
+      "name": "Settings: V2: settingsObjectsClient",
+      "description": "deleteSettingsObject; Parameters; Returns; Throws; getSettingsObject; Parameters; Returns; Throws; listEffectiveSettingsValues; Parameters; Returns; Throws; listSettingsObjects; Parameters; Returns…",
+      "path": "docs/develop/sdks/client-settings/v2/settingsobjectsclient.md"
+    },
+    {
+      "name": "Settings: V2: settingsPermissionsClient",
+      "description": "addSettingsObjectAccessorPermissions; Parameters; Returns; Throws; deleteSettingsObjectAccessorPermissions; Parameters; Returns; Throws; deleteSettingsObjectAllUsersPermissions; Parameters; Returns…",
+      "path": "docs/develop/sdks/client-settings/v2/settingspermissionsclient.md"
+    },
+    {
+      "name": "Settings: V2: settingsSchemasClient",
+      "description": "getSchemaDefinition; Parameters; Returns; Throws; listSchemaDefinitions; Parameters; Returns; Throws",
+      "path": "docs/develop/sdks/client-settings/v2/settingsschemasclient.md"
+    },
+    {
+      "name": "Settings: V2: Types",
+      "description": "AccessorPermissions; AccessorPermissionsList; BiComparableContainerConstraint; ByteSizeLimitConstraint; ComplexType; ComplexTypeProperties; ConstraintViolation; CustomContainerValidationRequest…",
+      "path": "docs/develop/sdks/client-settings/v2/types.md"
+    },
+    {
+      "name": "Settings: V2: Enums",
+      "description": "~~BiComparableContainerConstraintType~~; Enum keys; ~~ByteSizeLimitConstraintType~~; Enum keys; ~~ComplexTypeType~~; Enum keys; ~~ConstraintViolationParameterLocation~~; Enum keys…",
+      "path": "docs/develop/sdks/client-settings/v2/enums.md"
     },
     {
       "name": "State",

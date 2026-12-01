@@ -17,3 +17,4 @@ Use the generated sample as a template for customizations.
 - [Design a UI for workflow actions](https://public-developer.central.internal.dynatrace.com/develop/guides/workflows/design-ui-for-workflow-actions.md): A step-by-step guide on how to design a custom workflow action
 - [Test custom actions](https://public-developer.central.internal.dynatrace.com/develop/guides/workflows/test-custom-actions.md): Test your custom workflow actions within Dynatrace Apps.
 - [Use intents for Workflows](https://public-developer.central.internal.dynatrace.com/develop/guides/workflows/use-intents.md): Use intents provided by the Workflows app.
+- [Add connection management to your app](https://public-developer.central.internal.dynatrace.com/develop/guides/workflows/manage-connections.md): Let users of your app store credentials for services like Slack, Jira, or ServiceNow as named connections that workflow actions reference by name instead of handling secrets.

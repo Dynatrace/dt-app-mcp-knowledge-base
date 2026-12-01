@@ -1,3 +1,3 @@
 ## When not to use
 
-- For standalone pages or simple single-page apps with no top-level navigation.
+- For pages that aren't part of an app, such as standalone web pages outside the Dynatrace platform.

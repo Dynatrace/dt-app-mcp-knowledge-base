@@ -19,30 +19,13 @@ To configure the x-axis, add `XYChart.XAxis` to the xy chart.
 
 ```ts
 export declare type XYChartXAxisProps = XYChartAxisProps & {
-    /**
-     * Whether the tick labels are displayed in a 'vertical' or 'horizontal' layout.
-     * @defaultValue 'horizontal'
-     */
     tickLabelLayout?: TickLabelLayout;
-    /** The position for the xy chart x-axis */
     position: XYChartXAxisPosition;
-    /** If true, the zoom interaction will be disabled
-     * @defaultValue false
-     */
     disableZoom?: boolean;
-    /** If true, the pan interaction will be disabled
-     * @defaultValue false
-     */
     disablePan?: boolean;
-    /** Sets the new zoom and pan domain boundaries, overwriting the ones that come from the data */
     initialZoom?: [Date, Date] | [number, number];
-    /** Sets the domain of the axis to start at the specified values */
     currentZoom?: [Date, Date] | [number, number];
-    /** If true, the chart will be able to zoom and pan outside the set boundaries
-     * @defaultValue false
-     */
     infiniteZoom?: boolean;
-    /** Handler triggered when there is a change on the time domain caused by a zoom action */
     onZoomChange?: ZoomChangeHandler;
 };
 ```
@@ -77,9 +60,6 @@ To customise the toolbar, add `XYChart.Toolbar` to the xy chart.
 
 ```ts
 export declare type XYChartToolbarProps = Omit<ChartToolbarConfig, 'downloadData'> & {
-    /** Decides if the toolbar is visible or hidden
-     * @defaultValue false
-     */
     hidden?: boolean;
 };
 ```
@@ -130,37 +110,12 @@ export declare type XYChartToolbarProps = Omit<ChartToolbarConfig, 'downloadData
 
 ```ts
 export declare type XYChartDotSeriesProps = XYChartSeriesBaseProps & ShapeColorSelectionProp & {
-    /**
-     * Series name.
-     * @deprecated - Use nameAccessor instead. This key will be removed in a future release.
-     */
     name?: string;
-    /**
-     * Accessor function to retrieve the data for the x1.
-     */
     x1Accessor?: string;
-    /**
-     * Accessor function to retrieve the data for the y1.
-     */
     y1Accessor?: string;
-    /**
-     * Series ID accessor.
-     */
     seriesIdAccessor?: string;
-    /**
-     * Series name accessor.
-     */
     nameAccessor?: string;
-    /**
-     * Custom actions to be shown in the tooltip and legend.
-     * For tooltip, information about the selected datapoint is displayed.
-     * For legend, the first parameter returns the first datapoint of the series and the second parameter returns the series object.
-     */
     actions?: (datapoint: XYChartDotSeriesActionItem, series?: XYChartDotSeries) => SeriesActionsTemplate;
-    /**
-     * Determines the visual appearance of the dot, such as 'circle', 'square', 'diamond', or 'triangle'.
-     * @defaultValue 'circle'
-     */
     shape?: PointShapeType;
 };
 ```
@@ -173,36 +128,12 @@ export declare type XYChartDotSeriesProps = XYChartSeriesBaseProps & ShapeColorS
 
 ```ts
 export declare type XYChartLineSeriesProps = Omit<XYChartSeriesBaseProps, 'colorPalette'> & ShapeColorSelectionProp & {
-    /**
-     * Accessor function to retrieve the data for the x1.
-     */
     x1Accessor?: string;
-    /**
-     * Accessor function to retrieve the data for the y1.
-     */
     y1Accessor?: string;
-    /**
-     * Series ID accessor.
-     */
     seriesIdAccessor: string;
-    /**
-     * Series name accessor.
-     */
     nameAccessor: string;
-    /**
-     * Custom actions to be shown in the tooltip and legend.
-     * For tooltip, information about the selected datapoint is displayed.
-     * For legend, the first parameter returns the first datapoint of the series and the second parameter returns the series object.
-     */
     actions?: (datapoint: XYChartLineSeriesActionItem, series?: XYChartLineSeries) => SeriesActionsTemplate;
-    /**
-     * Show the datapoints always, never or auto based on a threshold amount.
-     * @defaultValue 'auto'
-     */
     pointsDisplay?: PointsDisplay;
-    /**
-     * Line interpolation curve type
-     */
     curve?: XYChartSeriesCurve;
 };
 ```

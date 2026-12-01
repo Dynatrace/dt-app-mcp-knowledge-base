@@ -17,3 +17,5 @@ import { lookupDataClient } from '@dynatrace-sdk/client-resource-store';
 **lookupDataClient.delete(config): Promise\<void>**
 
 Delete file.
+
+**Required scope:** storage:files:delete

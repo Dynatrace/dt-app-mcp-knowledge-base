@@ -63,4 +63,4 @@ const Basic = () => {
 >
 > `AppHeader.NavItems`, `AppHeader.NavItem` and `AppHeader.AppNavLink` have been renamed for better discoverability.
 >
-> The old names still work like before and can be used interchangeably.
+> The old names still work as before and can be used interchangeably.

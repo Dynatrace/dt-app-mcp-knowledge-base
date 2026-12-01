@@ -1,3 +1,4 @@
 ## When to use
 
-- When users need to sort, filter, paginate, or interact with large or complex datasets.
+- For [data-heavy tables](#data-heavy-table) that users explore in depth.
+- For [structured lists](#structured-list) that give users a quick overview of available resources.

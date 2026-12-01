@@ -7,6 +7,8 @@ The `DQLEditor` supports folding of multi-line block comments (`/*…*/`) and su
 - Fold all: `Ctrl+Alt+[` (Windows/Linux) / `Control+Option+[` (macOS).
 - Unfold all: `Ctrl+Alt+]` (Windows/Linux) / `Control+Option+]` (macOS).
 
+The fold buttons next to the line numbers come right after the editor in the focus order. Use the arrow keys to move between them.
+
 ### Controlled
 
 To control which blocks are folded from outside the `DQLEditor`, pass an array of character start positions to the `folding` prop.

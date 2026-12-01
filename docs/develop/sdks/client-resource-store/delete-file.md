@@ -47,3 +47,5 @@ const data = await lookupDataClient.delete({
 **lookupDataClient.upload(config): Promise\<[ResourceUploadResponse](#resourceuploadresponse)>**
 
 Upload lookup data
+
+**Required scope:** storage:files:write

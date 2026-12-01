@@ -3,7 +3,7 @@
 Run the automated migration tool first to apply all available codemods for this release:
 
 ```bash
-dt-app update @dynatrace/strato-components
+dt-app update @dynatrace/strato-geo
 ```
 
 Sections marked **Automated by codemod** below have already been applied — verify the result rather than applying them manually. Sections without that marker require manual code changes.

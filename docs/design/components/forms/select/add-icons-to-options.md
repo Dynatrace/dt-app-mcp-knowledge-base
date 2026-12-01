@@ -1,6 +1,6 @@
 ## Add icons to options
 
-The `Select.SelectOption` component allows adding icons in front of the option node with the `Select.Prefix` or after it with the `Select.Suffix`. The same can be done to add prefix and suffix icons inside the `Select.DisplayValue` slot, as shown [above](https://public-developer.central.internal.dynatrace.com/design/components/forms/Select.md#show-custom-display-value).
+You can add an icon before an option's label with `Select.Prefix` or after it with `Select.Suffix` inside `Select.Option`. `Select.Prefix` can also be used inside the `Select.DisplayValue` slot, as shown [above](https://public-developer.central.internal.dynatrace.com/design/components/forms/Select.md#show-custom-display-value).
 
 **PrefixSuffix**
 

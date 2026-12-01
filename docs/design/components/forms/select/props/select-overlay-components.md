@@ -42,16 +42,9 @@ export declare type SelectGroupLabelProps = PropsWithChildren<unknown> & Styling
 
 ```ts
 export declare type SelectFilterProps = StylingProps & DataTestId & BehaviorTrackingProps & {
-    /**
-     * Flag indicating if the client-side filtering should be disabled or not.
-     * @defaultValue false
-     **/
     disableFiltering?: boolean;
-    /** Defines the default filter string. */
     defaultValue?: string;
-    /** Defines the filter string value. */
     value?: string;
-    /** The callback is triggered when the filterValue changes. */
     onChange?: (filterValue: string) => void;
 };
 ```

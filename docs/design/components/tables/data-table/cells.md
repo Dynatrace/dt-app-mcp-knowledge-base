@@ -155,6 +155,7 @@ const data = new Array(5).fill(0).map(() => ({
  * Showcasing how to customize the cell rendering via column definitions.
  */
 const CustomCellRendering = () => {
+  // Not memoized: these cells are cheap, so React.memo would cost more than it saves.
   const columns = useMemo<DataTableColumnDef<(typeof data)[number]>[]>(
     () => [
       {
@@ -215,6 +216,101 @@ const CustomCellRendering = () => {
         header: 'Timestamp',
         accessor: 'timestamp',
         id: 'timestamp',
+      },
+    ],
+    [],
+  );
+
+  return <DataTable columns={columns} data={data}></DataTable>;
+};
+```
+
+### Memoize expensive custom cells
+
+A custom cell renders again every time its row renders, for example when the table receives new `data` or when you scroll sideways. The table can't skip custom cells on its own, because a custom cell can read values from outside its row. If your cells render many components or compute values, wrap their content in a component with `React.memo` so that it only renders when its values change:
+
+- Keep the function you pass to `cell` lightweight. It runs every time the row renders, so let it only pass values to the memoized component.
+- Pass primitive values, such as strings and numbers, or objects that keep their reference between renders. Because `React.memo` compares props by reference, a new object on every render makes the component render again.
+
+**MemoizedCustomCells**
+
+```tsx
+import { randDomainName, randNumber, seed } from '@ngneat/falso';
+import { memo, useMemo } from 'react';
+
+import { Chip } from '@dynatrace/strato-components/content';
+import { Flex } from '@dynatrace/strato-components/layouts';
+import {
+  DataTable,
+  type DataTableColumnDef,
+} from '@dynatrace/strato-components/tables';
+import { Text } from '@dynatrace/strato-components/typography';
+
+seed('1234');
+
+const data = new Array(5).fill(0).map(() => ({
+  host: `et-demo-${randDomainName()}`,
+  cpuUsage: randNumber({ min: 5, max: 98 }),
+  memoryUsage: randNumber({ min: 10, max: 95 }),
+}));
+
+function getUsageLevel(peakUsage: number) {
+  if (peakUsage > 90) {
+    return { color: 'critical', label: 'Critical' } as const;
+  }
+  if (peakUsage > 70) {
+    return { color: 'warning', label: 'High' } as const;
+  }
+  return { color: 'success', label: 'Normal' } as const;
+}
+
+// highlight-next-line
+const UsageCell = memo(function UsageCell({
+  cpuUsage,
+  memoryUsage,
+}: {
+  cpuUsage: number;
+  memoryUsage: number;
+}) {
+  const level = getUsageLevel(Math.max(cpuUsage, memoryUsage));
+  return (
+    <DataTable.DefaultCell>
+      <Flex alignItems="center" gap={8}>
+        <Chip size="condensed" color={level.color}>
+          {level.label}
+        </Chip>
+        <Text>
+          CPU {cpuUsage}%, memory {memoryUsage}%
+        </Text>
+      </Flex>
+    </DataTable.DefaultCell>
+  );
+});
+
+/**
+ * Showcasing how to memoize the content of an expensive custom cell.
+ */
+const MemoizedCustomCells = () => {
+  const columns = useMemo<DataTableColumnDef<(typeof data)[number]>[]>(
+    () => [
+      {
+        header: 'Host',
+        accessor: 'host',
+        id: 'host',
+      },
+      {
+        header: 'Usage',
+        accessor: 'cpuUsage',
+        id: 'usage',
+        width: 320,
+        // highlight-start
+        cell: ({ rowData }) => (
+          <UsageCell
+            cpuUsage={rowData.cpuUsage}
+            memoryUsage={rowData.memoryUsage}
+          />
+        ),
+        // highlight-end
       },
     ],
     [],

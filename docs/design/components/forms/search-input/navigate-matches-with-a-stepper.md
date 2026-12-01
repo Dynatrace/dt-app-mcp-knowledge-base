@@ -30,6 +30,7 @@ import { Highlight } from '@dynatrace/strato-components/typography';
 
 const SearchContext = createContext('');
 
+// Not memoized: this cell is cheap, so React.memo would cost more than it saves.
 const NameCell = ({ value }: { value: string }) => {
   const searchValue = useContext(SearchContext);
   return (

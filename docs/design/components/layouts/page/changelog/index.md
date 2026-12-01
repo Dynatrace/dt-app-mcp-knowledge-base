@@ -8,4 +8,4 @@ The `Page` component provides the basic layout for your app with slots for a hea
 
 Check out the [UI and design guidelines](https://public-developer.central.internal.dynatrace.com/design/patterns/app-structure.md#page) for more information on how to structure your app using the page.
 
-Package `@dynatrace/strato-components`, latest version **3.18.0**. Below are the changes to `Page`. See [Components changelog](https://public-developer.central.internal.dynatrace.com/changelogs/design-system/components-changelog.md) for all changes to the package.
+Package `@dynatrace/strato-components`, latest version **3.19.0**. Below are the changes to `Page`. See [Components changelog](https://public-developer.central.internal.dynatrace.com/changelogs/design-system/components-changelog.md) for all changes to the package.

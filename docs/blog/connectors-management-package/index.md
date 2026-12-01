@@ -1,0 +1,1 @@
+Say your app sends alerts to Slack or creates tickets in Jira. Every user has to give it access to their own account. `@dynatrace/connectors-management` is a new package that takes care of this, so you can focus on the integration itself. The [Add connection management to your app](pathname:///develop/guides/workflows/manage-connections/) guide shows you how.

@@ -6,7 +6,6 @@ The `FilterField.Suggestions` component to render a list of suggestions is optio
 
 ```ts
 export declare type FilterFieldSuggestionsProps = WithChildren & StylingProps & DataTestId & BehaviorTrackingProps & {
-    /** Whether the suggestions are loading. If true, a loading indicator is shown and otherwise the suggestions are shown. */
     loading?: boolean;
 };
 ```

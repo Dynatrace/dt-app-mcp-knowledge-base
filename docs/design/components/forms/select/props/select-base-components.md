@@ -8,20 +8,8 @@ The `Select.Content` wraps all the custom content of the overlay, including the 
 
 ```ts
 export declare type SelectContentProps = PropsWithChildren<unknown> & StylingProps & DataTestId & BehaviorTrackingProps & {
-    /**
-     * The current loading state of the Select.Content. If true, a loading icon is shown.
-     * @defaultValue false
-     */
     loading?: boolean;
-    /**
-     * The width of the Select.Content (overlay). By default it has a min-width of 96px and adjusts to the size of the trigger.
-     * @defaultValue 'trigger'
-     */
     width?: SelectContentWidthOptionsType;
-    /**
-     * Whether the selected options are reordered to the top of the options.
-     * @defaultValue false
-     */
     showSelectedOptionsFirst?: boolean;
 };
 ```
@@ -38,7 +26,7 @@ export declare type SelectPrefixProps = PropsWithChildren<unknown> & StylingProp
 
 ### Select.Suffix
 
-The `Select.Suffix` component can only be used inside the `Select.DisplayValue` component or the `Select.Option` component.
+The `Select.Suffix` component can only be used inside the `Select.Option` component.
 
 **`SelectSuffixProps`**
 

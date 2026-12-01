@@ -1,11 +1,11 @@
 {
   "$schema": "https://raw.githubusercontent.com/dynatrace/dt-app-mcp-knowledge-base/main/schemas/meta.schema.json",
-  "generatedAt": "2026-11-27T03:25:58.322Z",
+  "generatedAt": "2026-12-01T03:35:55.051Z",
   "sources": [
     {
       "url": "https://developer.dynatrace.com/blog.md",
-      "downloadHash": "cf7014bb6c8d175429e58b8f3a7332c0c4d86942a4aa2fab0e89aced546d33dd",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "9471e503fcfccdc149b69dc4871d4781ad8038ca8abbc502a507f5d9d169fa78",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/blog/index.md"
       ]
@@ -26,6 +26,18 @@
       "downloadHash": "0000000000000000000000000000000000000000000000000000000000000000",
       "downloadedAt": "1970-01-01T00:00:00.000Z",
       "chunkPaths": []
+    },
+    {
+      "url": "https://developer.dynatrace.com/blog/connectors-management-package.md",
+      "downloadHash": "dac23686884b88fdcf6ccf1ee257f7e4cc28b2493d887062b747a1855308b98e",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/blog/connectors-management-package/index.md",
+        "docs/blog/connectors-management-package/set-up-once-reuse-everywhere.md",
+        "docs/blog/connectors-management-package/what-you-get.md",
+        "docs/blog/connectors-management-package/see-it-in-action.md",
+        "docs/blog/connectors-management-package/learn-more.md"
+      ]
     },
     {
       "url": "https://developer.dynatrace.com/blog/custom-page-titles.md",
@@ -460,17 +472,22 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/design-system/components-changelog.md",
-      "downloadHash": "c50341585de0bd711385acb45ebf6e3242691f0c0d9b82852a85cc36627b5a1c",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "0fdb0acbddb1fc2377957a447f1acf91be36735d3179c82875cc5ca387dd6c2e",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
+        "docs/changelogs/design-system/components-changelog/3-19-0-2026-11-26-3190.md",
+        "docs/changelogs/design-system/components-changelog/3-18-1-2026-11-23-3181.md",
         "docs/changelogs/design-system/components-changelog/3-18-0-2026-11-12-3180.md",
+        "docs/changelogs/design-system/components-changelog/3-17-3-2026-11-23-3173.md",
         "docs/changelogs/design-system/components-changelog/3-17-2-2026-11-04-3172.md",
         "docs/changelogs/design-system/components-changelog/3-17-1-2026-11-02-3171.md",
         "docs/changelogs/design-system/components-changelog/3-17-0-2026-10-29-3170.md",
+        "docs/changelogs/design-system/components-changelog/3-16-5-2026-11-23-3165.md",
         "docs/changelogs/design-system/components-changelog/3-16-4-2026-11-04-3164.md",
         "docs/changelogs/design-system/components-changelog/3-16-2-2026-10-30-3162.md",
         "docs/changelogs/design-system/components-changelog/3-16-1-2026-10-21-3161.md",
         "docs/changelogs/design-system/components-changelog/3-16-0-2026-10-16-3160.md",
+        "docs/changelogs/design-system/components-changelog/3-15-7-2026-11-23-3157.md",
         "docs/changelogs/design-system/components-changelog/3-15-6-2026-11-04-3156.md",
         "docs/changelogs/design-system/components-changelog/3-15-5-2026-11-02-3155.md",
         "docs/changelogs/design-system/components-changelog/3-15-4-2026-10-21-3154.md",
@@ -644,11 +661,35 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/design-system/components-changelog/agentic-update/3.17.0.md",
-      "downloadHash": "e24e7bcc485ced03e427aa62cb063af9ed4e35cf098026fb6e0051facaa0948a",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "aad712c15bb8dece18cf0f6cd0cc3024726e72d7594b7b26d2fd45747e0aefaa",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/changelogs/design-system/components-changelog/agentic-update/3-17-0/index.md",
-        "docs/changelogs/design-system/components-changelog/agentic-update/3-17-0/automated-migrations.md"
+        "docs/changelogs/design-system/components-changelog/agentic-update/3-17-0/automated-migrations.md",
+        "docs/changelogs/design-system/components-changelog/agentic-update/3-17-0/modes.md",
+        "docs/changelogs/design-system/components-changelog/agentic-update/3-17-0/opt-in-features-in-this-release.md"
+      ]
+    },
+    {
+      "url": "https://developer.dynatrace.com/changelogs/design-system/components-changelog/agentic-update/3.18.0.md",
+      "downloadHash": "2cbec128e3e6eeaf33ad7500057f039c0a824d2caf05c35e774e6ef37c7052b2",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/changelogs/design-system/components-changelog/agentic-update/3-18-0/index.md",
+        "docs/changelogs/design-system/components-changelog/agentic-update/3-18-0/automated-migrations.md",
+        "docs/changelogs/design-system/components-changelog/agentic-update/3-18-0/modes.md",
+        "docs/changelogs/design-system/components-changelog/agentic-update/3-18-0/opt-in-features-in-this-release.md"
+      ]
+    },
+    {
+      "url": "https://developer.dynatrace.com/changelogs/design-system/components-changelog/agentic-update/3.19.0.md",
+      "downloadHash": "a35c31e12d851f851b467f17f4fac84f87f54f7b8e7792c3223cf63cba805935",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/changelogs/design-system/components-changelog/agentic-update/3-19-0/index.md",
+        "docs/changelogs/design-system/components-changelog/agentic-update/3-19-0/automated-migrations.md",
+        "docs/changelogs/design-system/components-changelog/agentic-update/3-19-0/modes.md",
+        "docs/changelogs/design-system/components-changelog/agentic-update/3-19-0/opt-in-features-in-this-release.md"
       ]
     },
     {
@@ -976,18 +1017,22 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/design-system/geo-changelog.md",
-      "downloadHash": "0b04cb83e75f76a80d87cd7ec1db1c36c7663536b801c1c36f5efe25ebf064fb",
-      "downloadedAt": "2026-11-25T03:27:30.657Z",
+      "downloadHash": "405cc9b30d5afb21677292cd88e5fa123710e3a2e40cd30c0ac4ab9b496927f5",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
+        "docs/changelogs/design-system/geo-changelog/4-2-0-2026-11-26-420.md",
         "docs/changelogs/design-system/geo-changelog/4-1-1-2026-11-23-411.md",
         "docs/changelogs/design-system/geo-changelog/4-1-0-2026-11-12-410.md",
+        "docs/changelogs/design-system/geo-changelog/4-0-3-2026-11-23-403.md",
         "docs/changelogs/design-system/geo-changelog/4-0-2-2026-11-04-402.md",
         "docs/changelogs/design-system/geo-changelog/4-0-1-2026-11-02-401.md",
         "docs/changelogs/design-system/geo-changelog/4-0-0-2026-10-29-400.md",
+        "docs/changelogs/design-system/geo-changelog/3-16-5-2026-11-23-3165.md",
         "docs/changelogs/design-system/geo-changelog/3-16-4-2026-11-04-3164.md",
         "docs/changelogs/design-system/geo-changelog/3-16-2-2026-10-30-3162.md",
         "docs/changelogs/design-system/geo-changelog/3-16-1-2026-10-21-3161.md",
         "docs/changelogs/design-system/geo-changelog/3-16-0-2026-10-16-3160.md",
+        "docs/changelogs/design-system/geo-changelog/3-15-7-2026-11-23-3157.md",
         "docs/changelogs/design-system/geo-changelog/3-15-6-2026-11-04-3156.md",
         "docs/changelogs/design-system/geo-changelog/3-15-5-2026-11-02-3155.md",
         "docs/changelogs/design-system/geo-changelog/3-15-4-2026-10-21-3154.md",
@@ -1274,8 +1319,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/design-system/geo-changelog/agentic-update/4.0.0.md",
-      "downloadHash": "86f49d56dfee6838d6bfc90dd979e3263139a21efe286331613521afc609542d",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "739fa843576a130e7b5e526a9fb620a0cae8dfc2f4a79963f903e2a70e0b99ca",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/changelogs/design-system/geo-changelog/agentic-update/4-0-0/index.md",
         "docs/changelogs/design-system/geo-changelog/agentic-update/4-0-0/automated-migrations.md"
@@ -2618,11 +2663,20 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/buttons/Button/behaviorTracking.md",
+      "downloadHash": "6981f0d89981ee90e52bb45a11d1f1c36f08e403f48c82cff4720640bbcd7e5c",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/buttons/button/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/buttons/Button/changelog.md",
-      "downloadHash": "f0b9fdace000a9f2f8de7bcde4c3b298db10b331087584bfec61ba2abf45d880",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "8f47c41fb2e3c95a07efe6335f937befeb7f5b2a46c67dbabd38d51da22fc132",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/buttons/button/changelog/index.md",
+        "docs/design/components/buttons/button/changelog/3-19-0-2026-11-26-3190.md",
         "docs/design/components/buttons/button/changelog/3-8-0-2026-07-01-380.md",
         "docs/design/components/buttons/button/changelog/3-4-0-2026-05-05-340.md",
         "docs/design/components/buttons/button/changelog/3-0-0-2026-03-10-300.md",
@@ -2687,9 +2741,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/buttons/InlineButton/behaviorTracking.md",
+      "downloadHash": "e3c5c5eae6aed72089fe9e87221857c9b103fd4ccd9bf26857d61638d1e67cc8",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/buttons/inline-button/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/buttons/InlineButton/changelog.md",
-      "downloadHash": "a37b205635da3cf457ad6e8fdcca4bc6a9a0b89a2268acf71234e2982638faf6",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "0f7d164806f299886beaf740c90694aeb9e5431a217db641a410af36d8037329",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/buttons/inline-button/changelog/index.md",
         "docs/design/components/buttons/inline-button/changelog/3-14-0-2026-09-17-3140.md",
@@ -2743,9 +2805,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/buttons/IntentButton/behaviorTracking.md",
+      "downloadHash": "05bcc68ac8587982d4c1a7439e86bc619917f9f77f16f2483553e610a02f758d",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/buttons/intent-button/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/buttons/IntentButton/changelog.md",
-      "downloadHash": "0617a5d98f68a874094b8d5cf089a1b146e6fb7e670238e6bcef865be77f7ff8",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "9aa394ea128c7eb59629f9085417894e6a8458ee657b2dbb50a76a1efc869ef9",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/buttons/intent-button/changelog/index.md",
         "docs/design/components/buttons/intent-button/changelog/3-11-3-2026-08-20-3113.md",
@@ -2758,8 +2828,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/buttons/IntentButton/props.md",
-      "downloadHash": "304c7cf267a7e5a685974e947ac1836af47e976fe00165f15ee360b99324baaf",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "37c5354bd53a973e0030c3f2c72d13ecda20bf2b372a6a2cf120c8c392e153bc",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/buttons/intent-button/props/index.md",
         "docs/design/components/buttons/intent-button/props/intentbutton-item.md",
@@ -2806,9 +2876,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/buttons/NotifyButton/behaviorTracking.md",
+      "downloadHash": "9fe81f5ecbb798cad1cf715381ef18a1e57893ae5996f0241524e6cf264798aa",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/buttons/notify-button/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/buttons/NotifyButton/changelog.md",
-      "downloadHash": "f802acc38436df19d1099d06758f45a3b5c7f52f36a823c043282301252ee2d5",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "49131c51ff4b275f594bd8f3bb1b23090d0efbb4cb04a2ae071eb778ec0b37b6",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/buttons/notify-button/changelog/index.md",
         "docs/design/components/buttons/notify-button/changelog/updates.md"
@@ -2816,8 +2894,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/buttons/NotifyButton/props.md",
-      "downloadHash": "1bdccc67d38c1a56b7ad31db144f754f39a3cf9829939898329c56cb8837a0fb",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "07e4fb0afc340443afe2c3d77cd0ec683a4b14b471e74adaafda147ff748d422",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/buttons/notify-button/props/index.md",
         "docs/design/components/buttons/notify-button/props/notifybuttoncontent.md"
@@ -2849,9 +2927,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/buttons/RunQueryButton/behaviorTracking.md",
+      "downloadHash": "68fdd9b3131cc23e074b667fc30a412f8bd86ac4c2b3883246fa16b46646121a",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/buttons/run-query-button/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/buttons/RunQueryButton/changelog.md",
-      "downloadHash": "8cede05115f3660d889b71fe6d7392c6a36d197980c2f8558c8364886607f1bc",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "e8cb1bc73e7170fce18443e275d727acb594b817c3bebe733a0680f335a99573",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/buttons/run-query-button/changelog/index.md",
         "docs/design/components/buttons/run-query-button/changelog/3-8-0-2026-07-01-380.md",
@@ -2901,9 +2987,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/content/Accordion/behaviorTracking.md",
+      "downloadHash": "eba209e59832e6e462107f9ae1afc0c11816a7d970cd4bd31bfd30209a080b7a",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/content/accordion/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/content/Accordion/changelog.md",
-      "downloadHash": "905b7ba818201bc694df9409138a950cc646e53a857f592d42ee23302cb36a6c",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "fac3174f4d4135d94ec70d6d0aa55cdac2523ea5716c6d1f34c421614eaed0e9",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/accordion/changelog/index.md",
         "docs/design/components/content/accordion/changelog/3-14-0-2026-09-17-3140.md",
@@ -2962,9 +3056,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/content/AiLoadingIndicator/behaviorTracking.md",
+      "downloadHash": "a9b59edcd59ba2d79a0159627c6c894650401a8dbf63244df62ec52e9508902c",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/content/ai-loading-indicator/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/content/AiLoadingIndicator/changelog.md",
-      "downloadHash": "91c764df74729d02f58f9172699011f8b84833444be4eecb9dd973939af6c406",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "ba38ff2842b21e8330d274382d34f66fc21b35d12594317f7fc51729127db2ea",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/ai-loading-indicator/changelog/index.md",
         "docs/design/components/content/ai-loading-indicator/changelog/3-14-0-2026-09-17-3140.md",
@@ -2995,9 +3097,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/content/AiResponse/behaviorTracking.md",
+      "downloadHash": "5d7f0efaf962c5e7126f7ba55d3d2cf9e04a3ab6615e32f1d599faef184de845",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/content/ai-response/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/content/AiResponse/changelog.md",
-      "downloadHash": "fb4e754c53c942bd5fd177cc19522714a3f995745a1701ee56ca4bc9bd14e01b",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "5ea52ceca3b39eea6a917ca7359ee99d5691765586ca6d1c4abfa0bd700cacc3",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/ai-response/changelog/index.md",
         "docs/design/components/content/ai-response/changelog/3-18-0-2026-11-12-3180.md",
@@ -3029,9 +3139,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/content/Avatar/behaviorTracking.md",
+      "downloadHash": "85c7f3c155d964c0ef6fab3aee9d2dc9c3a342f46bcf8b69a20870f32dc4117a",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/content/avatar/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/content/Avatar/changelog.md",
-      "downloadHash": "f321f805e32ca54b526f4baf1338389d7f0d509cb91781f76252ff49f35bdeb2",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "adf0c3e70dff2844c7f73105d936a3ceb6706aaefb9792381b12aa2df6860930",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/avatar/changelog/index.md",
         "docs/design/components/content/avatar/changelog/3-14-0-2026-09-17-3140.md",
@@ -3083,9 +3201,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/content/AvatarGroup/behaviorTracking.md",
+      "downloadHash": "b6cb27109bb30152d52a2fabf2b6a7ae9e8a89706502b4567c234c0e9b10f2dd",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/content/avatar-group/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/content/AvatarGroup/changelog.md",
-      "downloadHash": "0ff02f766096e8f6974c4e033c7c4765e6a2b058e71f3dbc2c89b57d891adf8d",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "f1083d154b0225c2df6468a4ac5b79f77db10b23360e6af9303852215f1b492a",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/avatar-group/changelog/index.md",
         "docs/design/components/content/avatar-group/changelog/3-15-0-2026-10-01-3150.md",
@@ -3114,8 +3240,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/content/Chip.md",
-      "downloadHash": "28e0976648cc8b6bab4e94633d9cb25534950222a4820a232fce8ede999faba8",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "9204f3773eda6e93a447ce42edeeeb9f7f7917afa7d5fe2d13ae552d0d961536",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/chip/index.md",
         "docs/design/components/content/chip/import.md",
@@ -3128,13 +3254,21 @@
         "docs/design/components/content/chip/change-size.md",
         "docs/design/components/content/chip/change-maximum-width.md",
         "docs/design/components/content/chip/disable-chip.md",
-        "docs/design/components/content/chip/polymorph-chip.md"
+        "docs/design/components/content/chip/make-chip-interactive.md"
+      ]
+    },
+    {
+      "url": "https://developer.dynatrace.com/design/components/content/Chip/behaviorTracking.md",
+      "downloadHash": "fe97645868ee2fe5241926dadbb6c56b1b5195fad6ee851ccfcc2f5755825e32",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/content/chip/behavior-tracking/index.md"
       ]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/content/Chip/changelog.md",
-      "downloadHash": "8bf3c55534107ba069697eba63dc27fc378f0f2164bb67e85200a3fdb27b3e55",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "a04fdd845e597f027f742235bbad0f3c961094e08437e17b974f546a3caab8e7",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/chip/changelog/index.md",
         "docs/design/components/content/chip/changelog/3-18-0-2026-11-12-3180.md",
@@ -3197,9 +3331,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/content/ChipGroup/behaviorTracking.md",
+      "downloadHash": "42d98063165fd72d6d105712adf55b852d56cceb3026629677db816551a1dbff",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/content/chip-group/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/content/ChipGroup/changelog.md",
-      "downloadHash": "598d052ff49461faee6913cd4befe40578253475e778f7cbdf15000181f9d24f",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "d35ca89124851ab35fc3ba3ae0d979ac7a32859f65b6733f79f409e4fc14cbd6",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/chip-group/changelog/index.md",
         "docs/design/components/content/chip-group/changelog/3-14-0-2026-09-17-3140.md",
@@ -3247,9 +3389,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/content/CodeSnippet/behaviorTracking.md",
+      "downloadHash": "d9cacf02c7097eb86e5ec0713047b699a0672a0c4668acc168785a2fef8aad11",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/content/code-snippet/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/content/CodeSnippet/changelog.md",
-      "downloadHash": "de73e9526e0166e1037740b822736113a059bad50f755dbb2789b39ea0802ea1",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "0e84ecad76839eed7336207de741fe154da46c43de3bb7f6009cc1234556aa12",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/code-snippet/changelog/index.md",
         "docs/design/components/content/code-snippet/changelog/3-15-0-2026-10-01-3150.md",
@@ -3264,8 +3414,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/content/CodeSnippet/props.md",
-      "downloadHash": "be40fe10115ba78b4a4e6d7c03f7c4c88d0ad9b9866f7cdfc0a8d1d1fd040a73",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "1892462ad0253395fd04f6f933cca93958b88ea9f36b19162a770628dc1f5dd6",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/code-snippet/props/index.md",
         "docs/design/components/content/code-snippet/props/codesnippet-actionsmenu.md",
@@ -3275,27 +3425,32 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/content/EmptyState.md",
-      "downloadHash": "3b0756489785efe5fc23d94d995763872f8ddddf96cd60c1ad42b1a82efff228",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "05dbfa9757a9ca3d5c034d925159382e16e22b3aefceef06d3b76b7f719ed784",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/empty-state/index.md",
         "docs/design/components/content/empty-state/import.md",
         "docs/design/components/content/empty-state/demo.md",
         "docs/design/components/content/empty-state/presets.md",
-        "docs/design/components/content/empty-state/visual-presets.md",
-        "docs/design/components/content/empty-state/size.md",
-        "docs/design/components/content/empty-state/small.md",
-        "docs/design/components/content/empty-state/default.md",
-        "docs/design/components/content/empty-state/large.md",
-        "docs/design/components/content/empty-state/auto.md"
+        "docs/design/components/content/empty-state/add-visuals.md",
+        "docs/design/components/content/empty-state/size.md"
+      ]
+    },
+    {
+      "url": "https://developer.dynatrace.com/design/components/content/EmptyState/behaviorTracking.md",
+      "downloadHash": "90bb5318ecf062d58b1cbd71e3f74c0cff95c2509f602aa1b86862e0c2b9d550",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/content/empty-state/behavior-tracking/index.md"
       ]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/content/EmptyState/changelog.md",
-      "downloadHash": "0024ef70aa5a234d9f0b6cd067a0139f50e0890a5d21c63b17cd2e9e4198e7d1",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "1906c2f9991a5eb32bd81a796703189307e08b6222243d3a652d2a7cf5e2c0fb",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/empty-state/changelog/index.md",
+        "docs/design/components/content/empty-state/changelog/3-19-0-2026-11-26-3190.md",
         "docs/design/components/content/empty-state/changelog/3-17-0-2026-10-29-3170.md",
         "docs/design/components/content/empty-state/changelog/3-16-0-2026-10-16-3160.md",
         "docs/design/components/content/empty-state/changelog/3-5-1-2026-05-20-351.md"
@@ -3303,10 +3458,11 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/content/EmptyState/props.md",
-      "downloadHash": "7f2ee0d10190b166c0aae569e0b713f5b684629a3e005e1c77f723e46323fd43",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "3b9a751897b6f37db35df8ce381ce65789c1c414750b975df12d005e6fefb71c",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/empty-state/props/index.md",
+        "docs/design/components/content/empty-state/props/emptystate-visualicon.md",
         "docs/design/components/content/empty-state/props/emptystate-visualpreset.md",
         "docs/design/components/content/empty-state/props/illustration-cues.md"
       ]
@@ -3349,9 +3505,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/content/ExpandableText/behaviorTracking.md",
+      "downloadHash": "ab207f7c5651b7ef7a027d6ccb74c226fc7e144081f0c748549fc7afcec274f7",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/content/expandable-text/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/content/ExpandableText/changelog.md",
-      "downloadHash": "a63f96eebcb513e9ecd5a0605099b1e45381d86281b994485ab5827cd46f198c",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "010b7e72697e0b837b531cf9c60014b876d47da71c59904dcee59ca4ce919ec4",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/expandable-text/changelog/index.md",
         "docs/design/components/content/expandable-text/changelog/3-14-0-2026-09-17-3140.md",
@@ -3394,9 +3558,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/content/FeatureHighlight/behaviorTracking.md",
+      "downloadHash": "f95649208a92dcc0863eea3cdcfcbd5fdba917c089ecbf21a0ec0dce366d533c",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/content/feature-highlight/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/content/FeatureHighlight/changelog.md",
-      "downloadHash": "13ae35b330a578f9a9fd817a270e6533ba681276bbedfc7245e7c25a8031310d",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "444055b24983c0318f4b011e27206c8f969b0bb81291b828d090332a3fe350fa",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/feature-highlight/changelog/index.md",
         "docs/design/components/content/feature-highlight/changelog/3-18-0-2026-11-12-3180.md",
@@ -3444,9 +3616,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/content/HealthIndicator/behaviorTracking.md",
+      "downloadHash": "2bf7bbfb7126a3ee636f4c9f02c459d41c277f0f293bb09d463f67b4a4f483c1",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/content/health-indicator/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/content/HealthIndicator/changelog.md",
-      "downloadHash": "c56b6d210753b213a8d76cf6d84baa17f8210e1a90af3c52186b5736305d374e",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "6460b1b3915275e740826d049334bad10a2098e8528ecf637f4e4d93cc2a0a39",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/health-indicator/changelog/index.md",
         "docs/design/components/content/health-indicator/changelog/updates.md"
@@ -3502,9 +3682,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/content/InformationOverlay/behaviorTracking.md",
+      "downloadHash": "8db12b24b13e83509c20f5731da4a48c767462963f8b2cb30869a6b3a3fedd64",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/content/information-overlay/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/content/InformationOverlay/changelog.md",
-      "downloadHash": "8a78d80de0c5f20ef6dd6de1111eac209cd03cd474f0e8886ddd546f88df68d3",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "625441dcc34699776a155dbaba19df2ac2d093965fc124daf0c65f6b201b549d",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/information-overlay/changelog/index.md",
         "docs/design/components/content/information-overlay/changelog/updates.md"
@@ -3546,9 +3734,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/content/KeyboardShortcut/behaviorTracking.md",
+      "downloadHash": "ff01f78018de273eb0220a97fdf260036611eff96fba4abff6ee47b8e106e8f2",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/content/keyboard-shortcut/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/content/KeyboardShortcut/changelog.md",
-      "downloadHash": "be35765fab34c98dd930687e87374430e63b2a6c9d8b29197d3540241e2cae53",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "6e3279b3468b09e7d0ff7c7ac99da6f2234b90f2f89d1f451063149834ffd375",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/keyboard-shortcut/changelog/index.md",
         "docs/design/components/content/keyboard-shortcut/changelog/3-15-0-2026-10-01-3150.md",
@@ -3590,9 +3786,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/content/KeyboardShortcutTooltip/behaviorTracking.md",
+      "downloadHash": "fd2c77e70ce5b6b69682cba6511464a27328f121407f28e90d03c97369334dd9",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/content/keyboard-shortcut-tooltip/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/content/KeyboardShortcutTooltip/changelog.md",
-      "downloadHash": "17ebb11c29aac461181014ca6df27ffb5758165c6aa6fc4d052a1438d7b5aa6a",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "bee0ec69157bc3afb0b69b3fa7ad3a3f8edeacb1cbc82b299ba83d3569dba87d",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/keyboard-shortcut-tooltip/changelog/index.md",
         "docs/design/components/content/keyboard-shortcut-tooltip/changelog/updates.md"
@@ -3630,9 +3834,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/content/Markdown/behaviorTracking.md",
+      "downloadHash": "da1ab20dd595594ab2fd5bc8fe81be55a46b05090d8f1603e6f9beb6588469d1",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/content/markdown/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/content/Markdown/changelog.md",
-      "downloadHash": "f69c139f0a24714ee4cf2965e450046425a63316dd2d8556fbbee323facbbc95",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "ee906f5c9340ba57081dc6fd9a85b0df7a7088c189982221f777f485082a362e",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/markdown/changelog/index.md",
         "docs/design/components/content/markdown/changelog/3-18-0-2026-11-12-3180.md",
@@ -3662,9 +3874,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/content/MessageContainer/behaviorTracking.md",
+      "downloadHash": "86275bf6217bab3fc239fd5e0dcff8d93fca7697397725574a8090ff069c3f24",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/content/message-container/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/content/MessageContainer/changelog.md",
-      "downloadHash": "c4bb198b9837533abedbc8d24b674e84a00dfb1b8fa6141b245b2ea080bb1c16",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "b2492a9987309fb9a47fded4cffb030b70d7deabe5a198c544c841fccf73d596",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/message-container/changelog/index.md",
         "docs/design/components/content/message-container/changelog/3-17-0-2026-10-29-3170.md",
@@ -3713,9 +3933,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/content/Microguide/behaviorTracking.md",
+      "downloadHash": "a4584c21fa2d462373824f9c21c7b03e404257a30dacac058a0f330fd481bbd8",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/content/microguide/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/content/Microguide/changelog.md",
-      "downloadHash": "e3f8d1a998ef0956acf99c80a47e77a9392eb415830eee289a208146f689151a",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "73cf68b85069f3fb5128c7f19c8464fbe667ad51206dc72175e3a9c0e43ba986",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/microguide/changelog/index.md",
         "docs/design/components/content/microguide/changelog/3-18-0-2026-11-12-3180.md",
@@ -3767,9 +3995,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/content/ProgressBar/behaviorTracking.md",
+      "downloadHash": "cb7987e12886d53c5fa4f567b6d4d02875a25b63d6afd5f79ca94391ac63b361",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/content/progress-bar/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/content/ProgressBar/changelog.md",
-      "downloadHash": "37d79cf05366c0f6681801b4891e418d15f582112df9b9c6787e54aa279cd5c8",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "7f534ff6307406cf37109b146549f6396c74434d744eee11fb46c80b5f81e3b8",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/progress-bar/changelog/index.md",
         "docs/design/components/content/progress-bar/changelog/3-14-0-2026-09-17-3140.md",
@@ -3818,9 +4054,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/content/ProgressCircle/behaviorTracking.md",
+      "downloadHash": "3f56086004cd1deb8aeeec9a7c2df07dfb2aa35f31f31043e81a7f9099a21755",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/content/progress-circle/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/content/ProgressCircle/changelog.md",
-      "downloadHash": "cac5d8cd027645c92aaaff359947e5c40169bd9a96e74b5f91893e5e46795bea",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "b7d94a8a0440332633c9df6a3a2e64d969b5fb8d36a941a9a928deabb1702890",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/progress-circle/changelog/index.md",
         "docs/design/components/content/progress-circle/changelog/3-14-0-2026-09-17-3140.md",
@@ -3850,8 +4094,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/content/ReleasePhaseIndicator.md",
-      "downloadHash": "de3b24c21d62baf8d32dc9d79198a2feb4bc438c95b77f42fa5ff741668f0eb5",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "5bc2e246c2b4bfacf34a1d38fa89f1082d1f5784621a4d1e7e25f0da9d3dd76c",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/release-phase-indicator/index.md",
         "docs/design/components/content/release-phase-indicator/import.md",
@@ -3859,9 +4103,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/content/ReleasePhaseIndicator/behaviorTracking.md",
+      "downloadHash": "8df335baa3d320d630b4c04581754da1ad57f1fb9f7061372d75eb5d5cd0f934",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/content/release-phase-indicator/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/content/ReleasePhaseIndicator/changelog.md",
-      "downloadHash": "94660bc2fdc5f3a09edacce2266e0f410381009743fefdcec50781dc43341bde",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "e24d548a398bb098b0705e43a58dc38d407855b3050227a73191b9b9887844de",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/release-phase-indicator/changelog/index.md",
         "docs/design/components/content/release-phase-indicator/changelog/3-8-0-2026-07-01-380.md",
@@ -3877,6 +4129,20 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/content/ReleasePhaseIndicator/usage.md",
+      "downloadHash": "89490671622c3bb17321c70bd1532b48e6ee72eb053d932667786deb40ce58b9",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/content/release-phase-indicator/usage/index.md",
+        "docs/design/components/content/release-phase-indicator/usage/when-to-use.md",
+        "docs/design/components/content/release-phase-indicator/usage/when-not-to-use.md",
+        "docs/design/components/content/release-phase-indicator/usage/preview.md",
+        "docs/design/components/content/release-phase-indicator/usage/early-access.md",
+        "docs/design/components/content/release-phase-indicator/usage/general-availability.md",
+        "docs/design/components/content/release-phase-indicator/usage/deprecation.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/content/Skeleton.md",
       "downloadHash": "023120b7d1e2347dd95531fd795a8f25ede8b6bbf7fcc3db9bb523c6cd2fc8a7",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
@@ -3889,9 +4155,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/content/Skeleton/behaviorTracking.md",
+      "downloadHash": "01f42c93b8fa171e4caeabf340b2af5541a4675f8d87382168802ac4f602360a",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/content/skeleton/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/content/Skeleton/changelog.md",
-      "downloadHash": "8770d13563c7f61bedead965e986ba3e5225ed4a66b601ac21b455f953196126",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "2366ef0b968da533af12f7029fdf745c91f7c5c232dc4e4af02b216263acf91f",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/skeleton/changelog/index.md",
         "docs/design/components/content/skeleton/changelog/1-12-0-2025-10-17-1120.md",
@@ -3929,9 +4203,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/content/SkeletonText/behaviorTracking.md",
+      "downloadHash": "6b5fdb71f8d5394104baddfdba6990d3151daaa49bf1b076af4f88ad84f8db1f",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/content/skeleton-text/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/content/SkeletonText/changelog.md",
-      "downloadHash": "2767efafd74745b697c820401242f6b7e21d9e656bc579e7805e6df7ec5fc488",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "592f8df243454d48a8662195ea5111d8d957b66ccb42a4699e86be2b52c6f4b0",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/skeleton-text/changelog/index.md",
         "docs/design/components/content/skeleton-text/changelog/1-12-0-2025-10-17-1120.md",
@@ -3979,9 +4261,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/content/TerminologyOverlay/behaviorTracking.md",
+      "downloadHash": "41d9d1548ad1ca42ff78a226b5acc17bd7caaf36f1d152074c8297edfeff25a9",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/content/terminology-overlay/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/content/TerminologyOverlay/changelog.md",
-      "downloadHash": "07a8f39d5b638499463049ed0bedc85ab824d4b656e0ac61422a6a18e291dbbb",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "579232151b6650a5208edfce2c71fe1127398a933a71805eb9db8414a0525684",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/content/terminology-overlay/changelog/index.md",
         "docs/design/components/content/terminology-overlay/changelog/3-14-0-2026-09-17-3140.md",
@@ -4020,9 +4310,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/core/components/AppRoot/behaviorTracking.md",
+      "downloadHash": "d9539036d26decfa40c626b7fb65f9144a47656545d2e8fdb142a661ee040b05",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/core/components/app-root/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/core/components/AppRoot/props.md",
-      "downloadHash": "c2cceb6bee6096775a65bd68b1f112577555efd90654afc709588776ac0b5031",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "1dbb68dde5b32bc18e6c475c860169483eda54d4b1f080a1823bf88b142af0b7",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/core/components/app-root/props/index.md"
       ]
@@ -4229,8 +4527,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/editors/CodeEditor.md",
-      "downloadHash": "493be18ea57e2e4128aad50bd7bf84a24f0a1e8fb7b470c88c762af37c87617c",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "de9a158b4dca0d1bbe77b31fac9d36fca6d4977fa8a2e98a42ad64d48345d412",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/editors/code-editor/index.md",
         "docs/design/components/editors/code-editor/import.md",
@@ -4249,9 +4547,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/editors/CodeEditor/behaviorTracking.md",
+      "downloadHash": "a1dffb7681827960d4e64ea8bb803470275cf9d151a2ed53e5d3bef1c15e4d62",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/editors/code-editor/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/editors/CodeEditor/changelog.md",
-      "downloadHash": "06d49cc3ac7b3acaa16179775e25046c5198e11d264facba5dd4581b3226b60f",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "57d0aaf25d5294ff61633c9ae0572021c1b65565d86a479660d635e8b59fa84a",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/editors/code-editor/changelog/index.md",
         "docs/design/components/editors/code-editor/changelog/3-18-0-2026-11-12-3180.md",
@@ -4292,8 +4598,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/editors/DQLEditor.md",
-      "downloadHash": "e7fdb9e166d1c797013e01f6ef7d8d0144bb8b654771c4b76c448781141c7cdf",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "cc4ac59938bf6ffbee5173bfaa55292ddceecdb4f473746f7d3410c074a9c258",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/editors/dql-editor/index.md",
         "docs/design/components/editors/dql-editor/import.md",
@@ -4311,11 +4617,20 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/editors/DQLEditor/behaviorTracking.md",
+      "downloadHash": "c9b96f11db1479fcce830e844991635ecdd3d63e6f3963eec79d70a66fa12439",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/editors/dql-editor/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/editors/DQLEditor/changelog.md",
-      "downloadHash": "5686c27b21753d5b88e1ff8fa4f52ed8cd0e9cf311ad650e7d032998f3bce7fb",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "ba4da297aed2ce870cf14aecfe78f5a9b25f30c4c58f365ecd6b216823e1c298",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/editors/dql-editor/changelog/index.md",
+        "docs/design/components/editors/dql-editor/changelog/3-19-0-2026-11-26-3190.md",
         "docs/design/components/editors/dql-editor/changelog/3-18-0-2026-11-12-3180.md",
         "docs/design/components/editors/dql-editor/changelog/3-17-0-2026-10-29-3170.md",
         "docs/design/components/editors/dql-editor/changelog/3-16-0-2026-10-16-3160.md",
@@ -4389,9 +4704,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/filters/FilterBar/behaviorTracking.md",
+      "downloadHash": "31d6ad232e2346967de73c0e75b9d78f4723bf20b4e2da76a8cc70743732f630",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/filters/filter-bar/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/filters/FilterBar/changelog.md",
-      "downloadHash": "4b9dabf2087ac33366e62cd7306f42918f8f56eec9c3565da4a361e8cdfde574",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "1c626a09b9ba2cb282a5a52e639462d094c2b6ab2e8ea968c21a7b44890b3b7f",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/filters/filter-bar/changelog/index.md",
         "docs/design/components/filters/filter-bar/changelog/3-15-0-2026-10-01-3150.md",
@@ -4423,13 +4746,22 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/filters/FilterComposition/changelog.md",
-      "downloadHash": "10a77383882f6f77851e3eda85fe994582493b21a56e428a34cc0e21a0ebc9c2",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "a55a0412ab4d2fb52978ebbd1af023be40fc83313bec148896c6a0c17843972d",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/filters/filter-composition/changelog/index.md",
+        "docs/design/components/filters/filter-composition/changelog/3-19-0-2026-11-26-3190.md",
         "docs/design/components/filters/filter-composition/changelog/3-18-0-2026-11-12-3180.md",
         "docs/design/components/filters/filter-composition/changelog/3-17-0-2026-10-29-3170.md",
         "docs/design/components/filters/filter-composition/changelog/3-15-0-2026-10-01-3150.md"
+      ]
+    },
+    {
+      "url": "https://developer.dynatrace.com/design/components/filters/FilterCompositionMenuGroup/behaviorTracking.md",
+      "downloadHash": "879c687c4fa66f3c2d33ad9be739339157597a46e00ebfb25291fd5e79a51155",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/filters/filter-composition-menu-group/behavior-tracking/index.md"
       ]
     },
     {
@@ -4473,11 +4805,20 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/filters/FilterField/behaviorTracking.md",
+      "downloadHash": "e22e9b4d46c1370d8a5828a767c154bf008a60c0e9e22ca9e5403b9ba5a72a45",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/filters/filter-field/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/filters/FilterField/changelog.md",
-      "downloadHash": "ddf8071ce319eff68b32eb0becb36cc181910c0ce620aa14d3f772d599fd6555",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "75eba1dbd7ce01e3084c84406f6a6710468c8e154c11c6f3e2a99127c9d3c3e6",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/filters/filter-field/changelog/index.md",
+        "docs/design/components/filters/filter-field/changelog/3-19-0-2026-11-26-3190.md",
         "docs/design/components/filters/filter-field/changelog/3-18-0-2026-11-12-3180.md",
         "docs/design/components/filters/filter-field/changelog/3-16-0-2026-10-16-3160.md",
         "docs/design/components/filters/filter-field/changelog/3-15-3-2026-10-19-3153.md",
@@ -4516,8 +4857,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/filters/FilterField/props.md",
-      "downloadHash": "4a6276a249d2b0452369f1c66e0416797d5cc3d48291704921ebcbc11824ad06",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "da567912fd70df10dcf42dac56def5f245b63aae846b26d78854df52435b464d",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/filters/filter-field/props/index.md",
         "docs/design/components/filters/filter-field/props/filterfield-suggestions.md",
@@ -4571,14 +4912,27 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/filters/SegmentSelector/behaviorTracking.md",
+      "downloadHash": "536943a0ea4074b3bfcfcda93e1881cee37145e72cec796fe81bd64629679225",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/filters/segment-selector/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/filters/SegmentSelector/changelog.md",
-      "downloadHash": "fe47200fa09112aafd0cd132401a49c91786816811889a0b60c27065160e3177",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "3a059a4085a17acb4386e590d06c679a59cba586a068415a27459b34e8d3cc6d",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/filters/segment-selector/changelog/index.md",
+        "docs/design/components/filters/segment-selector/changelog/3-19-0-2026-11-26-3190.md",
+        "docs/design/components/filters/segment-selector/changelog/3-18-1-2026-11-23-3181.md",
         "docs/design/components/filters/segment-selector/changelog/3-18-0-2026-11-12-3180.md",
+        "docs/design/components/filters/segment-selector/changelog/3-17-3-2026-11-23-3173.md",
+        "docs/design/components/filters/segment-selector/changelog/3-16-5-2026-11-23-3165.md",
         "docs/design/components/filters/segment-selector/changelog/3-16-1-2026-10-21-3161.md",
         "docs/design/components/filters/segment-selector/changelog/3-16-0-2026-10-16-3160.md",
+        "docs/design/components/filters/segment-selector/changelog/3-15-7-2026-11-23-3157.md",
         "docs/design/components/filters/segment-selector/changelog/3-15-4-2026-10-21-3154.md",
         "docs/design/components/filters/segment-selector/changelog/3-15-1-2026-10-08-3151.md",
         "docs/design/components/filters/segment-selector/changelog/3-15-0-2026-10-01-3150.md",
@@ -4607,8 +4961,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/filters/SegmentSelector/props.md",
-      "downloadHash": "4ad76a8663dd9cc5a06a1f024ad7d027b0aa3fa63e6d80f544ea6bcf560bd884",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "49feace210d55b66e36c9f51a6bcf87926ab0351ae0dd75594f7dcaba2513b20",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/filters/segment-selector/props/index.md",
         "docs/design/components/filters/segment-selector/props/usesegments.md",
@@ -4664,11 +5018,20 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/filters/TimeframeSelector/behaviorTracking.md",
+      "downloadHash": "8543751521507946894c830abe5063d73e80968291a7dae13430594f1ed3f772",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/filters/timeframe-selector/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/filters/TimeframeSelector/changelog.md",
-      "downloadHash": "b29fc73211104cebf070f08b083281d7482f242722784ef3c1a3b6590ad6bfcf",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "8ddc4762b6b6de58d1a26d01fe02b5f4e84cb3495afa93ce8d8b40411dbdba5d",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/filters/timeframe-selector/changelog/index.md",
+        "docs/design/components/filters/timeframe-selector/changelog/3-19-0-2026-11-26-3190.md",
         "docs/design/components/filters/timeframe-selector/changelog/3-17-0-2026-10-29-3170.md",
         "docs/design/components/filters/timeframe-selector/changelog/3-16-0-2026-10-16-3160.md",
         "docs/design/components/filters/timeframe-selector/changelog/3-15-0-2026-10-01-3150.md",
@@ -4692,8 +5055,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/filters/TimeframeSelector/props.md",
-      "downloadHash": "3429cf1f70413bc7ac3494c58c17c75038ad3040d841320bd85f4bd0c5b51b00",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "ebbbdac04dcfbcef8a7c96685f49625a503f465532c4bff680ccd5ae615a1f5f",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/filters/timeframe-selector/props/index.md",
         "docs/design/components/filters/timeframe-selector/props/timeframeselector-presets-components.md",
@@ -4728,9 +5091,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/forms/Checkbox/behaviorTracking.md",
+      "downloadHash": "e0ce4ca8c36e5c868a6c07457a780c4416c09b5183980589a1e1238d30105e4e",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/forms/checkbox/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/forms/Checkbox/changelog.md",
-      "downloadHash": "6bce640fe2b25f5c3a4538259202b1bde254c98a92894313a1060c2dd574aa91",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "8ba5d21807e47f5baa504c9b211e6949e526fb92dd2da7e4d40e26fa74bd8f54",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/checkbox/changelog/index.md",
         "docs/design/components/forms/checkbox/changelog/3-18-0-2026-11-12-3180.md",
@@ -4741,8 +5112,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/forms/Checkbox/props.md",
-      "downloadHash": "16d7db0111165f81f0ee557d4eb298d244c6c17c9c0b11221b241a994b95fa2d",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "7a449f40eec5392d3d11bb741225dcea588ba3771522db25710b9a4aa39f5030",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/checkbox/props/index.md"
       ]
@@ -4789,19 +5160,28 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/forms/Combobox/behaviorTracking.md",
+      "downloadHash": "335db204b8b86bed573051496877c7290113e4691377f6efc00cd7c82708c8f0",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/forms/combobox/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/forms/Combobox/changelog.md",
-      "downloadHash": "4d0604f4f420ea4b3f2bab88fcb5a71228fa577c63a5eed42a42d57b4a9be71e",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "74d29e912b47341d0704eac2706de91561df88ef94734cfff415d8a434f2248c",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/combobox/changelog/index.md",
+        "docs/design/components/forms/combobox/changelog/3-19-0-2026-11-26-3190.md",
         "docs/design/components/forms/combobox/changelog/3-18-0-2026-11-12-3180.md",
         "docs/design/components/forms/combobox/changelog/3-17-0-2026-10-29-3170.md"
       ]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/forms/Combobox/props.md",
-      "downloadHash": "25b9ee29418691975751fe92cbc03a8317f4798a22d2c7500860fc7682d1a4bf",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "7086dbfe34ad46fbb439cf10b548faea2c78c013e20ba72ccce9b551a75c6eae",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/combobox/props/index.md",
         "docs/design/components/forms/combobox/props/combobox-content.md",
@@ -4851,11 +5231,20 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/forms/DateTimePicker/behaviorTracking.md",
+      "downloadHash": "d3dc9ab5c9e6b824fe24ca4d901770db9b68de03ce473b26e7979f8d5b500009",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/forms/date-time-picker/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/forms/DateTimePicker/changelog.md",
-      "downloadHash": "86fee96441ee3e0a77415e46a829c85fe5ee593ce371a2dd399e9c6194ddae20",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "31b28c394ae290f4fada719931fc772bb54e9c1d8b7a44a9069ace69b7e6bd25",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/date-time-picker/changelog/index.md",
+        "docs/design/components/forms/date-time-picker/changelog/3-19-0-2026-11-26-3190.md",
         "docs/design/components/forms/date-time-picker/changelog/3-18-0-2026-11-12-3180.md",
         "docs/design/components/forms/date-time-picker/changelog/3-17-1-2026-11-02-3171.md",
         "docs/design/components/forms/date-time-picker/changelog/3-17-0-2026-10-29-3170.md",
@@ -4877,8 +5266,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/forms/DateTimePicker/props.md",
-      "downloadHash": "d31911c2ae1719f53d40c07fb2e54b83bf78b7fad66827b3bfacca6641c7d080",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "6dbf0258375ec4cda103769df549b685be895daa76011655553a0ea4158bd200",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/date-time-picker/props/index.md"
       ]
@@ -4907,9 +5296,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/forms/FieldSet/behaviorTracking.md",
+      "downloadHash": "41dc4b82d95df9e048e9ef5cb78ea33bddfd3a2fe4743482175fe0d233df75d6",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/forms/field-set/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/forms/FieldSet/changelog.md",
-      "downloadHash": "e2ffc6ffef2e826cfdd619379b338f04711f54005056e57cce05c3078a34d20a",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "e906ff10d6bb59c6b29c37c8a63534ed3e86dd0f5e5b49fa5dfc4dd446b34608",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/field-set/changelog/index.md",
         "docs/design/components/forms/field-set/changelog/updates.md"
@@ -4938,9 +5335,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/forms/FormField/behaviorTracking.md",
+      "downloadHash": "3e384c49367b4baa308428d54c927180eba6282d0d6cad54b01dd0afca4938d4",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/forms/form-field/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/forms/FormField/changelog.md",
-      "downloadHash": "0391b20c6738b755bbb938bdea8548385da73551395ddd38fa3ce252c0214318",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "bc2d424977042efa682bbd7791ac02dbafed9b970ec2ac5ca1dce32245140238",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/form-field/changelog/index.md",
         "docs/design/components/forms/form-field/changelog/3-13-0-2026-09-03-3130.md",
@@ -4953,8 +5358,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/forms/FormField/props.md",
-      "downloadHash": "15195dcba48d31fc46dcdb72a9976ec4f1d288d7a0b92dd69e07783a5afd5312",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "ff8da248cef87d02719ebab82b896d94badf4c7772257ed96e4d3acfb5d1f0fd",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/form-field/props/index.md",
         "docs/design/components/forms/form-field/props/formfieldmessages-formfieldmessages-item.md"
@@ -4973,9 +5378,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/forms/Label/behaviorTracking.md",
+      "downloadHash": "2c39f6f57435c1d5fb731d1dfeb2fee56575ae0a9677f7ba835981b56bb78d53",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/forms/label/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/forms/Label/changelog.md",
-      "downloadHash": "c25a877c98dd5480709dfeaccb8a0a8afbe553343b476a1bfa03178d53305726",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "dc64f6f928b4aa6364a12670f59ffd7cce4cd96f9413b18cac7cd458f8773d81",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/label/changelog/index.md",
         "docs/design/components/forms/label/changelog/updates.md"
@@ -5002,9 +5415,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/forms/NumberInput/behaviorTracking.md",
+      "downloadHash": "13085a9a5685ac4651495a54dbab62793d22b6025ae00a8ad663dbf5925e5e4c",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/forms/number-input/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/forms/NumberInput/changelog.md",
-      "downloadHash": "38ce98b95786ce8032eeb98a18ce7788dbaa2203f2fd0491f152608164286e2a",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "b6fd3259a7be9a791987821cb2712630cc4ab31a1612734d5a27e1328d69c04d",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/number-input/changelog/index.md",
         "docs/design/components/forms/number-input/changelog/3-13-0-2026-09-03-3130.md",
@@ -5014,8 +5435,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/forms/NumberInput/props.md",
-      "downloadHash": "b55839e98ea0506619990d983018f6d1de1e66884c3255e0623a05bc6f8f29f9",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "7dc4a7635f722ab3bb8a849b4c5cf315c38c39dd88b143a0b68aceca1118ebb5",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/number-input/props/index.md"
       ]
@@ -5036,9 +5457,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/forms/NumberInputV2/behaviorTracking.md",
+      "downloadHash": "0e975099964bdce2da934c48761f5eed2c71e4b858df3e0566af0544256c600f",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/forms/number-input-v2/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/forms/NumberInputV2/changelog.md",
-      "downloadHash": "f41aecd7947749705d88726d36c481712040b8f8dc0a330c92397bc72aa3239b",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "b918229d1853de1b69e288703a494b12cd2331bef228eb645ffd03f544f751db",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/number-input-v2/changelog/index.md",
         "docs/design/components/forms/number-input-v2/changelog/3-18-0-2026-11-12-3180.md",
@@ -5063,8 +5492,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/forms/NumberInputV2/props.md",
-      "downloadHash": "3bbab19f001c9c8ead264872c3b8c38c7363f0711472a882aebf7a7fab1e9ea2",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "0ea5692cdce60ca20341b52605b5c4ac2fbed5bfdd9ffeaf1a0ee6b2c1f9b830",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/number-input-v2/props/index.md",
         "docs/design/components/forms/number-input-v2/props/numberinput-prefix-numberinput-suffix.md",
@@ -5096,11 +5525,20 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/forms/PasswordInput/behaviorTracking.md",
+      "downloadHash": "6a47edccccc622222c3368b4dd9ea8c6dde0daca6e2410c1107d0f5645092200",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/forms/password-input/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/forms/PasswordInput/changelog.md",
-      "downloadHash": "507b15cfbefce08f5fb36ca3911eacccc418e2e5a4fecfc2876f9ab5e493b3b0",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "c914af51b5436ab017b35daab713bbd5444a8159528209f80eb39d0e5c7da2f8",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/password-input/changelog/index.md",
+        "docs/design/components/forms/password-input/changelog/3-19-0-2026-11-26-3190.md",
         "docs/design/components/forms/password-input/changelog/3-18-0-2026-11-12-3180.md",
         "docs/design/components/forms/password-input/changelog/3-10-0-2026-07-28-3100.md",
         "docs/design/components/forms/password-input/changelog/3-4-0-2026-05-05-340.md",
@@ -5110,8 +5548,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/forms/PasswordInput/props.md",
-      "downloadHash": "4114c9450454fc8ffa9c7c0a5473819603fc24fcada8cc0849e123bce33f01c6",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "fdebb38fa607b544d3400bbfb8e4d52607160dcdb8a7b279cd62cc1dae5f8f84",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/password-input/props/index.md",
         "docs/design/components/forms/password-input/props/passwordinput-tooltip.md"
@@ -5142,9 +5580,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/forms/Radio/behaviorTracking.md",
+      "downloadHash": "d3329cb560c3ec8c57ad9746d723b97800484d1073def84a36f2d665ba60575e",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/forms/radio/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/forms/Radio/changelog.md",
-      "downloadHash": "541cafb9f2026a14a048e610b2720ce5437a6387a54a1ab96968d5349f073764",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "6178c2e5a86c8eb7e4f4d3ff2cfc2943ac2ac2d2a5678120b28d78115580d7a4",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/radio/changelog/index.md",
         "docs/design/components/forms/radio/changelog/3-17-0-2026-10-29-3170.md",
@@ -5156,8 +5602,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/forms/Radio/props.md",
-      "downloadHash": "4eb95b1059c2166fb88272ff5f096a6d958516ec82c7c9cbdb74d602373e54db",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "f971724b9e7e115611a1da8baffaf4d7c243e415ab2dff05ed147565de024aab",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/radio/props/index.md"
       ]
@@ -5175,8 +5621,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/forms/SearchInput.md",
-      "downloadHash": "4d7662ce7e7b056924dfd592909522e7e2327d4014b00cac2369c92b4ad8e654",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "19c70f1bdb1b35100f009e2394f1af8be770d835d84917af8e9dd6c676bc0bf4",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/search-input/index.md",
         "docs/design/components/forms/search-input/import.md",
@@ -5190,9 +5636,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/forms/SearchInput/behaviorTracking.md",
+      "downloadHash": "d73d46a61947f3a50cbbf047e68b5d7ad5bf1354364f7c1207abfdbe65bb9956",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/forms/search-input/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/forms/SearchInput/changelog.md",
-      "downloadHash": "82affb1394d344b5df183814a7eaa3e03069a6cb57596cf80802a01152bb48e7",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "02243d1d24729922c39c6f16657d9773f3d2ff97dbf160f6f63c72d5c885a1d7",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/search-input/changelog/index.md",
         "docs/design/components/forms/search-input/changelog/3-18-0-2026-11-12-3180.md",
@@ -5205,8 +5659,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/forms/SearchInput/props.md",
-      "downloadHash": "97242fcf1202eb3a059cc37c857fd7025fe9f876d0a02ca7ee5585fe1381653c",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "cf3b06e11ad66c0bd32bfafcd453014c8247c0c30bc8c40245e5ffe5e8df7bd3",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/search-input/props/index.md",
         "docs/design/components/forms/search-input/props/searchinput-suffix.md",
@@ -5241,9 +5695,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/forms/SecretInput/behaviorTracking.md",
+      "downloadHash": "e6be1cdb8595d8acf7b31d8619c749c511d1bc45b09fb956438955819d1c458a",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/forms/secret-input/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/forms/SecretInput/changelog.md",
-      "downloadHash": "f70d8c748f27a292c0a2990c1e9e654fdb78188f05f775133317c439d8d9df5b",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "d5d22fdaa77e20456037b92a9199c22d42cc14c95e33691ae9908cb3beaeff45",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/secret-input/changelog/index.md",
         "docs/design/components/forms/secret-input/changelog/updates.md"
@@ -5251,8 +5713,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/forms/SecretInput/props.md",
-      "downloadHash": "1833bfac29ef29109967847f39274a69f61edd7c5b41182670af74013c052576",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "d61514550c8755f88e34a70f8cc336de1fe39a5c32a2cd618902f528ed181158",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/secret-input/props/index.md"
       ]
@@ -5270,8 +5732,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/forms/Select.md",
-      "downloadHash": "be2bfe533a5c0f533019202245d85d4dba4c5f3cd4cbb5d441325eb625deb5af",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "9ae50b118ee88bd6058d3874e4ad86807654375b57a58d752f0e7e525c7a45e5",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/select/index.md",
         "docs/design/components/forms/select/import.md",
@@ -5310,11 +5772,20 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/forms/Select/behaviorTracking.md",
+      "downloadHash": "36972bbf8c25a2f73ae60004203f84ce9211fcf5e9abd281e8be5ae072a1a612",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/forms/select/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/forms/Select/changelog.md",
-      "downloadHash": "09ccb9ff4f655f1565c0e4d64bd1691c894ed83cd3a57b02e60a8f5216f74326",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "606ec7e0b0ee4b7ff5ef239cdd85ff0dfb174bfc18130b42d6b740db96ddee08",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/select/changelog/index.md",
+        "docs/design/components/forms/select/changelog/3-19-0-2026-11-26-3190.md",
         "docs/design/components/forms/select/changelog/3-18-0-2026-11-12-3180.md",
         "docs/design/components/forms/select/changelog/3-17-0-2026-10-29-3170.md",
         "docs/design/components/forms/select/changelog/3-16-1-2026-10-21-3161.md",
@@ -5338,8 +5809,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/forms/Select/props.md",
-      "downloadHash": "f361ecf33d7ec409abaf095850784392cda5b1b4b5a11a356546def2c2d6843f",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "f1bd35cedf1cafce335a386e4378a866d4fabc620179a16991066145cfed95fd",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/select/props/index.md",
         "docs/design/components/forms/select/props/select-base-components.md",
@@ -5372,9 +5843,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/forms/Switch/behaviorTracking.md",
+      "downloadHash": "002c40a33d8a87d2e0fa3ae52d305d7786f8748682d6893f2de6e04abcfe9480",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/forms/switch/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/forms/Switch/changelog.md",
-      "downloadHash": "5b55c751909816a3284bff5bbb6220803e5d0273569e7880c808923a890240e0",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "e9bbac5c2ad3dc528f9f0dabaa2a0030f0d029520216eccc687409d8d1d4a340",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/switch/changelog/index.md",
         "docs/design/components/forms/switch/changelog/3-18-0-2026-11-12-3180.md",
@@ -5384,8 +5863,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/forms/Switch/props.md",
-      "downloadHash": "50c5ee94b4dfcda986c7355e3a1aab3b8be90d23a13d340b1ebfa7be6d563031",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "b51b4e92d4b6b5d81b1446932485af96b383d04681442ee044fb16f6cddc7061",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/switch/props/index.md"
       ]
@@ -5415,9 +5894,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/forms/TextArea/behaviorTracking.md",
+      "downloadHash": "8a3ba84e4d77e0c0ca66f17e923ae3004ad9adb79f501c083e11f6c77305b353",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/forms/text-area/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/forms/TextArea/changelog.md",
-      "downloadHash": "65efb13424df91c89eecd92be4a2003dd7d1d4e8ab2bc448eeccd14db5735f42",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "15b65dcdb08ebb1f023cd70ab7bcc9f6de9fa2b17877bb43bf34de38770d97c2",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/text-area/changelog/index.md",
         "docs/design/components/forms/text-area/changelog/3-18-0-2026-11-12-3180.md",
@@ -5428,8 +5915,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/forms/TextArea/props.md",
-      "downloadHash": "5f6531a7aa068504a11da7b92bce2b5c515b576d5b1548ebdab91a0be5427c9d",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "b46cc6252e37c38c204ea2cbe3b013f5f1fde2a763b23c6f438eeb2f22f7e9a8",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/text-area/props/index.md"
       ]
@@ -5461,11 +5948,20 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/forms/TextInput/behaviorTracking.md",
+      "downloadHash": "f10735424ff5f2386f3bdf355e7756174a82c0e9fa53e78b543c4dae972cf292",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/forms/text-input/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/forms/TextInput/changelog.md",
-      "downloadHash": "54fbd6c85075ab8fb37583243a926a4f68af6c01ce3fbb8f0442390811ebf4ee",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "e2c4bf9953e312a41cb4a7b9188cb6f595d0a150b246f0dad56f893848a9ad80",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/text-input/changelog/index.md",
+        "docs/design/components/forms/text-input/changelog/3-19-0-2026-11-26-3190.md",
         "docs/design/components/forms/text-input/changelog/3-18-0-2026-11-12-3180.md",
         "docs/design/components/forms/text-input/changelog/3-11-0-2026-08-10-3110.md",
         "docs/design/components/forms/text-input/changelog/3-10-0-2026-07-28-3100.md",
@@ -5474,8 +5970,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/forms/TextInput/props.md",
-      "downloadHash": "0f9ee3529b9462564720f1764890a26c459b980a757599f65b12ea494af6721c",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "df956925f947183ebf5ea8ad013c0946b9486569aad7f18b7b266f06b8a2299a",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/text-input/props/index.md",
         "docs/design/components/forms/text-input/props/textinput-prefix-textinput-suffix.md",
@@ -5510,9 +6006,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/forms/ToggleButtonGroup/behaviorTracking.md",
+      "downloadHash": "885d6a8ee0dc4c292eda5bf380fc9921338b2338d77aa88fef9eeda18bafdfd6",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/forms/toggle-button-group/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/forms/ToggleButtonGroup/changelog.md",
-      "downloadHash": "fc5b0cd617b8991253e168eae05973dc3e516f9d3a955ad3d1eb774592d93884",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "a44ab2458b89578cd0797288ec216d95a9ddcd2de0cf9f42f2b8fad3cd949892",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/toggle-button-group/changelog/index.md",
         "docs/design/components/forms/toggle-button-group/changelog/3-18-0-2026-11-12-3180.md",
@@ -5527,8 +6031,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/forms/ToggleButtonGroup/props.md",
-      "downloadHash": "3bc4fdf6013587c5ca5352ebf289c17470b1e43b8fa4b30886fe341db922cd8c",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "da238fd10bfbd8e774ee495e9a693b3a52c40ba7113988f3e501230c4d396d14",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/forms/toggle-button-group/props/index.md",
         "docs/design/components/forms/toggle-button-group/props/item.md",
@@ -5549,21 +6053,29 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/layouts/AppHeader.md",
-      "downloadHash": "e717482f466fbde511f435212eb67caa6379efe5b42a1aab0c2b49c137bb80d7",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "63dd5a833ab0ce537ab21d188a3c7ffd00e3f54bd399f0d37c9a333fbe96121b",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/layouts/app-header/index.md",
         "docs/design/components/layouts/app-header/import.md",
         "docs/design/components/layouts/app-header/demo.md",
         "docs/design/components/layouts/app-header/app-navigation.md",
-        "docs/design/components/layouts/app-header/use-appheader-actionitems-for-app-wide-actions.md",
-        "docs/design/components/layouts/app-header/provide-settings-and-helpmenu-buttons.md"
+        "docs/design/components/layouts/app-header/add-app-wide-actions.md",
+        "docs/design/components/layouts/app-header/add-settings-and-help-menus.md"
+      ]
+    },
+    {
+      "url": "https://developer.dynatrace.com/design/components/layouts/AppHeader/behaviorTracking.md",
+      "downloadHash": "606407b160df352bc2b6c1ab1d795e02f555b9e0ce00ada2b0bb881fbadbc2fe",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/layouts/app-header/behavior-tracking/index.md"
       ]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/layouts/AppHeader/changelog.md",
-      "downloadHash": "c0cda449bf094513d56cad5ce1899f83c75372f82ec0e5dc89360242ea6c1caa",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "7cab3eb2cdbb0e09092bd8bfdc02b668cdbe8bfe79c0f0e1ab86f93f552c6a87",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/layouts/app-header/changelog/index.md",
         "docs/design/components/layouts/app-header/changelog/3-18-0-2026-11-12-3180.md",
@@ -5591,14 +6103,16 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/layouts/AppHeader/usage.md",
-      "downloadHash": "bea9ff0e9d385f894da816cca7022448b1b75f8198ab40ff1893708b760d4055",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "3e21f49408f626de7015b71680c25efecc0dcff485008c4683c605877367dd0e",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/layouts/app-header/usage/index.md",
         "docs/design/components/layouts/app-header/usage/when-to-use.md",
         "docs/design/components/layouts/app-header/usage/when-not-to-use.md",
-        "docs/design/components/layouts/app-header/usage/appnavlink-home-button.md",
-        "docs/design/components/layouts/app-header/usage/navitems.md",
+        "docs/design/components/layouts/app-header/usage/anatomy.md",
+        "docs/design/components/layouts/app-header/usage/app-icon-and-name-home-button.md",
+        "docs/design/components/layouts/app-header/usage/tabs.md",
+        "docs/design/components/layouts/app-header/usage/app-wide-actions.md",
         "docs/design/components/layouts/app-header/usage/action-items.md"
       ]
     },
@@ -5617,9 +6131,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/layouts/Container/behaviorTracking.md",
+      "downloadHash": "25c619f4cc66f060aaf84e8e38e6fb149553bffe582790f4cb215a49ae3eaa0f",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/layouts/container/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/layouts/Container/changelog.md",
-      "downloadHash": "bbc20513e3e4dee375f936ff3b8d4a3c4c2c6203bee6d4390cb90d41b4274f35",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "174a6de5d6dd038bf9cc1f572ec84e7921c9d9d2e7bcb23d9258de5ccd74fb24",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/layouts/container/changelog/index.md",
         "docs/design/components/layouts/container/changelog/0-85-110-2025-01-24-085110.md",
@@ -5661,9 +6183,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/layouts/Divider/behaviorTracking.md",
+      "downloadHash": "b8daed8f3a98dc3505456d6a82c9322e31e069736047c81ccba468e266d84ac7",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/layouts/divider/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/layouts/Divider/changelog.md",
-      "downloadHash": "6a3533449d6a5405e48e215ddb99552cf87ed75dddc800f4ca321d2492c49755",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "1f15dadafeecab20bb0a022adf23ae906ea0538172b134b73bd6118c2e14a48f",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/layouts/divider/changelog/index.md",
         "docs/design/components/layouts/divider/changelog/3-11-3-2026-08-20-3113.md",
@@ -5691,11 +6221,20 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/layouts/Flex/behaviorTracking.md",
+      "downloadHash": "b8cfaa4a2f1e0c6bab7cbb40e406bce79c827e56a3abe5daf9e9aa3b473eeaaa",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/layouts/flex/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/layouts/Flex/changelog.md",
-      "downloadHash": "8bcf80f876c05d5082aa98efbbf89ec4217c2e9fc0669027f6964b20691bcc31",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "fadcc76d6e9b32d54f8c21e445be9cd64eca35980f0baeb302f61831cee6c683",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/layouts/flex/changelog/index.md",
+        "docs/design/components/layouts/flex/changelog/3-19-0-2026-11-26-3190.md",
         "docs/design/components/layouts/flex/changelog/0-84-50-2024-07-11-08450.md"
       ]
     },
@@ -5720,11 +6259,20 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/layouts/Grid/behaviorTracking.md",
+      "downloadHash": "54809f4ef5eb28fc2be2fef26bde548d44a24bab507e3aed93f74e586db31e36",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/layouts/grid/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/layouts/Grid/changelog.md",
-      "downloadHash": "8c086d5947cf20ac3917d4c6b55d5b9ac6a45c50d3da9815395422ee0cbd5b13",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "a6cb68e9af81704135b3d01bde4b63d192481d3a3b211145af128f1d2bb7cc06",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/layouts/grid/changelog/index.md",
+        "docs/design/components/layouts/grid/changelog/3-19-0-2026-11-26-3190.md",
         "docs/design/components/layouts/grid/changelog/0-84-50-2024-07-11-08450.md"
       ]
     },
@@ -5759,9 +6307,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/layouts/HelpMenu/behaviorTracking.md",
+      "downloadHash": "febe16fdf3c3c61eb84e60813dd2954a70cd4a03d1ac67e5e4d9f280e1e578e8",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/layouts/help-menu/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/layouts/HelpMenu/changelog.md",
-      "downloadHash": "20cad9c85bdd64615d928c063b870908cdf3806805bb9763ec82bb18f65954ae",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "a3ae1350f82d37678bdf052cbc2678292da4a1954e6873f18e71bc7565467a54",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/layouts/help-menu/changelog/index.md",
         "docs/design/components/layouts/help-menu/changelog/3-17-0-2026-10-29-3170.md",
@@ -5802,11 +6358,20 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/layouts/InputGroup/behaviorTracking.md",
+      "downloadHash": "eb19d7d506179cad56f0543ba2ec836cd9610d7c012b8e09838ec5cccb124c80",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/layouts/input-group/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/layouts/InputGroup/changelog.md",
-      "downloadHash": "2e9dc989992634ed00533714bb4e6eb8a20fb19b5e0775ff4e5eeae94c047ddf",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "9fbbaf0abe13809ccfb0bc42b6b3500264684ef7123f3bb3a568e9e182d31963",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/layouts/input-group/changelog/index.md",
+        "docs/design/components/layouts/input-group/changelog/3-19-0-2026-11-26-3190.md",
         "docs/design/components/layouts/input-group/changelog/3-18-0-2026-11-12-3180.md",
         "docs/design/components/layouts/input-group/changelog/3-11-0-2026-08-10-3110.md",
         "docs/design/components/layouts/input-group/changelog/3-5-0-2026-05-13-350.md"
@@ -5850,9 +6415,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/layouts/Page/behaviorTracking.md",
+      "downloadHash": "54446d8e881f1add13c19a6e08453094bcc234b46e7958d25ab118844bd3914e",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/layouts/page/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/layouts/Page/changelog.md",
-      "downloadHash": "50ac8e03f86ac40a889d7a91f4040e98ab286e2a851e5f6c5999c984fad4c881",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "0ba59f96146ff62e7266a9be362a1651e646112950d76ad4e4b833fd1a068dcd",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/layouts/page/changelog/index.md",
         "docs/design/components/layouts/page/changelog/3-17-0-2026-10-29-3170.md",
@@ -5909,9 +6482,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/layouts/PageLayout/behaviorTracking.md",
+      "downloadHash": "880998111b1b7b0dec311f08cc795239d37eebe20c1b572438a5f745fd74085c",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/layouts/page-layout/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/layouts/PageLayout/changelog.md",
-      "downloadHash": "0292f2aa4f36450998566a27fe0f8bb92eb5890de2ce97d20a2dc05a1204d713",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "5b35498ddf3129742625715cd8d6e04a893bb6704d959b0753ed72e40514efb1",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/layouts/page-layout/changelog/index.md",
         "docs/design/components/layouts/page-layout/changelog/3-17-0-2026-10-29-3170.md",
@@ -5977,9 +6558,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/layouts/ResponsiveGrid/behaviorTracking.md",
+      "downloadHash": "8c4dae15d79f6273f860bc1cc1204e45d8406c0882a4b509a60b0caedc1f8347",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/layouts/responsive-grid/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/layouts/ResponsiveGrid/changelog.md",
-      "downloadHash": "40e9396e0b2fa4e9da617c717a8cdfcee5fbf49df236e68d31d493c4dd63b551",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "4645e1f618cba5a3129e22cbe450c2501f02bd2185d752a442394006856ce84e",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/layouts/responsive-grid/changelog/index.md",
         "docs/design/components/layouts/responsive-grid/changelog/updates.md"
@@ -5995,8 +6584,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/layouts/Surface.md",
-      "downloadHash": "c0e584c3b46bfdc64d81960f10e2f6fc598dae5ddd15cf5c8729bd96bc176bfd",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "baf987a31a4e695b27b4ee091b2fe2b1abb7bac59959b01303185a11ef654ce7",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/layouts/surface/index.md",
         "docs/design/components/layouts/surface/import.md",
@@ -6008,9 +6597,27 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/layouts/Surface/a11y.md",
+      "downloadHash": "2c4ff8ebfe75763eb8781680a0fcdba11ebc80946a7df693e57b9e60f42ac126",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/layouts/surface/a11y/index.md",
+        "docs/design/components/layouts/surface/a11y/interactive-elements-and-aria.md",
+        "docs/design/components/layouts/surface/a11y/drag-and-drop.md"
+      ]
+    },
+    {
+      "url": "https://developer.dynatrace.com/design/components/layouts/Surface/behaviorTracking.md",
+      "downloadHash": "b99b305496a0f921da753cc9e597c0de695920a8f5507d39dd40169eb0fe6f9f",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/layouts/surface/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/layouts/Surface/changelog.md",
-      "downloadHash": "77d9632d43f7bea81a88e8520054f01d3b564dfc56f2d913e38da8c042f77d47",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "e9f98bdc92d7b23d72f5062d2e0d8768810e3f41b59cf9a15563c3954c21ed3a",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/layouts/surface/changelog/index.md",
         "docs/design/components/layouts/surface/changelog/1-2-0-2025-03-10-120.md",
@@ -6050,9 +6657,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/layouts/TitleBar/behaviorTracking.md",
+      "downloadHash": "bf3dcbfc211bc5a7924aed37b254a6208ca0179a7dc7a002adcd792db655710a",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/layouts/title-bar/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/layouts/TitleBar/changelog.md",
-      "downloadHash": "343fe4958a8932cae7fc1092f69f50e02442322a2d788b7cf68700916631683c",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "05fb4474b30a326719888a9ad8c87a3c76b3ba5c84470105309eacf83c015f7c",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/layouts/title-bar/changelog/index.md",
         "docs/design/components/layouts/title-bar/changelog/3-14-0-2026-09-17-3140.md",
@@ -6084,6 +6699,14 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/navigation/AppLink/behaviorTracking.md",
+      "downloadHash": "c22a702da8370d3e6bea103b8b4422b75bba126f41d48937569b6f3f90924bec",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/navigation/app-link/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/navigation/AppLink/props.md",
       "downloadHash": "9e868468200de50a26c97c455a3e3455f2790f852734e36b6ae6438016a2ad9d",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
@@ -6105,9 +6728,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/navigation/Breadcrumbs/behaviorTracking.md",
+      "downloadHash": "ce8f9301fe65a71ef15c4c55bca5d5a72c4646f6036ba1b7c55e4f8c64dc1f13",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/navigation/breadcrumbs/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/navigation/Breadcrumbs/changelog.md",
-      "downloadHash": "939da99db55a85ff31badd1ba51c82221054cc95a9da956e1dcc29bf3164e758",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "bea4c237f9dbacfe415b4cd644cce532f960b65be2651a8b1de905575bfc1044",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/navigation/breadcrumbs/changelog/index.md",
         "docs/design/components/navigation/breadcrumbs/changelog/updates.md"
@@ -6161,11 +6792,20 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/navigation/Menu/behaviorTracking.md",
+      "downloadHash": "c47af64c21ec04439d8f2a4b7c7b1378b7c8960fabe384b12be741dcdb1c191c",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/navigation/menu/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/navigation/Menu/changelog.md",
-      "downloadHash": "6a4cb3f7a7952dbec7b183e2750721652eb49b04fe8f6cf8ace6c5739548684a",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "bb39d65e4359ce1b187aa4249867f7088149c0ac2bf7cc7062f86b7f613fe1a0",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/navigation/menu/changelog/index.md",
+        "docs/design/components/navigation/menu/changelog/3-19-0-2026-11-26-3190.md",
         "docs/design/components/navigation/menu/changelog/3-17-0-2026-10-29-3170.md",
         "docs/design/components/navigation/menu/changelog/3-16-0-2026-10-16-3160.md",
         "docs/design/components/navigation/menu/changelog/3-15-0-2026-10-01-3150.md",
@@ -6215,6 +6855,55 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/navigation/Stepper.md",
+      "downloadHash": "816af41664a1079c25db5de328e5380c12563ae7bc0ed41a5029619f67bd23fd",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/navigation/stepper/index.md",
+        "docs/design/components/navigation/stepper/import.md",
+        "docs/design/components/navigation/stepper/demo.md",
+        "docs/design/components/navigation/stepper/validate-a-step.md",
+        "docs/design/components/navigation/stepper/use-react-hook-form.md",
+        "docs/design/components/navigation/stepper/keep-step-data-between-mounts.md"
+      ]
+    },
+    {
+      "url": "https://developer.dynatrace.com/design/components/navigation/Stepper/a11y.md",
+      "downloadHash": "071649cb5997929c03c31ccd7e05458ee41f43739d45ab0effec8edf784f2255",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/navigation/stepper/a11y/index.md",
+        "docs/design/components/navigation/stepper/a11y/keyboard-accessibility-and-focus.md",
+        "docs/design/components/navigation/stepper/a11y/accessible-names-and-roles.md",
+        "docs/design/components/navigation/stepper/a11y/state-announcements.md"
+      ]
+    },
+    {
+      "url": "https://developer.dynatrace.com/design/components/navigation/Stepper/changelog.md",
+      "downloadHash": "257bdb59bb069d2c41e4d4b6ace1673677afdc212d7b8aff67f4159d33eb6562",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/navigation/stepper/changelog/index.md",
+        "docs/design/components/navigation/stepper/changelog/3-19-0-2026-11-26-3190.md",
+        "docs/design/components/navigation/stepper/changelog/3-18-0-2026-11-12-3180.md"
+      ]
+    },
+    {
+      "url": "https://developer.dynatrace.com/design/components/navigation/Stepper/props.md",
+      "downloadHash": "ff2f0c46cc4e2ee1ccc840ec1889c5b8f40502583cee62e1a6562a181c9d982d",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/navigation/stepper/props/index.md",
+        "docs/design/components/navigation/stepper/props/createstepper.md",
+        "docs/design/components/navigation/stepper/props/stepper.md",
+        "docs/design/components/navigation/stepper/props/usestepper.md",
+        "docs/design/components/navigation/stepper/props/usestep.md",
+        "docs/design/components/navigation/stepper/props/steppernavigation.md",
+        "docs/design/components/navigation/stepper/props/stepperpanel.md",
+        "docs/design/components/navigation/stepper/props/stepperfooter.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/navigation/Tabs.md",
       "downloadHash": "c87479942eba1133fcea851e17d057b7d27fee9ee6592d83d96d9c784dec6345",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
@@ -6231,9 +6920,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/navigation/Tabs/behaviorTracking.md",
+      "downloadHash": "52ae75981f4e6f84cbeaf10e47a5edea44e58081832cdd914e7d4576667d4e8c",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/navigation/tabs/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/navigation/Tabs/changelog.md",
-      "downloadHash": "d60b7beb7186113e3725d96596754ee814421577a23cb35eff0297336ea57909",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "e79d3d2083551e4d287b9ad798b9b8a339214359a050c5c90fafef7643e9d75d",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/navigation/tabs/changelog/index.md",
         "docs/design/components/navigation/tabs/changelog/3-16-0-2026-10-16-3160.md",
@@ -6273,9 +6970,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/notifications/NotificationSettings/behaviorTracking.md",
+      "downloadHash": "22718a298a6f28416f6055d87016ade4780dbfcf21429d992636fb7bdbb58d31",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/notifications/notification-settings/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/notifications/NotificationSettings/changelog.md",
-      "downloadHash": "6ce404fbcef6f2e5454adadf1a43da504dc6d71fa7a7d511b829468872f65ac2",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "9450d0df47a70f07a41627b652bfa2a853df514e0cb5bbd2f16afed49670cb2d",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/notifications/notification-settings/changelog/index.md",
         "docs/design/components/notifications/notification-settings/changelog/updates.md"
@@ -6283,8 +6988,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/notifications/NotificationSettings/props.md",
-      "downloadHash": "6453a493135a1b7262e4ba52ea0797d68e917075a51bb72611f597f4e97c3c86",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "7def745943cbd0dc443e025b78d99c3d69e1a3b2fbb6bf9a6859e0679369736e",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/notifications/notification-settings/props/index.md"
       ]
@@ -6308,9 +7013,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/notifications/Toast/behaviorTracking.md",
+      "downloadHash": "174a3410d901b8783655e7cd2e30b2257bb41c0ea3ce65d60eabe2aa4385ab03",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/notifications/toast/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/notifications/Toast/changelog.md",
-      "downloadHash": "22c4bf39616ed8f8ea35cb55cd15d31c026423f3f9ad73df0c38eb2acc85a1f8",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "5df01c3745cbc4767a6c9e1b0bc74b539cb5207aca7e3cbf5837f3e9dde4cf99",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/notifications/toast/changelog/index.md",
         "docs/design/components/notifications/toast/changelog/3-16-0-2026-10-16-3160.md",
@@ -6355,9 +7068,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/overlays/Modal/behaviorTracking.md",
+      "downloadHash": "0883d5af8530c91404c7bac67dd6423008474da9795b7a3d01c6d8032a8f3d07",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/overlays/modal/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/overlays/Modal/changelog.md",
-      "downloadHash": "0827ee4e183209081d847c7857098d26857ca7e3632fa97177eaf67b8b0b765b",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "f78497cef2ae87f2459ff36760ac15e6a8d5175f9bce1125d1c120bc26cde647",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/overlays/modal/changelog/index.md",
         "docs/design/components/overlays/modal/changelog/3-17-0-2026-10-29-3170.md",
@@ -6402,9 +7123,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/overlays/Overlay/behaviorTracking.md",
+      "downloadHash": "25d0154a98efec2e5116f29e2d57bfacea07c3113430c3d39e9f895a7a563986",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/overlays/overlay/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/overlays/Overlay/changelog.md",
-      "downloadHash": "6d31223981cc0a8f8b43664d90b41e8cd4fceb41f234d83342b55ad1fcd9e8a2",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "e76d1acdce771d3125f2926fbc42256ad43510f86ee70be52c5fd64da9e54a0d",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/overlays/overlay/changelog/index.md",
         "docs/design/components/overlays/overlay/changelog/3-10-0-2026-07-28-3100.md",
@@ -6432,11 +7161,20 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/overlays/Sheet/behaviorTracking.md",
+      "downloadHash": "8ed99414204891c965d6eec0395361d6c41f5413308a94d9f1e1adf016af6792",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/overlays/sheet/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/overlays/Sheet/changelog.md",
-      "downloadHash": "3e794b8f56f2446901e4013408344fa796e56802d454699ff8054d3c584281dc",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "becee74ab1894ce446a4b7c598a07ade76ab6c45b03a10393b708af1138bc44b",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/overlays/sheet/changelog/index.md",
+        "docs/design/components/overlays/sheet/changelog/3-19-0-2026-11-26-3190.md",
         "docs/design/components/overlays/sheet/changelog/3-17-0-2026-10-29-3170.md",
         "docs/design/components/overlays/sheet/changelog/3-16-0-2026-10-16-3160.md",
         "docs/design/components/overlays/sheet/changelog/3-13-0-2026-09-03-3130.md",
@@ -6465,11 +7203,20 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/overlays/Tooltip/behaviorTracking.md",
+      "downloadHash": "e5b16ca2031720452c172bec0c1ab0191d96c1478b27aaa3e9587bdce41fe74a",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/overlays/tooltip/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/overlays/Tooltip/changelog.md",
-      "downloadHash": "3d5484bc55393c8ca1ad10d8c37ebdd1279213f14f8255ec51960ffcac9221b1",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "dddc565bd441e0768a9abdef2de5ecc213870cb8556a1b81dcb0e3051e54edb5",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/overlays/tooltip/changelog/index.md",
+        "docs/design/components/overlays/tooltip/changelog/3-19-0-2026-11-26-3190.md",
         "docs/design/components/overlays/tooltip/changelog/3-18-0-2026-11-12-3180.md",
         "docs/design/components/overlays/tooltip/changelog/3-17-0-2026-10-29-3170.md",
         "docs/design/components/overlays/tooltip/changelog/3-11-0-2026-08-10-3110.md",
@@ -6513,8 +7260,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/tables/DataTable.md",
-      "downloadHash": "ebe5fbff853dc6ce4fef508a40596289202dad84f6342295e1a2b876e51ddfba",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "5c3fa5e9c49d53edd415a1fee7a4c6761571d6f5d7cdc5328ed23578a0cc1a00",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/tables/data-table/index.md",
         "docs/design/components/tables/data-table/import.md",
@@ -6532,11 +7279,20 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/tables/DataTable/behaviorTracking.md",
+      "downloadHash": "ab6fed71e3f6cb9ece9d88c662d73807bbe2a1ae5964787deed14388585b3e28",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/tables/data-table/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/tables/DataTable/changelog.md",
-      "downloadHash": "2cf58920e2318805ddb52bc765bd1551eb3bf7c693dab6bc0855e784cbc03193",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "0d02d134f9d2c148bb6419391ba8472765c6cb8b02cf449a070522c3d3a57db9",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/tables/data-table/changelog/index.md",
+        "docs/design/components/tables/data-table/changelog/3-19-0-2026-11-26-3190.md",
         "docs/design/components/tables/data-table/changelog/3-18-0-2026-11-12-3180.md",
         "docs/design/components/tables/data-table/changelog/3-17-0-2026-10-29-3170.md",
         "docs/design/components/tables/data-table/changelog/3-16-0-2026-10-16-3160.md",
@@ -6563,8 +7319,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/tables/DataTable/props.md",
-      "downloadHash": "89c5d3e75b4804956c4c9795ea6f57e6ebff4ce5c033c172714daa5955a49311",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "b0923a41d9380096390dc91322f530e1290d2e4eb7fccb3e7c54e04086b92ab5",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/tables/data-table/props/index.md",
         "docs/design/components/tables/data-table/props/datatable-pagination.md",
@@ -6614,14 +7370,17 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/tables/DataTable/usage.md",
-      "downloadHash": "17b9ebce2b9f5b5b262986b4947e6b151b9d3dd7525a51dcad0bf0152d0aaabf",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "714e247a8d5286181fb31d49220d29d3ad56bc5ee9df9f4cd6db72ce60fc504e",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/tables/data-table/usage/index.md",
         "docs/design/components/tables/data-table/usage/when-to-use.md",
         "docs/design/components/tables/data-table/usage/when-not-to-use.md",
+        "docs/design/components/tables/data-table/usage/use-cases.md",
         "docs/design/components/tables/data-table/usage/visual-configuration.md",
+        "docs/design/components/tables/data-table/usage/switch-or-stay-in-context.md",
         "docs/design/components/tables/data-table/usage/actions.md",
+        "docs/design/components/tables/data-table/usage/interactive-elements.md",
         "docs/design/components/tables/data-table/usage/content-guidelines.md"
       ]
     },
@@ -6638,9 +7397,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/tables/SimpleTable/behaviorTracking.md",
+      "downloadHash": "22e586f4a725cdedf344c68c8c933e7919721a100f1a212a17e10fb835f897c5",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/tables/simple-table/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/tables/SimpleTable/changelog.md",
-      "downloadHash": "ffc1129432f77be553c81ea6c525a2da1edc420fae7c7bbc8ab952f105883dbf",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "cd662c15135c0b9e0c22d8935439ba80bf52de4095702fddbaef841d2d6d2214",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/tables/simple-table/changelog/index.md",
         "docs/design/components/tables/simple-table/changelog/updates.md"
@@ -6648,8 +7415,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/components/tables/SimpleTable/props.md",
-      "downloadHash": "77454720e3776043bccc7033416786edb92fc43b1c9be0a43da7e1b4550cffeb",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "053b21460281d2ae1c01f9471c7f3938078336815cacf0d23a36615954d794b4",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/tables/simple-table/props/index.md"
       ]
@@ -6678,9 +7445,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/typography/Blockquote/behaviorTracking.md",
+      "downloadHash": "d9896ee4921beb40a8d109f3c1358fcec7ab448cba44395b3bd02b08ebe86bfe",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/typography/blockquote/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/typography/Blockquote/changelog.md",
-      "downloadHash": "f0e8e081296dbc985e04fff9a1ae015e1fef6a3099bf0129eda10938e12cc7f2",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "937d09c8a2a59c207201645a2ab8336f775f910709ec2a891506f119096c9f61",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/typography/blockquote/changelog/index.md",
         "docs/design/components/typography/blockquote/changelog/updates.md"
@@ -6706,9 +7481,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/typography/Code/behaviorTracking.md",
+      "downloadHash": "38881ba0d9db284247a2a5c78b0c8ba7d15b976e10f26b737f388a2fa2aaba97",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/typography/code/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/typography/Code/changelog.md",
-      "downloadHash": "467df962054dfb7194c702b6ede9b5e1d0d6db9bd70d1bc944e4b6b8144dcea7",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "23ad36ed728ae46e2db9dcda3710ee510f9b83d755e87b75aacaf9f41f3dc101",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/typography/code/changelog/index.md",
         "docs/design/components/typography/code/changelog/3-13-0-2026-09-03-3130.md",
@@ -6735,9 +7518,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/typography/Emphasis/behaviorTracking.md",
+      "downloadHash": "07abf7a7a7141da11a0318ca39fe3659d7cbb3ac77269f2d98d76a248551b2f7",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/typography/emphasis/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/typography/Emphasis/changelog.md",
-      "downloadHash": "c19003659d742051307fcb352c0265f91fd6e115f3e2bb93acc0d8daae9a2f5c",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "c934d7a7d3f27d57c66ef4af690dc6aaeedd9f4dd49495900796a550f4cc9c35",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/typography/emphasis/changelog/index.md",
         "docs/design/components/typography/emphasis/changelog/updates.md"
@@ -6763,9 +7554,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/typography/ExternalLink/behaviorTracking.md",
+      "downloadHash": "f0b6c7876c4ec62c3014f2bb8d85d347d40ade418d1eece149a8bac057a5ac19",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/typography/external-link/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/typography/ExternalLink/changelog.md",
-      "downloadHash": "283809b47ff4c071debdafedede9f77d4f4e7cd19117e179b6679551b167f569",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "b05630d1b8e4cb2e9ae4d132812ce7f87be12d646f534e1409898ab49a4c291b",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/typography/external-link/changelog/index.md",
         "docs/design/components/typography/external-link/changelog/3-11-3-2026-08-20-3113.md",
@@ -6810,9 +7609,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/typography/Heading/behaviorTracking.md",
+      "downloadHash": "5dc24c200a69f5d6e8fe8a5b3febac4330357ba37fdfdd7723f8ff377a19b5c0",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/typography/heading/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/typography/Heading/changelog.md",
-      "downloadHash": "6a20d4a978f6a074f015ec380354ce4c62f65111fd75877526afaf7c2d53948b",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "aace3438ce8d085ac7697810cb220a393660b365f76f5a84d961cca93af0ad82",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/typography/heading/changelog/index.md",
         "docs/design/components/typography/heading/changelog/typography.md"
@@ -6840,9 +7647,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/typography/Highlight/behaviorTracking.md",
+      "downloadHash": "1aa70d2551a4ae5bc3ec724f19170be428cab1fa5a2d24577ea42e6a2d5c0cb8",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/typography/highlight/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/typography/Highlight/changelog.md",
-      "downloadHash": "a14179ca08cf9d1e7d12a0cc735c1141b9a4a5a645db6301e91084b0fc4c1c3a",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "9db74cefdf95ba3e8c75348e68d46c182e4c3b79168c6353d022b46824ad52f9",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/typography/highlight/changelog/index.md",
         "docs/design/components/typography/highlight/changelog/3-18-0-2026-11-12-3180.md",
@@ -6874,9 +7689,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/typography/Link/behaviorTracking.md",
+      "downloadHash": "3e106e5f79633e6937932900745ad9951cda607d0adeaa37bc27414c69e89cfd",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/typography/link/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/typography/Link/changelog.md",
-      "downloadHash": "03e0a7bebd0f4124c5ef86eee9118e7c8379c5e68fe91f194bf7919b92f10526",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "1d961d33723765d6decb87393cc4531b6fac299b2174037f838e98189a00dde6",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/typography/link/changelog/index.md",
         "docs/design/components/typography/link/changelog/1-14-0-2025-12-01-1140.md",
@@ -6918,9 +7741,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/typography/List/behaviorTracking.md",
+      "downloadHash": "c60af40be16cfad9bb0cbfa7188f2359d60420a55bc61631f6d58d66398408eb",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/typography/list/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/typography/List/changelog.md",
-      "downloadHash": "9b1f0fa5451c804d3aef3e14d41d80e520cab58f8bf39f068786cb85eb72bf13",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "804a0217b8005fc9bb07dd95ca6f1935c0e2034739e3730139c5c1b37defce7e",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/typography/list/changelog/index.md",
         "docs/design/components/typography/list/changelog/updates.md"
@@ -6947,9 +7778,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/typography/Paragraph/behaviorTracking.md",
+      "downloadHash": "61529fc6ff6ed09d726c3e6f794c0245ec1b03696d99e873f6ae00cedad4a95a",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/typography/paragraph/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/typography/Paragraph/changelog.md",
-      "downloadHash": "e61b1ad1d2a5287405e4f394469ded9b9379638eb9813f43659a1ab10070f47d",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "61782e4c1f49e8fa1e6aa5a9490d70bf190f77f2093ed581783d43ab9b742459",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/typography/paragraph/changelog/index.md",
         "docs/design/components/typography/paragraph/changelog/typography.md"
@@ -6975,9 +7814,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/typography/Strikethrough/behaviorTracking.md",
+      "downloadHash": "4e24277ff00064c48a2db6c58a1aaf5fa526953e22453bb8676a982ec28086cb",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/typography/strikethrough/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/typography/Strikethrough/changelog.md",
-      "downloadHash": "1d9986e0674740cc7b648f34f28b02d3f4aab4cfc219304c55ac55dac6312a1f",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "6640a312c80cdfb4d4148eea54a65b7bb1b43d438ae02d4ce319c7ccde5f9045",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/typography/strikethrough/changelog/index.md",
         "docs/design/components/typography/strikethrough/changelog/updates.md"
@@ -7003,9 +7850,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/typography/Strong/behaviorTracking.md",
+      "downloadHash": "0429b9cb8ab67638663d373105b3c48360a8e5a34f42c02f99d6bb9a61282a43",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/typography/strong/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/typography/Strong/changelog.md",
-      "downloadHash": "34593df0bb8556bf4b04cb11b67b522abd087e1deb72fef81e5053374de127da",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "4d641eb3bbacbf38ac6a0430cd69a4e49a72b5b2b08f284586688e4a7ce93d49",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/typography/strong/changelog/index.md",
         "docs/design/components/typography/strong/changelog/updates.md"
@@ -7032,6 +7887,23 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/typography/Text/behaviorTracking.md",
+      "downloadHash": "1db620b5d4b7890e15991c65d402a76b24879c217619b638a49f8b3b352a3709",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/typography/text/behavior-tracking/index.md"
+      ]
+    },
+    {
+      "url": "https://developer.dynatrace.com/design/components/typography/Text/changelog.md",
+      "downloadHash": "82c2a16fac66711a6bcf978655a4f803d7360cf3cf017c02e797acee89e0d39d",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/typography/text/changelog/index.md",
+        "docs/design/components/typography/text/changelog/updates.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/typography/Text/props.md",
       "downloadHash": "e112ec06918c8d7befadf14a6a96c32c7046cfb7144ad553f25c0fb13d340737",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
@@ -7053,11 +7925,20 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/components/typography/TextEllipsis/behaviorTracking.md",
+      "downloadHash": "4bf24f17c118ae70c78c9269681c949aa15bbc278e83b0426738000698cc835e",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/components/typography/text-ellipsis/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/components/typography/TextEllipsis/changelog.md",
-      "downloadHash": "31e52135b7bfbfe12f2b6bb47ba83245553c6ab03e5e817e7cca41927e72414d",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "c6c72c8a524b97a7c1f99352ab039b08477973db197a2a62b0ef817fc5104c26",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/components/typography/text-ellipsis/changelog/index.md",
+        "docs/design/components/typography/text-ellipsis/changelog/3-19-0-2026-11-26-3190.md",
         "docs/design/components/typography/text-ellipsis/changelog/1-16-0-2026-01-22-1160.md",
         "docs/design/components/typography/text-ellipsis/changelog/1-8-1-2025-08-07-181.md",
         "docs/design/components/typography/text-ellipsis/changelog/1-7-0-2025-06-03-170.md",
@@ -7105,6 +7986,14 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/data-visualizations/charts/AnnotationsChart/behaviorTracking.md",
+      "downloadHash": "12fd1865a2c5591d2ea55de7a3caf01fa0b979ab42914c4b700bfec38c30c36b",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/data-visualizations/charts/annotations-chart/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/data-visualizations/charts/AnnotationsChart/props.md",
       "downloadHash": "5a1a2b7c309826d75854124644252a0b2078324eed22390e55310e42ae78d0b1",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
@@ -7145,6 +8034,14 @@
         "docs/design/data-visualizations/charts/categorical-bar-chart/intent-options.md",
         "docs/design/data-visualizations/charts/categorical-bar-chart/toolbar.md",
         "docs/design/data-visualizations/charts/categorical-bar-chart/styling.md"
+      ]
+    },
+    {
+      "url": "https://developer.dynatrace.com/design/data-visualizations/charts/CategoricalBarChart/behaviorTracking.md",
+      "downloadHash": "c52a156299d727f9ba8e27952dc54a4e2e66a8fb00fb9215e7ab719ec1792297",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/data-visualizations/charts/categorical-bar-chart/behavior-tracking/index.md"
       ]
     },
     {
@@ -7239,6 +8136,14 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/data-visualizations/charts/DonutChart/behaviorTracking.md",
+      "downloadHash": "5912e7296abecd0c45d7a14cc0f4f0fbf852c02f58444d7b64243e15da248937",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/data-visualizations/charts/donut-chart/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/data-visualizations/charts/DonutChart/props.md",
       "downloadHash": "a538953fa1312f368c874df4ac956d33af9e1f3d98a4905f7912a7b435cf6915",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
@@ -7266,6 +8171,14 @@
         "docs/design/data-visualizations/charts/gauge-chart/intent-options.md",
         "docs/design/data-visualizations/charts/gauge-chart/formatter.md",
         "docs/design/data-visualizations/charts/gauge-chart/styling.md"
+      ]
+    },
+    {
+      "url": "https://developer.dynatrace.com/design/data-visualizations/charts/GaugeChart/behaviorTracking.md",
+      "downloadHash": "c649cb3c8244b032b2bc9f165e541f1d609700329e0166df9c13fdd07408bd76",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/data-visualizations/charts/gauge-chart/behavior-tracking/index.md"
       ]
     },
     {
@@ -7303,6 +8216,14 @@
         "docs/design/data-visualizations/charts/histogram-chart/download-data-as-csv.md",
         "docs/design/data-visualizations/charts/histogram-chart/intent-options.md",
         "docs/design/data-visualizations/charts/histogram-chart/styling.md"
+      ]
+    },
+    {
+      "url": "https://developer.dynatrace.com/design/data-visualizations/charts/HistogramChart/behaviorTracking.md",
+      "downloadHash": "05c6315f5bc5946e524c0f9758c1afa7cc8d6468ff100e4d6b9366dc54042e3d",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/data-visualizations/charts/histogram-chart/behavior-tracking/index.md"
       ]
     },
     {
@@ -7351,6 +8272,14 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/data-visualizations/charts/HoneycombChart/behaviorTracking.md",
+      "downloadHash": "090cb9ad72d4f0dd7a88c25c1bd7ad7238189c6987c6b969b03e97f5fa6056c5",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/data-visualizations/charts/honeycomb-chart/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/data-visualizations/charts/HoneycombChart/props.md",
       "downloadHash": "29eed50d59ca4bce6b5cbbf0f4db2741dccbf6a8eacdec3f3f3c88ec54c54931",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
@@ -7381,6 +8310,14 @@
         "docs/design/data-visualizations/charts/meter-bar-chart/intent-options.md",
         "docs/design/data-visualizations/charts/meter-bar-chart/formatter.md",
         "docs/design/data-visualizations/charts/meter-bar-chart/styling.md"
+      ]
+    },
+    {
+      "url": "https://developer.dynatrace.com/design/data-visualizations/charts/MeterBarChart/behaviorTracking.md",
+      "downloadHash": "33b490504c007cc9f33767c5da4ec10f318a507f9d7954e8de1bf2192af7e9cf",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/data-visualizations/charts/meter-bar-chart/behavior-tracking/index.md"
       ]
     },
     {
@@ -7415,6 +8352,14 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/data-visualizations/charts/MultiMeterBarChart/behaviorTracking.md",
+      "downloadHash": "232727d6c7407035c0ccb488b33df1091a3193281229197ae8b9df7d5b7de65d",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/data-visualizations/charts/multi-meter-bar-chart/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/data-visualizations/charts/MultiMeterBarChart/props.md",
       "downloadHash": "b23fae8805b41eaf3b0a759e4afcf41fbd583f997b4c18cda022b220b495b5b7",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
@@ -7445,6 +8390,14 @@
         "docs/design/data-visualizations/charts/pie-chart/download-data-as-csv.md",
         "docs/design/data-visualizations/charts/pie-chart/intent-options.md",
         "docs/design/data-visualizations/charts/pie-chart/styling.md"
+      ]
+    },
+    {
+      "url": "https://developer.dynatrace.com/design/data-visualizations/charts/PieChart/behaviorTracking.md",
+      "downloadHash": "3f78ba71212ffcc5cb49ba5b788ba80dc4924df763025010bdc47a706f648ed0",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/data-visualizations/charts/pie-chart/behavior-tracking/index.md"
       ]
     },
     {
@@ -7492,6 +8445,14 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/data-visualizations/charts/SingleValue/behaviorTracking.md",
+      "downloadHash": "a9d939d1bbbff6bf34e2d9497b599485f39f6e955e6ce2fcb910b4893f16191d",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/data-visualizations/charts/single-value/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/data-visualizations/charts/SingleValue/props.md",
       "downloadHash": "f8b5324fd66ccf60b773a42faae2ece9ec32bb69752906bb66566d1e30a33a1b",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
@@ -7522,6 +8483,14 @@
         "docs/design/data-visualizations/charts/sparkline/thresholds.md",
         "docs/design/data-visualizations/charts/sparkline/x-axis.md",
         "docs/design/data-visualizations/charts/sparkline/series-range.md"
+      ]
+    },
+    {
+      "url": "https://developer.dynatrace.com/design/data-visualizations/charts/Sparkline/behaviorTracking.md",
+      "downloadHash": "f935b546ed148e81ea2a0254652914493dbbe4805e77a8fe33678fbc41e6e1a0",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/data-visualizations/charts/sparkline/behavior-tracking/index.md"
       ]
     },
     {
@@ -7571,6 +8540,14 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/data-visualizations/charts/TimeseriesChart/behaviorTracking.md",
+      "downloadHash": "88bcbf125d846833c89824967e22a352a9266f28b5e8dda2a771038a1c48d146",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/data-visualizations/charts/timeseries-chart/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/data-visualizations/charts/TimeseriesChart/props.md",
       "downloadHash": "2296e65892c8372b08545cf6793ad4b68d1ddc4f8886a1b45720647bfd624591",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
@@ -7617,6 +8594,14 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/data-visualizations/charts/TopList/behaviorTracking.md",
+      "downloadHash": "e1994cf30fa917a110d52bdabfe55af573e222c7366b71a1d49eb49c9453d89f",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/data-visualizations/charts/top-list/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/data-visualizations/charts/TopList/props.md",
       "downloadHash": "8906cc7aa3e109cd75f15f4780da7974d89c4b9acffb177dd2cd5d819d2459d8",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
@@ -7650,6 +8635,14 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/data-visualizations/charts/TreeMap/behaviorTracking.md",
+      "downloadHash": "d5b8bd3d1da41c05bd661b6e8c7945b902739d191cf09d7a05af27e2e17c442e",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/data-visualizations/charts/tree-map/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/data-visualizations/charts/TreeMap/props.md",
       "downloadHash": "97789f30bcf14973fbe2ba963e10e949d920c1c57c86dc635d2f355bbdcdf295",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
@@ -7677,8 +8670,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/data-visualizations/charts/XYChart-AreaSeries/props.md",
-      "downloadHash": "12131c3e92446925f03d7aba081d242be583c004a649d3a78acd84a1e481e941",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "18b477590a720d375e61f8e59e852a38990b093d355560ff3920cc3afe0c0168",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/data-visualizations/charts/xy-chart-area-series/props/index.md",
         "docs/design/data-visualizations/charts/xy-chart-area-series/props/xychart-areaseries.md"
@@ -7701,8 +8694,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/data-visualizations/charts/XYChart-BarSeries/props.md",
-      "downloadHash": "96b2eab28269da068e1a17149d408c638e34d97823d3bef2f713236df7e2f696",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "285499d10aa42826eb75b472dce1e4610f242e84d29af79e552a644aaa6e849c",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/data-visualizations/charts/xy-chart-bar-series/props/index.md",
         "docs/design/data-visualizations/charts/xy-chart-bar-series/props/xychart-barseries.md"
@@ -7721,8 +8714,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/data-visualizations/charts/XYChart-DotSeries/props.md",
-      "downloadHash": "b2c6a4dcd6aed102257a899d0d7ceb13e489f65f6235ebb5e79938740a1c1bc3",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "23a7523d93bd482ee91938edc9664f3e1ebf28ca1607214908450916687043bd",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/data-visualizations/charts/xy-chart-dot-series/props/index.md",
         "docs/design/data-visualizations/charts/xy-chart-dot-series/props/xychart-dotseries.md"
@@ -7741,8 +8734,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/data-visualizations/charts/XYChart-LineSeries/props.md",
-      "downloadHash": "83f73807c42b381e330df1d33ab859bb905b70efa09e3286dba7e4a2ee5e80b7",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "f8a5eef4164271aba2f31aa001a3a94d4f377c9e602fdb061d1fdcb755ab4d46",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/data-visualizations/charts/xy-chart-line-series/props/index.md",
         "docs/design/data-visualizations/charts/xy-chart-line-series/props/xychart-lineseries.md"
@@ -7800,9 +8793,17 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/data-visualizations/charts/XYChart/behaviorTracking.md",
+      "downloadHash": "260debb6a0a595ff3c7fc4466db1dc0b68eb20671f0c604d9409f2446bfac797",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/data-visualizations/charts/xy-chart/behavior-tracking/index.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/data-visualizations/charts/XYChart/props.md",
-      "downloadHash": "aef4ca71f39fefb201a93e6d95d1fe4d9c78ef90e4f66a6223df0c785e4d09bc",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "d6aea1ea34a7e383b45d00829aff6aae5415350170fef40cb77fe9f904b1dc6a",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/data-visualizations/charts/xy-chart/props/index.md",
         "docs/design/data-visualizations/charts/xy-chart/props/xychart-thresholdindicator.md",
@@ -7927,6 +8928,14 @@
       ]
     },
     {
+      "url": "https://developer.dynatrace.com/design/data-visualizations/geo-maps/MapView/BrowserLimitation.md",
+      "downloadHash": "65e1c7a51dbfc136d76ccc3ad16ee08b3b7d87ce8ec883ac8e0acee6e05cd953",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/design/data-visualizations/geo-maps/map-view/browser-limitation/browser-limitation.md"
+      ]
+    },
+    {
       "url": "https://developer.dynatrace.com/design/data-visualizations/geo-maps/MapView/ChartInteractions.md",
       "downloadHash": "4d3e3a24bcd513f08299fde3575f3dced15f54803eee8d4d986e5f8b55c71eb9",
       "downloadedAt": "2026-11-22T03:25:18.875Z",
@@ -7959,8 +8968,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/data-visualizations/geo-maps/MapView/props.md",
-      "downloadHash": "602db919d5f28a434f366638471d28887140c29166de9411b06df98e3857701f",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "7dcad1b04ed84ff6e174a95caff0d7633fe3241adac397a1b161346df04fea6e",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/design/data-visualizations/geo-maps/map-view/props/index.md",
         "docs/design/data-visualizations/geo-maps/map-view/props/mapview.md",
@@ -9176,8 +10185,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/develop/guides/workflows.md",
-      "downloadHash": "bc78c05e03a87e06a772d47a7d11e4863e1e80cb3f54b6979d5efd043b0d8d50",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "35ff7c298012b72c340b5b9bb99de36dce3720b6badd81250ad401370d9583b1",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/develop/guides/workflows/index.md",
         "docs/develop/guides/workflows/action-widget.md",
@@ -9223,6 +10232,25 @@
         "docs/develop/guides/workflows/design-ui-for-workflow-actions/group-form-fields.md",
         "docs/develop/guides/workflows/design-ui-for-workflow-actions/common-location-for-linking-to-documentation.md",
         "docs/develop/guides/workflows/design-ui-for-workflow-actions/deprecation-of-workflow-actions.md"
+      ]
+    },
+    {
+      "url": "https://developer.dynatrace.com/develop/guides/workflows/manage-connections.md",
+      "downloadHash": "a6487d0fc3061edf2633e57b5552a9a922517e2ef600f8cd93cbfe1d3eebbff2",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/develop/guides/workflows/manage-connections/index.md",
+        "docs/develop/guides/workflows/manage-connections/what-are-connectors-and-connections.md",
+        "docs/develop/guides/workflows/manage-connections/prerequisites.md",
+        "docs/develop/guides/workflows/manage-connections/install-the-package.md",
+        "docs/develop/guides/workflows/manage-connections/1-define-the-connection-settings-schema.md",
+        "docs/develop/guides/workflows/manage-connections/2-build-the-connection-form.md",
+        "docs/develop/guides/workflows/manage-connections/3-show-a-connections-overview-in-your-app.md",
+        "docs/develop/guides/workflows/manage-connections/4-register-the-connection-intents-in-your-app-manifest.md",
+        "docs/develop/guides/workflows/manage-connections/5-use-connections-in-a-workflow-action.md",
+        "docs/develop/guides/workflows/manage-connections/troubleshoot-connection-management.md",
+        "docs/develop/guides/workflows/manage-connections/access-control.md",
+        "docs/develop/guides/workflows/manage-connections/further-reading.md"
       ]
     },
     {
@@ -17421,8 +18449,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/develop/sdks/client-resource-store.md",
-      "downloadHash": "795d5beb4c7110a74fbbb3a5d40fef11755bae57ef4a1095c9b2f47122f2c0b8",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "c986da87fa0983c0ecd7eeedd76da662ae96c510e28225cf598e270f903a69a9",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
       "chunkPaths": [
         "docs/develop/sdks/client-resource-store/index.md",
         "docs/develop/sdks/client-resource-store/delete-file.md",
@@ -17491,6 +18519,21 @@
         "docs/develop/sdks/client-settings/settingsschemasclient.md",
         "docs/develop/sdks/client-settings/types.md",
         "docs/develop/sdks/client-settings/enums.md"
+      ]
+    },
+    {
+      "url": "https://developer.dynatrace.com/develop/sdks/client-settings/v2.md",
+      "downloadHash": "2e9908616c645c259558165bdf15c09958065ea8b67d313c88c2b0b8a6c53388",
+      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "chunkPaths": [
+        "docs/develop/sdks/client-settings/v2/index.md",
+        "docs/develop/sdks/client-settings/v2/settingshistoryclient.md",
+        "docs/develop/sdks/client-settings/v2/settingsinteractiveeditingsupportclient.md",
+        "docs/develop/sdks/client-settings/v2/settingsobjectsclient.md",
+        "docs/develop/sdks/client-settings/v2/settingspermissionsclient.md",
+        "docs/develop/sdks/client-settings/v2/settingsschemasclient.md",
+        "docs/develop/sdks/client-settings/v2/types.md",
+        "docs/develop/sdks/client-settings/v2/enums.md"
       ]
     },
     {

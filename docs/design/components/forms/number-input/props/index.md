@@ -9,14 +9,10 @@ Number inputs let users enter and edit integers and floating-point numbers.
 **`NumberInputProps`**
 
 ```ts
-export declare type NumberInputProps = Pick<BaseInputProps, 'autoComplete' | 'placeholder' | 'minLength' | 'maxLength' | 'pattern' | 'onKeyUp' | 'className' | 'style' | 'data-testid' | 'data-dtrum-mask' | 'data-dtrum-allow'> & FormControlProps<number | null, (value: number | null) => void> & FocusEvents & BehaviorTrackingProps & {
-    /** Handler that is called when a key is pressed. */
+export declare type NumberInputProps = Pick<BaseInputProps, 'autoComplete' | 'placeholder' | 'minLength' | 'maxLength' | 'pattern' | 'onKeyUp' | 'className' | 'style' | 'data-testid' | 'data-dtrum-mask' | 'data-dtrum-allow'> & Omit<FormControlProps<number | null, (value: number | null) => void>, 'validationMode'> & FocusEvents & BehaviorTrackingProps & {
     onKeyDown?: KeyboardEventHandler<HTMLInputElement>;
-    /** Minimum amount of the input. */
     min?: number | string;
-    /** Maximum amount of the input. */
     max?: number | string;
-    /** Defines the step size in which increments/decrements can be performed on the input. */
     step?: number;
 };
 ```

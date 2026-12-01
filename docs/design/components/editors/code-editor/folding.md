@@ -7,6 +7,8 @@ The `CodeEditor` supports folding of code blocks such as functions, objects, and
 - Fold all: `Ctrl+Alt+[` (Windows/Linux) / `Control+Option+[` (macOS).
 - Unfold all: `Ctrl+Alt+]` (Windows/Linux) / `Control+Option+]` (macOS).
 
+The fold buttons next to the line numbers come right after the editor in the focus order. Use the arrow keys to move between them.
+
 ### Controlled
 
 To control which blocks are folded from outside the `CodeEditor`, pass an array of character start positions to the `folding` prop.

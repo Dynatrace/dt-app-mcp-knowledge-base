@@ -1,6 +1,6 @@
 ## App navigation
 
-If your app has several high-level features to explore data or personas with different user goals, levels of knowledge, or access, use `AppHeader.Navigation` to segment the flows. It will collapse into a menu, if there isn't enough space in the AppHeader.
+If your app has several high-level features to explore data or personas with different user goals, levels of knowledge, or access, use `AppHeader.Navigation` to segment the flows. It will collapse into a menu, if there isn't enough space in the app header.
 
 **Navigation**
 
@@ -57,15 +57,15 @@ const Navigation = () => {
 };
 ```
 
-### Set active styles on `NavigationItem`
+### Set active styles
 
 Set `isSelected` on `AppHeader.NavigationItem` to apply the correct styles.
 
-### Usage with routing libraries
+### Use routing libraries
 
-By default, navigation items and the logo link are rendered as `<a href="...">` tags. You can use the `as` prop on `AppHeader.Logo` and `AppHeader.NavigationItem`s to customize which component is rendered. If you want to use a routing library like `react-router-dom` you can set `as={NavLink}`.
+By default, navigation items and the logo link are rendered as `<a href="...">` tags. You can use the `as` prop on `AppHeader.Logo` and `AppHeader.NavigationItem` to customize which component is rendered. If you want to use a routing library like `react-router-dom` you can set `as={NavLink}`.
 
-`react-router-dom`s `NavLink` automatically adds an `active` css class, so you don't need to set `isSelected` manually.
+The `react-router-dom` `NavLink` automatically adds an `active` css class, so you don't need to set `isSelected` manually.
 
 **NavigationWithRoutingLibraries**
 

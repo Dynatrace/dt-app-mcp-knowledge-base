@@ -210,6 +210,7 @@ const InteractiveRowsDisabledRows = () => {
         id: 'Trusted',
         header: 'Trusted',
         accessor: 'trusted',
+        // Not memoized: this cell is cheap, so React.memo would cost more than it saves.
         cell: ({ value }) => (
           <DataTable.DefaultCell>{value ? 'Yes' : 'No'}</DataTable.DefaultCell>
         ),

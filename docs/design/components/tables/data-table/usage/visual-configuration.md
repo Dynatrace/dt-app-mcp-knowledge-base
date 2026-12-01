@@ -6,7 +6,7 @@
 
 #### Contained
 
-- Use the contained variant for **most cases**, and especially if it is prominent in the visual hierarchy of the view.
+- Use the contained variant by default, and especially if it is prominent in the visual hierarchy of the view.
 
 ![A DataTable in the contained style, with a bordered background that sets it apart from the surface.](https://public-developer.central.internal.dynatrace.com/assets/images/datatable-contained-light-057334da206771d92c315b0a20038b04.webp)
 
@@ -19,7 +19,7 @@
 
 ### Data density
 
-`DataTable` comes with three density options that control the standard row height and whitespace in a cell.
+`DataTable` comes with three density options that control the standard row height and whitespace in the cells.
 
 #### Default
 
