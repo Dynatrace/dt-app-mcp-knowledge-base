@@ -60,7 +60,7 @@ const ActionsMenuDownload = () => {
 
 ### Add custom actions
 
-To display other actions besides the built-in copy action, pass children to `CodeEditor.ActionsMenu`. They render after "Copy" and, if present, "Download", and turn the button into a menu. Only [Menu.\*](https://public-developer.central.internal.dynatrace.com/design/components/navigation/Menu.md) components are accepted. Unsupported children are ignored.
+To display other actions besides the built-in copy action, pass children to `CodeEditor.ActionsMenu`. They render after "Copy" and, if present, "Download", and turn the button into a menu. Only [Menu.\*](https://developer.dynatrace.com/design/components/navigation/Menu.md) components are accepted. Unsupported children are ignored.
 
 **ActionsMenuCustomActions**
 

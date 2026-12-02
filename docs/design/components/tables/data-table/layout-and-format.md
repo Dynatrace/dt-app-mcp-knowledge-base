@@ -1111,7 +1111,7 @@ const LineWrapControlled = () => {
 
 ### Export configuration
 
-The `DataTable`'s configuration can be exported at any time for various purposes, such as sharing the configuration with other applications [through an intent](https://public-developer.central.internal.dynatrace.com/develop/guides/navigation/intents/send-intents.md). The current configuration can be retrieved by creating and assigning a `ref` to the corresponding `ref` property of the `DataTable`, and then calling `ref.getConfig()` function.
+The `DataTable`'s configuration can be exported at any time for various purposes, such as sharing the configuration with other applications [through an intent](https://developer.dynatrace.com/develop/guides/navigation/intents/send-intents.md). The current configuration can be retrieved by creating and assigning a `ref` to the corresponding `ref` property of the `DataTable`, and then calling `ref.getConfig()` function.
 
 > **Note**
 >

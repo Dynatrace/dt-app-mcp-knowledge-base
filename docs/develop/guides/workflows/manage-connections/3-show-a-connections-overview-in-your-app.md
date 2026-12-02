@@ -1,7 +1,7 @@
 ## 3. Show a connections overview in your app
 
 The `ConnectionOverview` component renders a table of connections with built-in create, edit, and delete actions.
-Place it inside a [settings widget](https://public-developer.central.internal.dynatrace.com/develop/guides/data/build-app-settings-widget.md#expose-the-form-in-settings) so users can manage their connections from the app's settings panel.
+Place it inside a [settings widget](https://developer.dynatrace.com/develop/guides/data/build-app-settings-widget.md#expose-the-form-in-settings) so users can manage their connections from the app's settings panel.
 It renders an inline form for creating and editing connections. Use the `MyThirdPartyServiceConnectionForm` component from [step 2](#2-build-the-connection-form).
 
 ```tsx title="settings/my-third-party-connection-management.widget.tsx" untestable

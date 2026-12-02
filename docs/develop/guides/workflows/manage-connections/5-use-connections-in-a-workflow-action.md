@@ -4,4 +4,4 @@ After you deploy your connector app, users find the connections overview in the 
 
 > **Note**
 >
-> For the full implementation, go to [AutomationConnectionPicker](https://public-developer.central.internal.dynatrace.com/develop/guides/workflows/design-ui-for-workflow-actions.md#automationconnectionpicker).
+> For the full implementation, go to [AutomationConnectionPicker](https://developer.dynatrace.com/develop/guides/workflows/design-ui-for-workflow-actions.md#automationconnectionpicker).

@@ -6,5 +6,5 @@
 - Include `AppHeader.Logo` across the entire app and keep its target consistent.
 - Include the app icon, if available, to create a better visual distinction from `AppHeader.Navigation`.
 - Don't use the app icon or app name to represent a tab.
-- To show that the whole app is in preview, early access, new, or deprecated, use the `releasePhase` prop on `AppHeader.Logo`. Learn more about [ReleasePhaseIndicator](https://public-developer.central.internal.dynatrace.com/design/components/content/ReleasePhaseIndicator.md).
-- Learn how to [customize the app logo](https://public-developer.central.internal.dynatrace.com/design/components/layouts/AppHeader.md#customize-app-logo).
+- To show that the whole app is in preview, early access, new, or deprecated, use the `releasePhase` prop on `AppHeader.Logo`. Learn more about [ReleasePhaseIndicator](https://developer.dynatrace.com/design/components/content/ReleasePhaseIndicator.md).
+- Learn how to [customize the app logo](https://developer.dynatrace.com/design/components/layouts/AppHeader.md#customize-app-logo).

@@ -1,6 +1,6 @@
 ## 4. Register the connection intents in your app manifest
 
-Connection management relies on two reserved add-on intents that the Workflows engine fires when users select **Create new connection** or **Edit connection** in the `AutomationConnectionPicker`. Register both in your app config as [add-on intents](https://public-developer.central.internal.dynatrace.com/develop/guides/navigation/intents/addon-intents.md).
+Connection management relies on two reserved add-on intents that the Workflows engine fires when users select **Create new connection** or **Edit connection** in the `AutomationConnectionPicker`. Register both in your app config as [add-on intents](https://developer.dynatrace.com/develop/guides/navigation/intents/addon-intents.md).
 
 The `edit-connection` intent requires the `dt.settings.object_id` property. It identifies the connection to edit. Both intents accept the optional `dt.settings.schema` property.
 

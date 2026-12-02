@@ -13,7 +13,7 @@ How general availability is indicated depends on the scenario: an [app that reac
 The app is now fully available to all users, and so:
 
 - No release phase indicator is given. The app appears as a standard product.
-- Use a clean, standard app header. For usage details, see [AppHeader](https://public-developer.central.internal.dynatrace.com/design/components/layouts/AppHeader/usage.md).
+- Use a clean, standard app header. For usage details, see [AppHeader](https://developer.dynatrace.com/design/components/layouts/AppHeader/usage.md).
 
 ![An AppHeader for a generally available app with no release phase chip.](../../components-docs-assets/releasephaseindicator-ga-light.webp)
 
@@ -27,4 +27,4 @@ When a feature is newly released and GA, you may use a `ReleasePhaseIndicator` w
 - When the next major feature launches.
 - 90 to 180 days after the GA release.
 
-![A "New" chip next to the "Alert templates" tab, and a "New" chip next to the "User interactions" setting.](https://public-developer.central.internal.dynatrace.com/assets/images/releasephaseindicator-new-light-905dbc749bc5b9e8e10aef6e37a3dad8.webp)
+![A "New" chip next to the "Alert templates" tab, and a "New" chip next to the "User interactions" setting.](https://developer.dynatrace.com/assets/images/releasephaseindicator-new-light-905dbc749bc5b9e8e10aef6e37a3dad8.webp)

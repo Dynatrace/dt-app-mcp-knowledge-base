@@ -1,6 +1,6 @@
 ## Add icons to options
 
-You can add an icon before an option's label with `Select.Prefix` or after it with `Select.Suffix` inside `Select.Option`. `Select.Prefix` can also be used inside the `Select.DisplayValue` slot, as shown [above](https://public-developer.central.internal.dynatrace.com/design/components/forms/Select.md#show-custom-display-value).
+You can add an icon before an option's label with `Select.Prefix` or after it with `Select.Suffix` inside `Select.Option`. `Select.Prefix` can also be used inside the `Select.DisplayValue` slot, as shown [above](https://developer.dynatrace.com/design/components/forms/Select.md#show-custom-display-value).
 
 **PrefixSuffix**
 

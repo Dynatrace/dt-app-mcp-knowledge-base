@@ -10,4 +10,4 @@ This guide shows you how to add connection management to your app with the [`@dy
 
 > **Tip**
 >
-> Already have a connector and want to use its connections in a workflow action widget? Go to [Design a UI for workflow actions](https://public-developer.central.internal.dynatrace.com/develop/guides/workflows/design-ui-for-workflow-actions.md#automationconnectionpicker).
+> Already have a connector and want to use its connections in a workflow action widget? Go to [Design a UI for workflow actions](https://developer.dynatrace.com/develop/guides/workflows/design-ui-for-workflow-actions.md#automationconnectionpicker).

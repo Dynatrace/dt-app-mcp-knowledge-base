@@ -1,5 +1,11 @@
 @dynatrace-sdk/client-synthetic
 
+## 4.3.0 (2026-12-01) \{#430}
+
+### Minor changes
+
+- Remove the "[NOT SUPPORTED]" marker from the `performanceMetricSource` description in `PlatformEnablementDto`. This is a documentation-only change and the public API is unchanged.
+
 ## 4.2.0 (2026-11-26) \{#420}
 
 ### Minor changes

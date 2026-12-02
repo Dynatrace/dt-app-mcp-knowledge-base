@@ -8,4 +8,4 @@ Functional icons come in outlined and filled versions. Each version serves a dif
 
 The outlined and filled versions of certain icons, such as the Favorite icon, can also be used to represent states.
 
-![Asset explanation](https://public-developer.central.internal.dynatrace.com/assets/images/functional-icon-guidelines-outlined-light-4fa1e5dbb75b320d9a1cdbc26a1caa85.webp)&#x20;
+![Asset explanation](https://developer.dynatrace.com/assets/images/functional-icon-guidelines-outlined-light-4fa1e5dbb75b320d9a1cdbc26a1caa85.webp)&#x20;

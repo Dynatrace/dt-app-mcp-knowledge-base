@@ -2,7 +2,7 @@
 
 Place the app icon, app name, and tabs on the left. Place the app-wide actions, settings, and help menu on the right.
 
-![Anatomy of the AppHeader with six numbered elements: 1 app icon, 2 app name, 3 tabs, 4 app-wide action, 5 settings, and 6 help menu.](https://public-developer.central.internal.dynatrace.com/assets/images/appheader-structure-light-736f3b363441379b2a5a1cbe5d04e5b4.webp)
+![Anatomy of the AppHeader with six numbered elements: 1 app icon, 2 app name, 3 tabs, 4 app-wide action, 5 settings, and 6 help menu.](https://developer.dynatrace.com/assets/images/appheader-structure-light-736f3b363441379b2a5a1cbe5d04e5b4.webp)
 
 1. App icon: Include if available.
 2. App name: Always include. The icon and name form one clickable element that links to the app's home page.

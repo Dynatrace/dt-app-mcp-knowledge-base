@@ -65,7 +65,7 @@ const ActionsMenuDownload = () => {
 
 ### Add custom actions
 
-To display other actions besides the built-in ones, pass children to `DQLEditor.ActionsMenu`. They render between the built-in actions ("Copy query", "Download" if present, and "Format query") and "Open documentation". Only [Menu.\*](https://public-developer.central.internal.dynatrace.com/design/components/navigation/Menu.md) components are accepted. Unsupported children are ignored.
+To display other actions besides the built-in ones, pass children to `DQLEditor.ActionsMenu`. They render between the built-in actions ("Copy query", "Download" if present, and "Format query") and "Open documentation". Only [Menu.\*](https://developer.dynatrace.com/design/components/navigation/Menu.md) components are accepted. Unsupported children are ignored.
 
 **ActionsMenuCustomActions**
 

@@ -10,4 +10,4 @@ To provide high-quality experiences for all users, follow established ARIA autho
 
 An [interactive element](https://html.spec.whatwg.org/multipage/dom.html#interactive-content) is any element intended for user interaction, such as a button or a link. Nesting one inside another, for example a link inside a button, can leave the inner control unannounced by screen readers, which can fail [WCAG 4.1.2](https://www.w3.org/WAI/WCAG22/Understanding/name-role-value) and [WCAG 2.1.1](https://www.w3.org/WAI/WCAG22/Understanding/keyboard). Deque's axe-core [nested-interactive rule](https://dequeuniversity.com/rules/axe/4.6/nested-interactive) tests for this.
 
-**Example components:** [AiLoadingIndicator](https://public-developer.central.internal.dynatrace.com/design/components/content/AiLoadingIndicator/a11y.md)
+**Example components:** [AiLoadingIndicator](https://developer.dynatrace.com/design/components/content/AiLoadingIndicator/a11y.md)

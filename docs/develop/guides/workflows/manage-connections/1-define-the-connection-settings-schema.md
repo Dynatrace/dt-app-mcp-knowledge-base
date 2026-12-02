@@ -1,12 +1,12 @@
 ## 1. Define the connection settings schema
 
-Connections are stored as [app settings](https://public-developer.central.internal.dynatrace.com/develop/guides/data/store-app-settings.md). Create a JSON schema file in `settings/schemas/` that describes what a connection requires. This guide uses `connection` as the `schemaId`. The components and intents in the following steps reference it. The schema must have:
+Connections are stored as [app settings](https://developer.dynatrace.com/develop/guides/data/store-app-settings.md). Create a JSON schema file in `settings/schemas/` that describes what a connection requires. This guide uses `connection` as the `schemaId`. The components and intents in the following steps reference it. The schema must have:
 
 - `multiObject: true` — multiple connections can exist per environment.
 - `ownerBasedAccessControl: true` — users can only manage their own connections.
 - `ordered: false` — order has no meaning for connections.
 - A schema-level `UNIQUE` constraint on the `name` property, so each connection has a distinct identifier.
-- A `SECRET_RESUBMISSION` constraint and `forceSecretResubmission: true` on any non-secret field that influences how secrets are used. For details, see [Use secrets](https://public-developer.central.internal.dynatrace.com/develop/guides/data/store-app-settings.md#use-secrets).
+- A `SECRET_RESUBMISSION` constraint and `forceSecretResubmission: true` on any non-secret field that influences how secrets are used. For details, see [Use secrets](https://developer.dynatrace.com/develop/guides/data/store-app-settings.md#use-secrets).
 
 ```json title="settings/schemas/connection.schema.json"
 {
@@ -94,4 +94,4 @@ Connections are stored as [app settings](https://public-developer.central.intern
 
 > **Note**
 >
-> For local development, add a `settings/local-mock-data/values.json` file with sample connection values. See the [local development section of the Store app settings guide](https://public-developer.central.internal.dynatrace.com/develop/guides/data/store-app-settings.md#local-development) for details and the required `@dynatrace-sdk/dt-app-plugin-client-app-settings-v2` plugin (minimum version `0.5.1`).
+> For local development, add a `settings/local-mock-data/values.json` file with sample connection values. See the [local development section of the Store app settings guide](https://developer.dynatrace.com/develop/guides/data/store-app-settings.md#local-development) for details and the required `@dynatrace-sdk/dt-app-plugin-client-app-settings-v2` plugin (minimum version `0.5.1`).

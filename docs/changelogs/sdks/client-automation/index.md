@@ -1,5 +1,18 @@
 @dynatrace-sdk/client-automation
 
+## 11.0.0 (2026-12-01) \{#1100}
+
+### Major changes
+
+- BREAKING: Rename exported response types. Update imports to the new names: `BusinessCalendarResponse` → `BusinessCalendar`, `PaginatedBusinessCalendarResponseList` → `PaginatedBusinessCalendarList`, `EventTriggerPreviewResponse` → `EventTriggerPreview`, `GetSettingsResponse` → `GetSettings`, `GetSettingsResponseScopes` → `GetSettingsScopes`, `RulePreviewResponse` → `RulePreview`, `SchedulePreviewResponse` → `SchedulePreview`, `VersionResponse` → `Version`, `WebhookHandlerWrite` → `WebhookHandlerRequest`.
+- BREAKING: Make most fields on response models required instead of optional. This affects `ActionExecution`, `Execution`, `TaskExecution`, `EnvironmentObject`, `EventTrigger`, `EventTriggerExport`, `Rule`, `Schedule`, `ScheduleExport`, `Workflow`, `WorkflowExport`, `WorkflowList` and `WorkflowDefinitionTemplate`. Code that constructs or mocks these types must now set the fields.
+- BREAKING: Make the `WebhookHandler` fields `eventSignatureHeader`, `validationMethod`, `hmacSignatureEncoding`, `hmacSecret`, `hmacSignaturePrefix`, `slackSigningSecret` and `staticSecret` nullable. Handle `null` when reading them.
+- BREAKING: Change `WorkflowsClient.exportWorkflowHistoryRecord` to return `Promise<WorkflowExport>` instead of `Promise<Workflow>`. Adjust code that relies on the `Workflow` type.
+
+### Minor changes
+
+- Add the `ScheduleTemplate` and `TriggerTemplate` types.
+
 ## 10.1.0 (2026-11-20) \{#1010}
 
 ### Minor changes

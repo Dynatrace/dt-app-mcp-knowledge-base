@@ -8,7 +8,7 @@ The schema doesn't turn on owner-based access control. Add `"ownerBasedAccessCon
 
 The `url` property has `forceSecretResubmission: true`, so the schema's `SECRET_RESUBMISSION` constraint requires users to enter the token again after changing the URL. Make sure your form's validation matches this behavior, as in the `validate` rule in [step 2](#2-build-the-connection-form). Users can then save the connection after they re-enter the token.
 
-Set `forceSecretResubmission: true` only on fields that influence how the secret is used. For details, see [Use secrets](https://public-developer.central.internal.dynatrace.com/develop/guides/data/store-app-settings.md#use-secrets).
+Set `forceSecretResubmission: true` only on fields that influence how the secret is used. For details, see [Use secrets](https://developer.dynatrace.com/develop/guides/data/store-app-settings.md#use-secrets).
 
 ### Users see "You'll need some additional permissions to create connections"
 
@@ -16,7 +16,7 @@ The user doesn't have the `app-settings:objects:write` permission for the connec
 
 Also check that your app config requests the `app-settings:objects:read`, `app-settings:objects:write`, and `app-settings:objects:admin` scopes, as in [step 4](#4-register-the-connection-intents-in-your-app-manifest).
 
-To reproduce this state locally, in the `settings/local-mock-data/permissions.json` file, set `"granted": "false"` for `app-settings:objects:write`. See [Use local permissions](https://public-developer.central.internal.dynatrace.com/develop/guides/data/store-app-settings.md#use-local-permissions).
+To reproduce this state locally, in the `settings/local-mock-data/permissions.json` file, set `"granted": "false"` for `app-settings:objects:write`. See [Use local permissions](https://developer.dynatrace.com/develop/guides/data/store-app-settings.md#use-local-permissions).
 
 ### The edit overlay is empty
 

@@ -2,7 +2,7 @@
 
 Wrap the `Combobox` in a `FormField` to add a label, hint, required indicator, and validation messages. Add the `name` prop to include the value in native form submissions. Add the `required` prop to the `Combobox`. The `Label` in the `FormField` then shows the required indicator. The `Combobox` validates its value when the dropdown closes and when focus leaves the field. If `required` is set and the field has no value, it reports a validation error through `onValidityChange`.
 
-For more validation patterns, see [show custom hints and errors](https://public-developer.central.internal.dynatrace.com/design/components/forms/FormField.md#show-custom-hints-and-errors) in the `FormField` documentation.
+For more validation patterns, see [show custom hints and errors](https://developer.dynatrace.com/design/components/forms/FormField.md#show-custom-hints-and-errors) in the `FormField` documentation.
 
 **FormField**
 

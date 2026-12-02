@@ -6,7 +6,7 @@
   - Avoid calling the first item "Home" or "Start". Instead, use a descriptive label.
   - If the app's home summarizes information or data from other parts of the app and acts as an entry point, consider calling it "Overview".
 - If there isn't enough space, the tabs collapse into a menu.
-- Learn how to [add navigation items](https://public-developer.central.internal.dynatrace.com/design/components/layouts/AppHeader.md#app-navigation).
+- Learn how to [add navigation items](https://developer.dynatrace.com/design/components/layouts/AppHeader.md#app-navigation).
 
 ![Example of correct AppHeader navigation items using the descriptive label "Overview" with no prefix icons, and an incorrect set labeled "Home" with icons on only some items.](../../components-docs-assets/appheader-navitems-light.webp)
 

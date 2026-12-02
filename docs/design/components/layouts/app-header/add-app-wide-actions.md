@@ -1,6 +1,6 @@
 ## Add app-wide actions
 
-If your app needs app-wide actions, use `AppHeader.ActionItems`. See [App-wide actions](https://public-developer.central.internal.dynatrace.com/design/components/layouts/AppHeader/usage.md#app-wide-actions) for usage guidance.
+If your app needs app-wide actions, use `AppHeader.ActionItems`. See [App-wide actions](https://developer.dynatrace.com/design/components/layouts/AppHeader/usage.md#app-wide-actions) for usage guidance.
 
 **ActionItems**
 

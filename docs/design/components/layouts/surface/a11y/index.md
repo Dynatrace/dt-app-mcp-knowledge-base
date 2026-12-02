@@ -2,4 +2,4 @@ Use the `Surface` component to structure and visually separate content on a page
 
 > **Note**
 >
-> See [Accessibility](https://public-developer.central.internal.dynatrace.com/design/foundations/accessibility.md) in Design Foundations for explanations of key concepts and best practices.
+> See [Accessibility](https://developer.dynatrace.com/design/foundations/accessibility.md) in Design Foundations for explanations of key concepts and best practices.

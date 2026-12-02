@@ -26387,6 +26387,76 @@
       "path": "docs/develop/sdks/client-automation/v10/enums.md"
     },
     {
+      "name": "Automation: V11",
+      "description": "Manage and run workflows with the AutomationEngine API.",
+      "path": "docs/develop/sdks/client-automation/v11/index.md"
+    },
+    {
+      "name": "Automation: V11: actionExecutionsClient",
+      "description": "getActionExecution; Parameters; Returns; Throws; getActionExecutionLog; Parameters; Returns; Throws",
+      "path": "docs/develop/sdks/client-automation/v11/actionexecutionsclient.md"
+    },
+    {
+      "name": "Automation: V11: actionsSampleResultClient",
+      "description": "~~getActionSampleResult~~; Parameters; Returns; Throws",
+      "path": "docs/develop/sdks/client-automation/v11/actionssampleresultclient.md"
+    },
+    {
+      "name": "Automation: V11: businessCalendarsClient",
+      "description": "createBusinessCalendar; Parameters; Returns; Throws; deleteBusinessCalendar; Parameters; Returns; Throws; duplicateBusinessCalendar; Parameters; Returns; Throws; getBusinessCalendar; Parameters…",
+      "path": "docs/develop/sdks/client-automation/v11/businesscalendarsclient.md"
+    },
+    {
+      "name": "Automation: V11: eventTriggersClient",
+      "description": "~~previewFilter~~; Parameters; Returns; Throws",
+      "path": "docs/develop/sdks/client-automation/v11/eventtriggersclient.md"
+    },
+    {
+      "name": "Automation: V11: executionsClient",
+      "description": "cancelExecution; Parameters; Returns; Throws; cancelTaskExecution; Parameters; Returns; Throws; getAllEventLogs; Parameters; Returns; Throws; getExecution; Parameters; Returns; Throws…",
+      "path": "docs/develop/sdks/client-automation/v11/executionsclient.md"
+    },
+    {
+      "name": "Automation: V11: schedulesClient",
+      "description": "getCountries; Returns; Throws; getHolidayCalendar; Parameters; Returns; Throws; getTimezones; Returns; Throws; ~~previewSchedule~~; Parameters; Returns; Throws",
+      "path": "docs/develop/sdks/client-automation/v11/schedulesclient.md"
+    },
+    {
+      "name": "Automation: V11: schedulingRulesClient",
+      "description": "createRule; Parameters; Returns; Throws; deleteRule; Parameters; Returns; Throws; duplicateRule; Parameters; Returns; Throws; getRule; Parameters; Returns; Throws; getRuleHistoryRecord; Parameters…",
+      "path": "docs/develop/sdks/client-automation/v11/schedulingrulesclient.md"
+    },
+    {
+      "name": "Automation: V11: settingsClient",
+      "description": "~~getServiceUsers~~; Returns; Throws; ~~getSettings~~; Returns; Throws; ~~getUserPermissions~~; Returns; Throws; ~~getUserSettings~~; Returns; Throws; ~~updateAuthorizations~~; Returns; Throws",
+      "path": "docs/develop/sdks/client-automation/v11/settingsclient.md"
+    },
+    {
+      "name": "Automation: V11: versionClient",
+      "description": "getVersion; Returns; Throws",
+      "path": "docs/develop/sdks/client-automation/v11/versionclient.md"
+    },
+    {
+      "name": "Automation: V11: webhookHandlersClient",
+      "description": "deleteWebhookHandler; Parameters; Returns; Throws; getWebhookHandler; Parameters; Returns; Throws; getWebhookHandlers; Returns; Throws; writeWebhookHandler; Parameters; Returns; Throws",
+      "path": "docs/develop/sdks/client-automation/v11/webhookhandlersclient.md"
+    },
+    {
+      "name": "Automation: V11: workflowsClient",
+      "description": "createWorkflow; Parameters; Returns; Throws; deleteTrashedWorkflow; Parameters; Returns; Throws; deleteWorkflow; Parameters; Returns; Throws; duplicateWorkflow; Parameters; Returns; Throws…",
+      "path": "docs/develop/sdks/client-automation/v11/workflowsclient.md"
+    },
+    {
+      "name": "Automation: V11: Types",
+      "description": "ActionExecution; ActionExecutionInput; ActionExecutionLoopItem; BasedOnTemplate; BusinessCalendar; BusinessCalendarCreate; BusinessCalendarUpdate; ChangeHistory; Country; CountryList; CronTrigger…",
+      "path": "docs/develop/sdks/client-automation/v11/types.md"
+    },
+    {
+      "name": "Automation: V11: Enums",
+      "description": "~~ActionExecutionState~~; Enum keys; ~~Byday~~; Enum keys; ~~Byworkday~~; Enum keys; ~~CronTriggerType~~; Enum keys; ~~DavisEventNameMatch~~; Enum keys; ~~DavisEventTriggerConfigType~~; Enum keys…",
+      "path": "docs/develop/sdks/client-automation/v11/enums.md"
+    },
+    {
       "name": "Automation: V5",
       "description": "Manage and run workflows with the AutomationEngine API.",
       "path": "docs/develop/sdks/client-automation/v5/index.md"

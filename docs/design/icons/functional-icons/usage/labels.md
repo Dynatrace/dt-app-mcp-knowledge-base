@@ -12,7 +12,7 @@ There are a few exceptions where an icon can be used without a label:
 - If the icons are universally known. Example: a magnifying glass for search.
 - If the icons look like what they represent. Example: a red rectangle to set a background as red.
 
-![Asset explanation](https://public-developer.central.internal.dynatrace.com/assets/images/functional-icon-guidelines-labeling-light-47ec1d71b8dfc66373fb6134cbff0d15.webp)&#x20;
+![Asset explanation](https://developer.dynatrace.com/assets/images/functional-icon-guidelines-labeling-light-47ec1d71b8dfc66373fb6134cbff0d15.webp)&#x20;
 
 | Universally-known icons                                                                          | Semi-universally-known icons                                                                               | Not universally-known icons                                                                              |
 | ------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
