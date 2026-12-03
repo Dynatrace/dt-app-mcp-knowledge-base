@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/dynatrace/dt-app-mcp-knowledge-base/main/schemas/meta.schema.json",
-  "generatedAt": "2026-12-02T03:33:28.127Z",
+  "generatedAt": "2026-12-03T03:34:25.821Z",
   "sources": [
     {
       "url": "https://developer.dynatrace.com/blog.md",
@@ -2197,10 +2197,11 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-notification-v2.md",
-      "downloadHash": "f029920f63e8550bfccd66b9fcf65d76c7957121ac8598c8b57092087bd580e2",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "c56516e67b76d68b583f90405198c006200a305b44fcbdb59b3fa86c3d35c5e4",
+      "downloadedAt": "2026-12-03T03:34:25.821Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-notification-v2/index.md",
+        "docs/changelogs/sdks/client-notification-v2/3-0-0-2026-12-02-300.md",
         "docs/changelogs/sdks/client-notification-v2/2-7-1-2026-10-20-271.md",
         "docs/changelogs/sdks/client-notification-v2/2-7-0-2026-09-30-270.md",
         "docs/changelogs/sdks/client-notification-v2/2-6-1-2026-09-10-261.md",

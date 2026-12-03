@@ -8512,6 +8512,11 @@
       "path": "docs/changelogs/sdks/client-notification-v2/index.md"
     },
     {
+      "name": "Notification v2 - changelog: 3.0.0 (2026-12-02) {#300}",
+      "description": "Major changes; Minor changes; Patch changes",
+      "path": "docs/changelogs/sdks/client-notification-v2/3-0-0-2026-12-02-300.md"
+    },
+    {
       "name": "Notification v2 - changelog: 2.7.1 (2026-10-20) {#271}",
       "description": "Patch changes",
       "path": "docs/changelogs/sdks/client-notification-v2/2-7-1-2026-10-20-271.md"
