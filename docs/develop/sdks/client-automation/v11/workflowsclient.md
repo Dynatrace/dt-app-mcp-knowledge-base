@@ -718,7 +718,7 @@ const data = await workflowsClient.resetWorkflowThrottles({
 
 **Required scope:** automation:workflows:write
 
-Restore a trashed workflow back to the active workflow list. When `isDeployed` is `true` (default), the workflow's triggers are reactivated. When `false`, the workflow is restored as draft-only with no active triggers.
+Restore a trashed workflow back to the active workflow list. When `isDeployed` is `true` (default), the workflow's triggers are reactivated. When `false`, the workflow is restored as draft-only with no active triggers. The workflow keeps the actor it had when it was trashed. If you are not allowed to use that actor, the restore fails with status 403 and error code `actorNotPermitted`, and the workflow stays in the trash. The actor is returned in `error.details.actor`. Set `useCallerAsActor` to `true` to restore the workflow with yourself as actor instead.
 
 #### Parameters
 
@@ -757,7 +757,7 @@ const data = await workflowsClient.restoreTrashedWorkflow({
 
 **Required scope:** automation:workflows:write
 
-Restores the workflow to the specified history version which is deployed afterward.
+Restores the workflow to the specified history version which is deployed afterward. If you are not allowed to use the actor of that version, the restore fails with status 403 and error code `actorNotPermitted`, and the workflow stays unchanged. The actor is returned in `error.details.actor`.
 
 #### Parameters
 

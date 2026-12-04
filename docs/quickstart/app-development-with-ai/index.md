@@ -1,4 +1,4 @@
-Build Dynatrace apps faster with an AI assistant that knows the platform. The Dynatrace App Development MCP (Model Context Protocol) server gives your AI assistant live access to Strato components, DQL knowledge, SDK references, and Dynatrace Experience Standards, so it can generate accurate, idiomatic app code without guesswork.
+Build Dynatrace apps faster with an AI assistant that knows the platform. The Dynatrace App Development MCP (Model Context Protocol) server gives your AI assistant live access to Strato components, DQL knowledge, and SDK references, so it can generate accurate, idiomatic app code without guesswork.
 
 A `CLAUDE.md`, or `AGENTS.md`, file in your project root adds context about your project structure and conventions. Together, the MCP server and these custom instructions let your AI assistant act as a well-informed collaborator, not just a code completer.
 
@@ -6,7 +6,7 @@ With this setup, your AI assistant can:
 
 - Understand the Dynatrace platform architecture and patterns.
 - Build user interfaces with Strato Design System building blocks, including Strato React components and design tokens.
-- Align app experiences with Dynatrace Experience Standards.
+- Follow the rules and best practices described in Dynatrace Developer, including our design foundations and patterns, and the usage and accessibility guidance for specific Strato components.
 - Explore SDKs.
 - Build DQL queries.
 - Execute commands from the Dynatrace App Toolkit.

@@ -592,9 +592,10 @@ The time must be in the future. The schedule's `rule` and the date fields of
 
 ### RestoreTrashedWorkflow
 
-| Name       | Type    | Description                                                                                                                                                                             |
-| ---------- | ------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| isDeployed | boolean | When `true` (default), the workflow's triggers are reactivated on restore. When `false`, the workflow is restored as draft-only with no active triggers.<br /><br />**Default:** `true` |
+| Name             | Type    | Description                                                                                                                                                                                                                                                                  |
+| ---------------- | ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| isDeployed       | boolean | When `true` (default), the workflow's triggers are reactivated on restore. When `false`, the workflow is restored as draft-only with no active triggers.<br /><br />**Default:** `true`                                                                                      |
+| useCallerAsActor | boolean | When `true`, the workflow is restored with the caller as actor, without checking the actor it had when it was trashed. A workflow restored as deployed gets a new version for this change. Only the live workflow is changed, not its draft.<br /><br />**Default:** `false` |
 
 ### Rule
 

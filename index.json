@@ -437,6 +437,11 @@
       "path": "docs/changelogs/index.md"
     },
     {
+      "name": "Dynatrace App Toolkit changelog: 1.22.0 (2026-11-18) {#1220}",
+      "description": "Features; Bugfixes",
+      "path": "docs/changelogs/app-toolkit/1-22-0-2026-11-18-1220.md"
+    },
+    {
       "name": "Dynatrace App Toolkit changelog: 1.21.0 (2026-10-19) {#1210}",
       "description": "Features; Bugfixes",
       "path": "docs/changelogs/app-toolkit/1-21-0-2026-10-19-1210.md"
@@ -9530,6 +9535,11 @@
       "name": "Units - changelog",
       "description": "@dynatrace-sdk/units",
       "path": "docs/changelogs/sdks/units/index.md"
+    },
+    {
+      "name": "Units - changelog: 1.6.0 (2026-12-03) {#160}",
+      "description": "Minor changes; Patch changes",
+      "path": "docs/changelogs/sdks/units/1-6-0-2026-12-03-160.md"
     },
     {
       "name": "Units - changelog: 1.5.2 (2026-10-20) {#152}",

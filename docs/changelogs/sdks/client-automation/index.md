@@ -1,5 +1,11 @@
 @dynatrace-sdk/client-automation
 
+## 11.1.0 (2026-12-03) \{#1110}
+
+### Minor changes
+
+- Add the optional `useCallerAsActor` field to `RestoreTrashedWorkflow`. When `true`, a trashed workflow is restored with the caller as its actor, without checking the actor it had when it was trashed.
+
 ## 11.0.0 (2026-12-01) \{#1100}
 
 ### Major changes
