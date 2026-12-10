@@ -4,16 +4,7 @@ Choose the simplest filter component or combination that meets users' filtering 
 
 ### FilterField
 
-**Description:** An advanced filtering component that supports complex filtering using [Filter field syntax](https://docs.dynatrace.com/docs/shortlink/ui-filter-field), plus auto-suggestions. See [Usage](https://developer.dynatrace.com/design/components/filters/FilterField/usage.md).
-
-![FilterField](https://developer.dynatrace.com/assets/images/filters-filterfield-light-e1c8fe15473e011da3264c7fc3964583.webp)
-
-**Best for:**
-
-- Large datasets with more than five filter categories and several operators
-- Power users accustomed to building queries
-- Users with highly individual filtering needs
-- Scenarios requiring OR operations
+An advanced filtering component that supports complex filtering with [Filter field syntax](https://docs.dynatrace.com/docs/shortlink/ui-filter-field) and auto-suggestions. Use it for large datasets with more than five filter categories and several operators, for power users who build queries, and for scenarios that require OR operations. See [FilterField usage](https://developer.dynatrace.com/design/components/filters/FilterField/usage.md).
 
 > **Note**
 >
@@ -21,42 +12,19 @@ Choose the simplest filter component or combination that meets users' filtering 
 
 ### FilterBar
 
-**Description:** A versatile filtering component that supports a variety of filter methods, including text input, single or multiple selection, booleans, and more, based on form components. See [Usage](https://developer.dynatrace.com/design/components/filters/FilterBar/usage.md).
-
-![FilterBar](https://developer.dynatrace.com/assets/images/filters-filterbar-light-c676fa993585e9b00646c8c63705516d.webp)
-
-**Best for:**
-
-- Tables or lists with five or fewer filter categories
-- Scenarios requiring a few simultaneous filters and no query-building skills
-- Cases where filter categories should be visible and simple to use
-- Situations requiring different types of filters, such as selection, text input, timeframe, etc. (Note: `TimeframeSelector` provides the functionality for filtering by time.)
+A versatile filtering component that supports text input, single or multiple selection, booleans, and more, based on form components. Use it for tables or lists with five or fewer filter categories, when users need a few visible, simple filters at the same time and no query-building skills. `TimeframeSelector` provides the time filtering. See [FilterBar usage](https://developer.dynatrace.com/design/components/filters/FilterBar/usage.md).
 
 ### SegmentSelector
 
-**Description:** Component for filtering data by pre-defined [Segments](https://docs.dynatrace.com/docs/shortlink/segments) (applications, infrastructure, organizational units, etc.). Functions as a top-level filter, setting the scope for additional filters. See [Usage](https://developer.dynatrace.com/design/components/filters/SegmentSelector/usage.md).
-
-![SegmentSelector](https://developer.dynatrace.com/assets/images/filters-segmentselector-light-0ee95015b7bb8e813280b5a13a9bd824.webp)
-
-**Best for:**
-
-- Top-level filtering that sets the scope for additional filters
+A component for filtering data by predefined [Segments](https://docs.dynatrace.com/docs/shortlink/segments), such as applications, infrastructure, or organizational units. It works as a top-level filter that sets the scope for additional filters. See [SegmentSelector usage](https://developer.dynatrace.com/design/components/filters/SegmentSelector/usage.md).
 
 ### TimeframeSelector
 
-**Description:** Component for filtering data from specific timeframes. See [Usage](https://developer.dynatrace.com/design/components/filters/TimeframeSelector/usage.md).
-
-![TimeframeSelector](https://developer.dynatrace.com/assets/images/filters-timeframeselector-light-10478540f3207c293fbafae172194cae.webp)
-
-**Best for:**
-
-- Scoping data by time
-- Historical data analysis
-- Time-filtering functionality in `FilterBar`
+A component for filtering data by timeframe, for scoping data by time and analyzing historical data. It also provides the time filtering in `FilterBar`. See [TimeframeSelector usage](https://developer.dynatrace.com/design/components/filters/TimeframeSelector/usage.md).
 
 ### Form components
 
-**Description:** Form components provide filter logics for `FilterBar` and can also be used as standalone filters:
+Form components provide the filter logic for `FilterBar` and can also be used as standalone filters:
 
 - Single selection - `Radio`, `Checkbox`, or `Select`
 - Multiple selection - `Checkbox` or `Select`
@@ -64,8 +32,4 @@ Choose the simplest filter component or combination that meets users' filtering 
 - Date/time picker - `DateTimePicker`
 - Text - `TextInput`
 
-**Best for:**
-
-- Filter logics in `FilterBar`
-- Standalone filters for simple datasets or lists
-- [Filters in the sidebar](#note-about-filters-in-the-sidebar), used in combination with `FilterField`
+Use form components for the filter logic in `FilterBar`, for standalone filters on simple datasets or lists, and for [filters in the sidebar](#note-about-filters-in-the-sidebar) in combination with `FilterField`.

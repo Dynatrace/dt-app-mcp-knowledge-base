@@ -1,5 +1,45 @@
 ## Enums
 
+### ~~AbstractCredentialsResponseElementScope~~
+
+> ⚠️ **Deprecated**
+> Use literal values.
+
+The scope of the credentials set.
+
+#### Enum keys
+
+`AppEngine` | `Extension` | `ExtensionAuthentication` | `Synthetic`
+
+### ~~AbstractCredentialsResponseElementScopesItem~~
+
+> ⚠️ **Deprecated**
+> Use literal values.
+
+The set of scopes of the credentials set.
+
+#### Enum keys
+
+`AppEngine` | `Extension` | `ExtensionAuthentication` | `Synthetic`
+
+### ~~AbstractCredentialsResponseElementType~~
+
+> ⚠️ **Deprecated**
+> Use literal values.
+
+Defines the actual set of fields depending on the value. See one of the following objects:
+
+- `USERNAME_PASSWORD` -> CredentialsDetailsUsernamePasswordResponseElement
+- `CERTIFICATE` -> CredentialsDetailsCertificateResponseElement
+- `TOKEN` -> CredentialsDetailsTokenResponseElement
+- `PUBLIC_CERTIFICATE` -> CredentialsDetailsCertificateResponseElement
+- `AWS_MONITORING_KEY_BASED` -> CredentialsAWSKeyBasedResponseElement
+- `AWS_MONITORING_ROLE_BASED` -> CredentialsAWSRoleBasedResponseElement
+
+#### Enum keys
+
+`AwsMonitoringKeyBased` | `AwsMonitoringRoleBased` | `Certificate` | `PublicCertificate` | `Token` | `UsernamePassword`
+
 ### ~~CredentialAccessDataType~~
 
 > ⚠️ **Deprecated**

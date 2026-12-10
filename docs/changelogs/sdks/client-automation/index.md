@@ -1,5 +1,18 @@
 @dynatrace-sdk/client-automation
 
+## 12.0.0 (2026-12-09) \{#1200}
+
+### Major changes
+
+- BREAKING: Remove the `OnceTrigger` interface and the `OnceTriggerType` enum, and drop `OnceTrigger` from the `ScheduleTrigger` union (now `CronTrigger | TimeTrigger | IntervalTrigger`). Remove code that creates or narrows to `type: 'once'` schedule triggers.
+- BREAKING: Remove the `valid` and `error` fields from `SchedulePreview`, and make `nextExecutions` required (`Date[]`). `SchedulesClient.previewSchedule` now rejects an invalid schedule with a 400 error instead of returning `valid: false`. Handle the error instead of reading `valid` or `error`.
+
+### Minor changes
+
+- Add `ExpressionPreviewClient` and `expressionPreviewClient` with `previewExpression()`, plus the `ExpressionPreview`, `ExpressionPreviewRequest`, `PreviewWorkflow`, `PreviewWorkflowInput`, `SimulatedContext`, `SimulatedContextEvent`, `SimulatedContextInput` and `SimulatedContextTaskResults` types.
+- Add workflow draft methods to `WorkflowsClient`: `getWorkflowDraft()`, `updateWorkflowDraft()`, `deleteWorkflowDraft()`, `deployWorkflowDraft()`, `runWorkflowDraft()`, `exportWorkflowDraft()` and `exportWorkflowDraftTemplate()`, plus the `WorkflowDraft`, `WorkflowDraftRequest`, `WorkflowDraftInput` and `WorkflowDraftRequestInput` types.
+- `SchedulesClient.previewSchedule()` is no longer marked as deprecated.
+
 ## 11.1.0 (2026-12-03) \{#1110}
 
 ### Minor changes

@@ -4,18 +4,19 @@
 
 Follow these established Dynatrace filter patterns to maintain consistency and predictability:
 
-- Position filter groups directly above or beside their affected data.
+- Position filter groups directly above the data they affect.
 - Group related filters together.
 - Arrange filters from general to specific:
 
 1. Start with `SegmentSelector` (top left).
-2. Enable category filters with `Filter` or `FilterField`, not both.
-3. Place `TimeframeSelector` at the end.
-4. Place additional action buttons or menus on the right side of the filter group.
+2. Enable category filters with `FilterBar` or `FilterField`, never both.
+3. Place `TimeframeSelector` next.
+4. If you use `FilterField`, place the apply button last. See [FilterField usage](https://developer.dynatrace.com/design/components/filters/FilterField/usage.md).
+5. Place additional action buttons or menus on the right side of the filter group.
 
 ![FilterBar layout](https://developer.dynatrace.com/assets/images/filters-layout-filterbar-light-128cf94a1e7987def24e67c4f5382a86.webp)
 
-![FilterBar layout](https://developer.dynatrace.com/assets/images/filters-layout-filterfield-light-25523d1f15ceaf119bdd806add0e5b42.webp)
+![FilterField layout](https://developer.dynatrace.com/assets/images/filters-layout-filterfield-light-25523d1f15ceaf119bdd806add0e5b42.webp)
 
 #### Note about filters in the sidebar
 
@@ -32,39 +33,41 @@ In rare cases, a combination of `FilterField` plus a few form component filters 
 
 #### Starting state
 
+For multiple-selection filters, such as `Select` or `Checkbox` groups:
+
 - Start with all selected if most users will eliminate one or a few values.
 - Start with all unselected if most users will select just one or a few values.
 
-#### State persistence
+#### Persist and share filters
 
-- Users may need to navigate away from a filtered view during a flow. Their filter selections should persist until they reset their filters, refresh the page, or the session times out.
+- Persist filter selections, so users can navigate away from a filtered view and return without losing their filters. If your app is based on documents, save the selections in the document. Otherwise, save them in the URL. See [URL sharing and navigation](https://developer.dynatrace.com/develop/guides/navigation/url-sharing.md/).
+- Because the selections are saved in the URL or the document, users can share a filtered view. Recipients see the shared view without applying filters manually.
 
-#### Validation messages
+#### No results
 
-- If there are no results to a user’s filter selection, provide a "No results found" message with suggestions to adjust the filters.
+- If the applied filters don't return any data, show an empty state where the results would appear, with a call to action that helps users resolve it, such as resetting the filters. Never use an error state for an empty result. See [EmptyState](https://developer.dynatrace.com/design/components/content/EmptyState/usage.md#no-result).
 
 ![No results message](https://developer.dynatrace.com/assets/images/filters-no-results-light-8150847724c09231628bd1377ae74b7b.webp)
 
 #### Dynamic vs batch filtering
 
+This guidance applies to `FilterBar` and standalone filter controls. For `FilterField`, always apply filters with a dedicated button or keyboard shortcut, never while users are typing. See [FilterField usage](https://developer.dynatrace.com/design/components/filters/FilterField/usage.md).
+
 ##### Use dynamic filtering (immediate update) for
 
-- Single filter controls with instant results
-- Text inputs, selects, and valid syntax queries (`FilterField`)
-- Applications that respond quickly
+- Single filter controls with instant results.
+- Text inputs and selects.
+- Applications that respond quickly.
 
 ##### Use batch filtering (delayed update) when
 
-- Multiple filter selections are needed for meaningful results
-- Processing time is required
-- Dynamic filtering could incur extra costs for the user or Dynatrace
-- You’re unsure – batch filtering is the safer choice to avoid premature updates that might frustrate users
-
-#### Sharable filter views
-
-- Enable users to share filter views. Recipients should see the filtered view that was shared, without the need to manually apply filters.
+- Multiple filter selections are needed for meaningful results.
+- Processing time is required.
+- Dynamic filtering could incur extra costs for the user or Dynatrace.
+- You’re unsure; batch filtering is the safer choice to avoid premature updates that might frustrate users.
 
 ### Accessibility
 
 - Use [labels that can be understood](https://styleguide.dynatrace.com/docs/accessibility-and-inclusivity/internationalization/#best-practices-for-internationalization) by most users.
-- Provide clear, actionable error messages that help users resolve issues independently, if possible.
+- Provide clear, actionable error messages that help users resolve issues independently, if possible. See [Error messages](https://developer.dynatrace.com/design/patterns/error-messages.md).
+- For component-specific accessibility guidance, see the documentation of each filter component.

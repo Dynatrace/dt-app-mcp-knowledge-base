@@ -927,6 +927,11 @@
       "path": "docs/changelogs/design-system/index.md"
     },
     {
+      "name": "Components changelog: 3.19.1 (2026-12-09) {#3191}",
+      "description": "Updates; Editors",
+      "path": "docs/changelogs/design-system/components-changelog/3-19-1-2026-12-09-3191.md"
+    },
+    {
       "name": "Components changelog: 3.19.0 (2026-11-26) {#3190}",
       "description": "Agentic upgrade instructions",
       "path": "docs/changelogs/design-system/components-changelog/3-19-0-2026-11-26-3190.md"
@@ -3300,6 +3305,11 @@
       "name": "Design tokens changelog: 0.12.0 (2023-04-11) {#0120}",
       "description": "Colors",
       "path": "docs/changelogs/design-system/design-tokens-changelog/0-12-0-2023-04-11-0120.md"
+    },
+    {
+      "name": "Geo changelog: 4.2.1 (2026-12-09) {#421}",
+      "description": "Dependency updates",
+      "path": "docs/changelogs/design-system/geo-changelog/4-2-1-2026-12-09-421.md"
     },
     {
       "name": "Geo changelog: 4.2.0 (2026-11-26) {#420}",
@@ -8330,6 +8340,11 @@
       "name": "Notification - changelog",
       "description": "@dynatrace-sdk/client-notification",
       "path": "docs/changelogs/sdks/client-notification/index.md"
+    },
+    {
+      "name": "Notification - changelog: 3.0.0 (2026-12-09) {#300}",
+      "description": "Major changes; Minor changes; Patch changes",
+      "path": "docs/changelogs/sdks/client-notification/3-0-0-2026-12-09-300.md"
     },
     {
       "name": "Notification - changelog: 2.10.1 (2026-10-20) {#2101}",
@@ -13417,6 +13432,11 @@
       "path": "docs/design/components/editors/code-editor/changelog/index.md"
     },
     {
+      "name": "CodeEditor - changelog: 3.19.1 (2026-12-09) {#3191}",
+      "description": "Updates; Editors",
+      "path": "docs/design/components/editors/code-editor/changelog/3-19-1-2026-12-09-3191.md"
+    },
+    {
       "name": "CodeEditor - changelog: 3.18.0 (2026-11-12) {#3180}",
       "description": "Updates; Editors",
       "path": "docs/design/components/editors/code-editor/changelog/3-18-0-2026-11-12-3180.md"
@@ -13590,6 +13610,11 @@
       "name": "DQLEditor - changelog",
       "description": "The DQLEditor is specifically designed for editing DQL queries.",
       "path": "docs/design/components/editors/dql-editor/changelog/index.md"
+    },
+    {
+      "name": "DQLEditor - changelog: 3.19.1 (2026-12-09) {#3191}",
+      "description": "Updates; Editors",
+      "path": "docs/design/components/editors/dql-editor/changelog/3-19-1-2026-12-09-3191.md"
     },
     {
       "name": "DQLEditor - changelog: 3.19.0 (2026-11-26) {#3190}",
@@ -23132,8 +23157,8 @@
       "path": "docs/design/foundations/navigation/navigation-components.md"
     },
     {
-      "name": "Icons",
-      "description": "Strato’s library of visual symbols help you represent and highlight themes, actions, objects, technologies, and much more.",
+      "name": "Functional icons - Overview",
+      "description": "Functional icons visually highlight key functionalities. Used well, they can reduce clutter and help users easily understand the interface and their options.",
       "path": "docs/design/icons/index.md"
     },
     {
@@ -23342,19 +23367,19 @@
       "path": "docs/design/patterns/filtering/component-overview.md"
     },
     {
+      "name": "Filtering: Search",
+      "description": "If your app uses a FilterField, implement the search in the FilterField.; If the FilterField search doesn't cover the dataset, add a Strato SearchInput to the dataset. See SearchInput usage.; If your…",
+      "path": "docs/design/patterns/filtering/search.md"
+    },
+    {
       "name": "Filtering: In-context filtering",
       "description": "Give users the ability to filter directly from the data context (table, chart, list) without needing to switch views, copy-paste, or type values elsewhere. Here are a couple examples",
       "path": "docs/design/patterns/filtering/in-context-filtering.md"
     },
     {
       "name": "Filtering: Best practices",
-      "description": "Layout; Note about filters in the sidebar; Behavior; Starting state; State persistence; Validation messages; Dynamic vs batch filtering; Use dynamic filtering (immediate update) for; Use batch…",
+      "description": "Layout; Note about filters in the sidebar; Behavior; Starting state; Persist and share filters; No results; Dynamic vs batch filtering; Use dynamic filtering (immediate update) for; Use batch…",
       "path": "docs/design/patterns/filtering/best-practices.md"
-    },
-    {
-      "name": "Filtering: Related",
-      "description": "Components; Documentation",
-      "path": "docs/design/patterns/filtering/related.md"
     },
     {
       "name": "Forms and validation",
@@ -26470,6 +26495,81 @@
       "name": "Automation: V11: Enums",
       "description": "~~ActionExecutionState~~; Enum keys; ~~Byday~~; Enum keys; ~~Byworkday~~; Enum keys; ~~CronTriggerType~~; Enum keys; ~~DavisEventNameMatch~~; Enum keys; ~~DavisEventTriggerConfigType~~; Enum keys…",
       "path": "docs/develop/sdks/client-automation/v11/enums.md"
+    },
+    {
+      "name": "Automation: V12",
+      "description": "Manage and run workflows with the AutomationEngine API.",
+      "path": "docs/develop/sdks/client-automation/v12/index.md"
+    },
+    {
+      "name": "Automation: V12: actionExecutionsClient",
+      "description": "getActionExecution; Parameters; Returns; Throws; getActionExecutionLog; Parameters; Returns; Throws",
+      "path": "docs/develop/sdks/client-automation/v12/actionexecutionsclient.md"
+    },
+    {
+      "name": "Automation: V12: actionsSampleResultClient",
+      "description": "~~getActionSampleResult~~; Parameters; Returns; Throws",
+      "path": "docs/develop/sdks/client-automation/v12/actionssampleresultclient.md"
+    },
+    {
+      "name": "Automation: V12: businessCalendarsClient",
+      "description": "createBusinessCalendar; Parameters; Returns; Throws; deleteBusinessCalendar; Parameters; Returns; Throws; duplicateBusinessCalendar; Parameters; Returns; Throws; getBusinessCalendar; Parameters…",
+      "path": "docs/develop/sdks/client-automation/v12/businesscalendarsclient.md"
+    },
+    {
+      "name": "Automation: V12: eventTriggersClient",
+      "description": "~~previewFilter~~; Parameters; Returns; Throws",
+      "path": "docs/develop/sdks/client-automation/v12/eventtriggersclient.md"
+    },
+    {
+      "name": "Automation: V12: executionsClient",
+      "description": "cancelExecution; Parameters; Returns; Throws; cancelTaskExecution; Parameters; Returns; Throws; getAllEventLogs; Parameters; Returns; Throws; getExecution; Parameters; Returns; Throws…",
+      "path": "docs/develop/sdks/client-automation/v12/executionsclient.md"
+    },
+    {
+      "name": "Automation: V12: expressionPreviewClient",
+      "description": "previewExpression; Parameters; Returns; Throws",
+      "path": "docs/develop/sdks/client-automation/v12/expressionpreviewclient.md"
+    },
+    {
+      "name": "Automation: V12: schedulesClient",
+      "description": "getCountries; Returns; Throws; getHolidayCalendar; Parameters; Returns; Throws; getTimezones; Returns; Throws; previewSchedule; Parameters; Returns; Throws",
+      "path": "docs/develop/sdks/client-automation/v12/schedulesclient.md"
+    },
+    {
+      "name": "Automation: V12: schedulingRulesClient",
+      "description": "createRule; Parameters; Returns; Throws; deleteRule; Parameters; Returns; Throws; duplicateRule; Parameters; Returns; Throws; getRule; Parameters; Returns; Throws; getRuleHistoryRecord; Parameters…",
+      "path": "docs/develop/sdks/client-automation/v12/schedulingrulesclient.md"
+    },
+    {
+      "name": "Automation: V12: settingsClient",
+      "description": "~~getServiceUsers~~; Returns; Throws; ~~getSettings~~; Returns; Throws; ~~getUserPermissions~~; Returns; Throws; ~~getUserSettings~~; Returns; Throws; ~~updateAuthorizations~~; Returns; Throws",
+      "path": "docs/develop/sdks/client-automation/v12/settingsclient.md"
+    },
+    {
+      "name": "Automation: V12: versionClient",
+      "description": "getVersion; Returns; Throws",
+      "path": "docs/develop/sdks/client-automation/v12/versionclient.md"
+    },
+    {
+      "name": "Automation: V12: webhookHandlersClient",
+      "description": "deleteWebhookHandler; Parameters; Returns; Throws; getWebhookHandler; Parameters; Returns; Throws; getWebhookHandlers; Returns; Throws; writeWebhookHandler; Parameters; Returns; Throws",
+      "path": "docs/develop/sdks/client-automation/v12/webhookhandlersclient.md"
+    },
+    {
+      "name": "Automation: V12: workflowsClient",
+      "description": "createWorkflow; Parameters; Returns; Throws; deleteTrashedWorkflow; Parameters; Returns; Throws; deleteWorkflow; Parameters; Returns; Throws; deleteWorkflowDraft; Parameters; Returns; Throws…",
+      "path": "docs/develop/sdks/client-automation/v12/workflowsclient.md"
+    },
+    {
+      "name": "Automation: V12: Types",
+      "description": "ActionExecution; ActionExecutionInput; ActionExecutionLoopItem; BasedOnTemplate; BusinessCalendar; BusinessCalendarCreate; BusinessCalendarUpdate; ChangeHistory; Country; CountryList; CronTrigger…",
+      "path": "docs/develop/sdks/client-automation/v12/types.md"
+    },
+    {
+      "name": "Automation: V12: Enums",
+      "description": "~~ActionExecutionState~~; Enum keys; ~~Byday~~; Enum keys; ~~Byworkday~~; Enum keys; ~~CronTriggerType~~; Enum keys; ~~DavisEventNameMatch~~; Enum keys; ~~DavisEventTriggerConfigType~~; Enum keys…",
+      "path": "docs/develop/sdks/client-automation/v12/enums.md"
     },
     {
       "name": "Automation: V5",
@@ -61433,17 +61533,17 @@
     },
     {
       "name": "Credential vault: credentialVaultEntriesClient",
-      "description": "createCredentialVaultEntry; Parameters; Returns; Throws; deleteCredentialVaultEntry; Parameters; Returns; Throws; getCredentialVaultEntry; Parameters; Returns; Throws; listCredentialVaultEntries…",
+      "description": "createCredentialVaultEntry; Parameters; Returns; Throws; deleteCredentialVaultEntry; Parameters; Returns; Throws; getCredentialVaultEntry; Parameters; Returns; Throws; getCredentialVaultEntryDetails…",
       "path": "docs/develop/sdks/client-credential-vault/credentialvaultentriesclient.md"
     },
     {
       "name": "Credential vault: Types",
-      "description": "AWSKeyBasedCredentialsDto; AWSRoleBasedCredentials; AzureClientSecret; AzureClientSecretConfig; CertificateCredentials; ConstraintViolation; ConstraintViolationContext; ConstraintViolationDetails…",
+      "description": "AWSKeyBasedCredentialsDto; AWSRoleBasedCredentials; AbstractCredentialsResponseElement; AzureClientSecret; AzureClientSecretConfig; CertificateCredentials; ConstraintViolation…",
       "path": "docs/develop/sdks/client-credential-vault/types.md"
     },
     {
       "name": "Credential vault: Enums",
-      "description": "~~CredentialAccessDataType~~; Enum keys; ~~CredentialsResponseElementScope~~; Enum keys; ~~CredentialsResponseElementScopesItem~~; Enum keys; ~~CredentialsResponseElementType~~; Enum keys…",
+      "description": "~~AbstractCredentialsResponseElementScope~~; Enum keys; ~~AbstractCredentialsResponseElementScopesItem~~; Enum keys; ~~AbstractCredentialsResponseElementType~~; Enum keys…",
       "path": "docs/develop/sdks/client-credential-vault/enums.md"
     },
     {
