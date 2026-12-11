@@ -64,73 +64,41 @@ const data = await lookupDataClient.uploadToTestPattern({
 
 ## Types
 
-### CustomValidationErrorInfo
-
-| Name               | Type   |
-| ------------------ | ------ |
-| message (required) | string |
-
 ### ErrorEnvelope
 
-| Name  | Type                                    |
-| ----- | --------------------------------------- |
-| error | [ExceptionalReturn](#exceptionalreturn) |
+| Name  | Type                            | Description                  |
+| ----- | ------------------------------- | ---------------------------- |
+| error | [ErrorResponse](#errorresponse) | The response for error state |
 
-### ErrorInfo
+### ErrorResponse
 
-| Name               | Type   |
-| ------------------ | ------ |
-| message (required) | string |
+The response for error state
 
-### ExceptionalReturn
+| Name               | Type                                          | Description                                             |
+| ------------------ | --------------------------------------------- | ------------------------------------------------------- |
+| code (required)    | number                                        | Error code, which normally matches the HTTP error code. |
+| details            | [ErrorResponseDetails](#errorresponsedetails) | Detailed information about the error.                   |
+| message (required) | string                                        | A short, clear error message without details            |
 
-| Name                    | Type                                                                                                                                                                                                                                                                                                                                                                      |
-| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| code                    | number                                                                                                                                                                                                                                                                                                                                                                    |
-| errorDetails (required) | Array\<[CustomValidationErrorInfo](#customvalidationerrorinfo) \| [InvalidAuditEventsErrorInfo](#invalidauditeventserrorinfo) \| [MediaTypeErrorInfo](#mediatypeerrorinfo) \| [ParameterErrorInfo](#parametererrorinfo) \| [ProxyErrorInfo](#proxyerrorinfo) \| [QueryFrontendRawErrorInfo](#queryfrontendrawerrorinfo) \| [RequestBodyErrorInfo](#requestbodyerrorinfo)> |
-| message (required)      | string                                                                                                                                                                                                                                                                                                                                                                    |
+### ErrorResponseDetails
 
-### InvalidAuditEventsErrorInfo
+Detailed information about the error.
 
-| Name                                | Type           |
-| ----------------------------------- | -------------- |
-| invalidAuditEventIndices (required) | Array\<number> |
-| invalidEventIndices                 | Array\<number> |
-| message (required)                  | string         |
+| Name                 | Type                                                                                          | Description                                                                                 |
+| -------------------- | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| constraintViolations | Array\<[ErrorResponseDetailsConstraintViolations](#errorresponsedetailsconstraintviolations)> | Information about an input parameter that violated some validation rule of the service API. |
+| errorMessage         | string                                                                                        | Complete error message.                                                                     |
+| missingPermissions   | Array\<string>                                                                                | List of missing IAM permissions necessary to successfully execute the request.              |
+| missingScopes        | Array\<string>                                                                                | List of missing IAM scopes necessary to successfully execute the request.                   |
 
-### MediaTypeErrorInfo
+### ErrorResponseDetailsConstraintViolations
 
-| Name                           | Type           |
-| ------------------------------ | -------------- |
-| message (required)             | string         |
-| supportedMediaTypes (required) | Array\<string> |
+Information about an input parameter that violated some validation rule of the service API.
 
-### ParameterErrorInfo
-
-| Name                           | Type   |
-| ------------------------------ | ------ |
-| message (required)             | string |
-| parameterDescriptor (required) | string |
-
-### ProxyErrorInfo
-
-| Name               | Type   |
-| ------------------ | ------ |
-| message (required) | string |
-
-### QueryFrontendRawErrorInfo
-
-| Name                                | Type   |
-| ----------------------------------- | ------ |
-| message (required)                  | string |
-| rawQueryFrontendResponse (required) | string |
-
-### RequestBodyErrorInfo
-
-| Name                      | Type   |
-| ------------------------- | ------ |
-| bodyDescriptor (required) | string |
-| message (required)        | string |
+| Name                | Type   | Description                        |
+| ------------------- | ------ | ---------------------------------- |
+| message (required)  | string | Message describing the error.      |
+| parameterDescriptor | string | Describes the violating parameter. |
 
 ### ResourceDeleteRequest
 

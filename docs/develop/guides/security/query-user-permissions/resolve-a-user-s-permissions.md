@@ -8,10 +8,6 @@ Optionally, you can provide a `context` object where you give the values for any
 - `condition`: The user has permission, only given certain conditions, and the provided `context` hasn't been enough to resolve them.
 - `false`: The user doesn't have the permission.
 
-> **Tip**
->
-> Based on the result, an app could decide to show or hide a UI element like a button, which would trigger an SDK call, for example, hiding a "Create" button if it's known that the user doesn't have permission.
-
 As an example, a user has the following permissions using a group membership where the following IAM policy is assigned:
 
 ```text
