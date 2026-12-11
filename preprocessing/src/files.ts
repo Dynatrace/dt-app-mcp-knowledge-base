@@ -1,5 +1,6 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname } from 'node:path';
+import { format, resolveConfig } from 'prettier';
 
 /** Reads a file, or nothing at all when it does not exist yet. */
 export async function readIfPresent(path: string): Promise<string | undefined> {
@@ -28,4 +29,17 @@ export async function writeIfChanged(
   await mkdir(dirname(path), { recursive: true });
   await writeFile(path, content, 'utf8');
   return true;
+}
+
+/** Formats with Prettier so the file stays stable under the repository's format check. */
+export async function writeJsonIfChanged(
+  path: string,
+  value: unknown,
+): Promise<boolean> {
+  const options = await resolveConfig(path);
+  const formatted = await format(JSON.stringify(value), {
+    ...options,
+    parser: 'json',
+  });
+  return writeIfChanged(path, formatted);
 }

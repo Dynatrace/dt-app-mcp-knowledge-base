@@ -3,7 +3,7 @@ import { access } from 'node:fs/promises';
 import { relative, resolve, sep } from 'node:path';
 import { Ajv2020 } from 'ajv/dist/2020.js';
 import type { ErrorObject } from 'ajv';
-import { readIfPresent, writeIfChanged } from './files.ts';
+import { readIfPresent, writeJsonIfChanged } from './files.ts';
 import type {
   ChunkEntry,
   ChunkedDocument,
@@ -99,7 +99,7 @@ export async function writeIndex(
   path: string,
   index: KnowledgeBaseIndex,
 ): Promise<boolean> {
-  return writeIfChanged(path, `${JSON.stringify(index, undefined, 2)}\n`);
+  return writeJsonIfChanged(path, index);
 }
 
 // The schema records paths relative to the repository root, whatever --chunk-dir was given.

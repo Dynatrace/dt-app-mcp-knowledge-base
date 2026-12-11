@@ -6,9 +6,7 @@
       "url": "https://developer.dynatrace.com/blog.md",
       "downloadHash": "1bdeb715afd155dafe0cc96fd957d6717e401b3ccb1b4d2efe39fa1c8355cb5d",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/blog/index.md"
-      ]
+      "chunkPaths": ["docs/blog/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/blog/app-performance-guides.md",
@@ -355,9 +353,7 @@
       "url": "https://developer.dynatrace.com/changelogs.md",
       "downloadHash": "3478f9355d6e40d6e0e7395b9a175d2baae486472bd819baa17a760c05ef9ba6",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/changelogs/index.md"
-      ]
+      "chunkPaths": ["docs/changelogs/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/app-toolkit.md",
@@ -467,9 +463,7 @@
       "url": "https://developer.dynatrace.com/changelogs/design-system.md",
       "downloadHash": "f2108e1bd25e8af2cb3a4bb5dafa579e2f77d8a71038fa005393c4c49c88c566",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/changelogs/design-system/index.md"
-      ]
+      "chunkPaths": ["docs/changelogs/design-system/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/design-system/components-changelog.md",
@@ -1430,9 +1424,7 @@
       "url": "https://developer.dynatrace.com/changelogs/sdks.md",
       "downloadHash": "5e9341ee7a7ebce3d25a956a2b6a8b25214e975527f0cd79bb8561bc5b8372b1",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/changelogs/sdks/index.md"
-      ]
+      "chunkPaths": ["docs/changelogs/sdks/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/addons.md",
@@ -2618,9 +2610,7 @@
       "url": "https://developer.dynatrace.com/design.md",
       "downloadHash": "5ad04c80ad8b03b6a78e0e679391fad942b15febd25bd56fc00da420b5fdd96e",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/design/index.md"
-      ]
+      "chunkPaths": ["docs/design/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/about-strato-design-system.md",
@@ -2636,9 +2626,7 @@
       "url": "https://developer.dynatrace.com/design/components.md",
       "downloadHash": "492eebbaa3913b3a3f7fb5c289883ad9649fe1590fe9c425239b975164818983",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/design/components/index.md"
-      ]
+      "chunkPaths": ["docs/design/components/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/buttons/Button.md",
@@ -3862,9 +3850,7 @@
       "url": "https://developer.dynatrace.com/design/components/content/Markdown/props.md",
       "downloadHash": "8c685620b5a7079769edd6351a0c4f5e76401e79e09ff55141a2514f2201553c",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
-      "chunkPaths": [
-        "docs/design/components/content/markdown/props/index.md"
-      ]
+      "chunkPaths": ["docs/design/components/content/markdown/props/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/content/MessageContainer.md",
@@ -4183,9 +4169,7 @@
       "url": "https://developer.dynatrace.com/design/components/content/Skeleton/props.md",
       "downloadHash": "2e4dced3bbe32e2228949b847a7957b6d51fc830c9bd0a93990efd42d210a22b",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
-      "chunkPaths": [
-        "docs/design/components/content/skeleton/props/index.md"
-      ]
+      "chunkPaths": ["docs/design/components/content/skeleton/props/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/content/Skeleton/usage.md",
@@ -5123,9 +5107,7 @@
       "url": "https://developer.dynatrace.com/design/components/forms/Checkbox/props.md",
       "downloadHash": "7a449f40eec5392d3d11bb741225dcea588ba3771522db25710b9a4aa39f5030",
       "downloadedAt": "2026-12-01T03:35:55.051Z",
-      "chunkPaths": [
-        "docs/design/components/forms/checkbox/props/index.md"
-      ]
+      "chunkPaths": ["docs/design/components/forms/checkbox/props/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/forms/Checkbox/usage.md",
@@ -5407,9 +5389,7 @@
       "url": "https://developer.dynatrace.com/design/components/forms/Label/props.md",
       "downloadHash": "5fc392d86839626ee15c2f3a6a79e1651d9068731fb4b63af44e755dc9f55d33",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
-      "chunkPaths": [
-        "docs/design/components/forms/label/props/index.md"
-      ]
+      "chunkPaths": ["docs/design/components/forms/label/props/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/forms/NumberInput.md",
@@ -5446,9 +5426,7 @@
       "url": "https://developer.dynatrace.com/design/components/forms/NumberInput/props.md",
       "downloadHash": "7dc4a7635f722ab3bb8a849b4c5cf315c38c39dd88b143a0b68aceca1118ebb5",
       "downloadedAt": "2026-12-01T03:35:55.051Z",
-      "chunkPaths": [
-        "docs/design/components/forms/number-input/props/index.md"
-      ]
+      "chunkPaths": ["docs/design/components/forms/number-input/props/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/forms/NumberInputV2.md",
@@ -5613,9 +5591,7 @@
       "url": "https://developer.dynatrace.com/design/components/forms/Radio/props.md",
       "downloadHash": "f971724b9e7e115611a1da8baffaf4d7c243e415ab2dff05ed147565de024aab",
       "downloadedAt": "2026-12-01T03:35:55.051Z",
-      "chunkPaths": [
-        "docs/design/components/forms/radio/props/index.md"
-      ]
+      "chunkPaths": ["docs/design/components/forms/radio/props/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/forms/Radio/usage.md",
@@ -5724,9 +5700,7 @@
       "url": "https://developer.dynatrace.com/design/components/forms/SecretInput/props.md",
       "downloadHash": "d61514550c8755f88e34a70f8cc336de1fe39a5c32a2cd618902f528ed181158",
       "downloadedAt": "2026-12-01T03:35:55.051Z",
-      "chunkPaths": [
-        "docs/design/components/forms/secret-input/props/index.md"
-      ]
+      "chunkPaths": ["docs/design/components/forms/secret-input/props/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/forms/SecretInput/usage.md",
@@ -5874,9 +5848,7 @@
       "url": "https://developer.dynatrace.com/design/components/forms/Switch/props.md",
       "downloadHash": "b51b4e92d4b6b5d81b1446932485af96b383d04681442ee044fb16f6cddc7061",
       "downloadedAt": "2026-12-01T03:35:55.051Z",
-      "chunkPaths": [
-        "docs/design/components/forms/switch/props/index.md"
-      ]
+      "chunkPaths": ["docs/design/components/forms/switch/props/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/forms/Switch/usage.md",
@@ -5926,9 +5898,7 @@
       "url": "https://developer.dynatrace.com/design/components/forms/TextArea/props.md",
       "downloadHash": "b46cc6252e37c38c204ea2cbe3b013f5f1fde2a763b23c6f438eeb2f22f7e9a8",
       "downloadedAt": "2026-12-01T03:35:55.051Z",
-      "chunkPaths": [
-        "docs/design/components/forms/text-area/props/index.md"
-      ]
+      "chunkPaths": ["docs/design/components/forms/text-area/props/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/forms/TextArea/usage.md",
@@ -6161,9 +6131,7 @@
       "url": "https://developer.dynatrace.com/design/components/layouts/Container/props.md",
       "downloadHash": "342d65c1c1ae5ca8c3dd1199477c0ee1a600820d0dbe7f5d1032c0031d487d29",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
-      "chunkPaths": [
-        "docs/design/components/layouts/container/props/index.md"
-      ]
+      "chunkPaths": ["docs/design/components/layouts/container/props/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/layouts/Container/usage.md",
@@ -6213,9 +6181,7 @@
       "url": "https://developer.dynatrace.com/design/components/layouts/Divider/props.md",
       "downloadHash": "985cd31ac843a302d1eb7702be69ed26a1875c65a745f08a7a7b33a87b38b8ec",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
-      "chunkPaths": [
-        "docs/design/components/layouts/divider/props/index.md"
-      ]
+      "chunkPaths": ["docs/design/components/layouts/divider/props/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/layouts/Flex.md",
@@ -6251,9 +6217,7 @@
       "url": "https://developer.dynatrace.com/design/components/layouts/Flex/props.md",
       "downloadHash": "dcf14e546613acea16a090680c0eca99e3f0cdaf55e1e64bbd15be4f0e2e791f",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
-      "chunkPaths": [
-        "docs/design/components/layouts/flex/props/index.md"
-      ]
+      "chunkPaths": ["docs/design/components/layouts/flex/props/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/layouts/Grid.md",
@@ -6289,9 +6253,7 @@
       "url": "https://developer.dynatrace.com/design/components/layouts/Grid/props.md",
       "downloadHash": "a9e26a16c82cd0b539ba8baf0b80ec3273d179ad256b68003ccb59e0d3fbf37d",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/design/components/layouts/grid/props/index.md"
-      ]
+      "chunkPaths": ["docs/design/components/layouts/grid/props/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/layouts/HelpMenu.md",
@@ -6340,9 +6302,7 @@
       "url": "https://developer.dynatrace.com/design/components/layouts/HelpMenu/props.md",
       "downloadHash": "295c1fd379bb8aff4550ae83c0068dd4af6b183fe69998645aa99af391f3eef8",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
-      "chunkPaths": [
-        "docs/design/components/layouts/help-menu/props/index.md"
-      ]
+      "chunkPaths": ["docs/design/components/layouts/help-menu/props/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/layouts/hooks/useBreakpoint.md",
@@ -6637,9 +6597,7 @@
       "url": "https://developer.dynatrace.com/design/components/layouts/Surface/props.md",
       "downloadHash": "dd818ccc0664e8601bd455400af09c6537f2a2200442097f504ae9df290ca8d1",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
-      "chunkPaths": [
-        "docs/design/components/layouts/surface/props/index.md"
-      ]
+      "chunkPaths": ["docs/design/components/layouts/surface/props/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/layouts/Surface/usage.md",
@@ -7103,9 +7061,7 @@
       "url": "https://developer.dynatrace.com/design/components/overlays/Modal/props.md",
       "downloadHash": "d33a91b78444ea74ff83f009ab6b9bd90c5ef73589c18cbc1d9118e324596e42",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
-      "chunkPaths": [
-        "docs/design/components/overlays/modal/props/index.md"
-      ]
+      "chunkPaths": ["docs/design/components/overlays/modal/props/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/overlays/Modal/usage.md",
@@ -7153,9 +7109,7 @@
       "url": "https://developer.dynatrace.com/design/components/overlays/Overlay/props.md",
       "downloadHash": "43a7d3be1161ba3666313cbee06190de2543a16849cc7fce654f7fb3de386ab0",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
-      "chunkPaths": [
-        "docs/design/components/overlays/overlay/props/index.md"
-      ]
+      "chunkPaths": ["docs/design/components/overlays/overlay/props/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/overlays/Sheet.md",
@@ -7195,9 +7149,7 @@
       "url": "https://developer.dynatrace.com/design/components/overlays/Sheet/props.md",
       "downloadHash": "3c9b34fbc7c3c8e027e0b70165dab189b7e571b5e46e47b205a54490ab7186ef",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
-      "chunkPaths": [
-        "docs/design/components/overlays/sheet/props/index.md"
-      ]
+      "chunkPaths": ["docs/design/components/overlays/sheet/props/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/overlays/Tooltip.md",
@@ -7240,9 +7192,7 @@
       "url": "https://developer.dynatrace.com/design/components/overlays/Tooltip/props.md",
       "downloadHash": "ea16a0d5974f233b30b5600f2202c4001e332e41673762cebc7bca5c573acc3c",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
-      "chunkPaths": [
-        "docs/design/components/overlays/tooltip/props/index.md"
-      ]
+      "chunkPaths": ["docs/design/components/overlays/tooltip/props/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/overlays/Tooltip/usage.md",
@@ -7511,9 +7461,7 @@
       "url": "https://developer.dynatrace.com/design/components/typography/Code/props.md",
       "downloadHash": "6b143bcdf72f6300708284a7bb524f5354f9631252d5062702ea71f3112111ec",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/design/components/typography/code/props/index.md"
-      ]
+      "chunkPaths": ["docs/design/components/typography/code/props/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/typography/Emphasis.md",
@@ -7638,9 +7586,7 @@
       "url": "https://developer.dynatrace.com/design/components/typography/Heading/props.md",
       "downloadHash": "a91e7e0e81c0e7e147ceb359d9c88d76a49d75599ad3d4ed5768d77d6657d8ba",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
-      "chunkPaths": [
-        "docs/design/components/typography/heading/props/index.md"
-      ]
+      "chunkPaths": ["docs/design/components/typography/heading/props/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/typography/Highlight.md",
@@ -7720,9 +7666,7 @@
       "url": "https://developer.dynatrace.com/design/components/typography/Link/props.md",
       "downloadHash": "4ae1dc87dfb65ea5e6b9c9b724f1ca8ebb124b6a112f91928da6050a39eb5116",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
-      "chunkPaths": [
-        "docs/design/components/typography/link/props/index.md"
-      ]
+      "chunkPaths": ["docs/design/components/typography/link/props/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/typography/Link/usage.md",
@@ -7770,9 +7714,7 @@
       "url": "https://developer.dynatrace.com/design/components/typography/List/props.md",
       "downloadHash": "8b680f54b1b63f92fa86a9ca7b6b9f90e11e437cb76bdcd7cf5ab0587d8a00c7",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
-      "chunkPaths": [
-        "docs/design/components/typography/list/props/index.md"
-      ]
+      "chunkPaths": ["docs/design/components/typography/list/props/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/typography/Paragraph.md",
@@ -7879,9 +7821,7 @@
       "url": "https://developer.dynatrace.com/design/components/typography/Strong/props.md",
       "downloadHash": "86556b899398634ca0abf2a39b3e6524e8c98b065a584774b32a552059b48101",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
-      "chunkPaths": [
-        "docs/design/components/typography/strong/props/index.md"
-      ]
+      "chunkPaths": ["docs/design/components/typography/strong/props/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/typography/Text.md",
@@ -7916,9 +7856,7 @@
       "url": "https://developer.dynatrace.com/design/components/typography/Text/props.md",
       "downloadHash": "e112ec06918c8d7befadf14a6a96c32c7046cfb7144ad553f25c0fb13d340737",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
-      "chunkPaths": [
-        "docs/design/components/typography/text/props/index.md"
-      ]
+      "chunkPaths": ["docs/design/components/typography/text/props/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/components/typography/TextEllipsis.md",
@@ -9056,9 +8994,7 @@
       "url": "https://developer.dynatrace.com/design/design-tokens/Breakpoints.md",
       "downloadHash": "4bf40eb135efc11a9e977375ae35b82dc20ddd6604a0aabcd3bf109197b27959",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
-      "chunkPaths": [
-        "docs/design/design-tokens/breakpoints/index.md"
-      ]
+      "chunkPaths": ["docs/design/design-tokens/breakpoints/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/design-tokens/Colors.md",
@@ -9080,17 +9016,13 @@
       "url": "https://developer.dynatrace.com/design/design-tokens/Elevations.md",
       "downloadHash": "29f7d5394f753e61f3ec340409a70bf861ef4b8a4c6937d3fd04203e410da389",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
-      "chunkPaths": [
-        "docs/design/design-tokens/elevations/index.md"
-      ]
+      "chunkPaths": ["docs/design/design-tokens/elevations/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/design-tokens/Spacings.md",
       "downloadHash": "16579149518509eb434ebcd230fbc4143fe96812427c02d030ede645c763578d",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
-      "chunkPaths": [
-        "docs/design/design-tokens/spacings/index.md"
-      ]
+      "chunkPaths": ["docs/design/design-tokens/spacings/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/design-tokens/Typography.md",
@@ -9109,9 +9041,7 @@
       "url": "https://developer.dynatrace.com/design/foundations.md",
       "downloadHash": "4fa5dbff5934ad320c09227c38ece19d5ad2941c104ae47d819a1ff93561b163",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/design/foundations/index.md"
-      ]
+      "chunkPaths": ["docs/design/foundations/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/foundations/accessibility.md",
@@ -9227,9 +9157,7 @@
       "url": "https://developer.dynatrace.com/design/icons.md",
       "downloadHash": "6596df4166d1ff7dcd01903971f2c7319abb8c6903a095b98cc7a0b70befbedb",
       "downloadedAt": "2026-12-10T03:31:57.975Z",
-      "chunkPaths": [
-        "docs/design/icons/index.md"
-      ]
+      "chunkPaths": ["docs/design/icons/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/icons/app-icons.md",
@@ -9246,9 +9174,7 @@
       "url": "https://developer.dynatrace.com/design/icons/functional-icons.md",
       "downloadHash": "6596df4166d1ff7dcd01903971f2c7319abb8c6903a095b98cc7a0b70befbedb",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/design/icons/functional-icons/index.md"
-      ]
+      "chunkPaths": ["docs/design/icons/functional-icons/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/icons/functional-icons/props.md",
@@ -9279,9 +9205,7 @@
       "url": "https://developer.dynatrace.com/design/patterns.md",
       "downloadHash": "53b33d96f001f1cb1a8c846fbd6a697db328ebb36139674d85ada0d0018a806b",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/design/patterns/index.md"
-      ]
+      "chunkPaths": ["docs/design/patterns/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/design/patterns/ai-presence.md",
@@ -9410,17 +9334,13 @@
       "url": "https://developer.dynatrace.com/develop.md",
       "downloadHash": "5b8c54b39f5e1ac018c1530fb102f778c05c7d154b20f275d2854697850daea3",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/develop/index.md"
-      ]
+      "chunkPaths": ["docs/develop/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/develop/extensions.md",
       "downloadHash": "c7e52d23005e1a70094ef46bc2df5ee77b523a0feb251ced23bace2b411fde67",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/develop/extensions/index.md"
-      ]
+      "chunkPaths": ["docs/develop/extensions/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/develop/extensions/about-extensions-v2.md",
@@ -9563,9 +9483,7 @@
       "url": "https://developer.dynatrace.com/develop/guides.md",
       "downloadHash": "4bda93e36467cd161f9268692afcc254efca5d653c31c44960139bb36a4fa4d3",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/develop/guides/index.md"
-      ]
+      "chunkPaths": ["docs/develop/guides/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/develop/guides/access-platform-apis-from-outside.md",
@@ -9646,9 +9564,7 @@
       "url": "https://developer.dynatrace.com/develop/guides/code-optimization.md",
       "downloadHash": "246e1bd80cf3053c0d4f061e84afc1b1bd69b854b28540ffdbc35b051b759863",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/develop/guides/code-optimization/index.md"
-      ]
+      "chunkPaths": ["docs/develop/guides/code-optimization/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/develop/guides/code-optimization/bundler-friendly-code.md",
@@ -9726,9 +9642,7 @@
       "url": "https://developer.dynatrace.com/develop/guides/data.md",
       "downloadHash": "18ff3fff8055429a20d563d28436904e4e13db1295f0c1b92ae0af8849fc2bda",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/develop/guides/data/index.md"
-      ]
+      "chunkPaths": ["docs/develop/guides/data/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/develop/guides/data/access-external-apis.md",
@@ -9918,17 +9832,13 @@
       "url": "https://developer.dynatrace.com/develop/guides/navigation.md",
       "downloadHash": "d6077c349ea0b01bf5db5a703269f17c8fc29471d2d6a090405dd7eeba519d25",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/develop/guides/navigation/index.md"
-      ]
+      "chunkPaths": ["docs/develop/guides/navigation/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/develop/guides/navigation/intents.md",
       "downloadHash": "d60d21dea888f12447517341369e279180de8d93be614d4f822159d52274cb2b",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/develop/guides/navigation/intents/index.md"
-      ]
+      "chunkPaths": ["docs/develop/guides/navigation/intents/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/develop/guides/navigation/intents/about-intents.md",
@@ -10036,9 +9946,7 @@
       "url": "https://developer.dynatrace.com/develop/guides/privacy.md",
       "downloadHash": "356ca09edc15844916aa3c7cf61dc87e7336ea2a5c8d407617827054abb8dba8",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/develop/guides/privacy/index.md"
-      ]
+      "chunkPaths": ["docs/develop/guides/privacy/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/develop/guides/privacy/identify-pii.md",
@@ -10082,9 +9990,7 @@
       "url": "https://developer.dynatrace.com/develop/guides/security.md",
       "downloadHash": "54adca19ba96d6164ce4d999b30e891839859f24dc078e0800e7c59b9cf5b7e7",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/develop/guides/security/index.md"
-      ]
+      "chunkPaths": ["docs/develop/guides/security/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/develop/guides/security/add-permission-scopes-to-use-dynatrace-apis.md",
@@ -10292,17 +10198,13 @@
       "url": "https://developer.dynatrace.com/develop/platform-services.md",
       "downloadHash": "61b0c10ffc23e520cc9a0cdadcc8e4b974b47d5b848a38cfb3962cdaca8dd065",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/develop/platform-services/index.md"
-      ]
+      "chunkPaths": ["docs/develop/platform-services/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/develop/platform-services/core-concepts.md",
       "downloadHash": "138e6b1466da97e25c363dd3430b0ab5906365c3361481a3987f67a739fe274c",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/develop/platform-services/core-concepts/index.md"
-      ]
+      "chunkPaths": ["docs/develop/platform-services/core-concepts/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/develop/platform-services/core-concepts/about-platform-services.md",
@@ -10369,9 +10271,7 @@
       "url": "https://developer.dynatrace.com/develop/platform-services/services.md",
       "downloadHash": "e8f57f952f834908f5d7a14dd00f047b58ed74921b74fbfdc9de567e29f50db6",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/develop/platform-services/services/index.md"
-      ]
+      "chunkPaths": ["docs/develop/platform-services/services/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/develop/platform-services/services/app-engine.md",
@@ -10489,9 +10389,7 @@
       "url": "https://developer.dynatrace.com/develop/reference.md",
       "downloadHash": "88065905f95f890d567eb57e9adbc6c7b2b065506fbd77e6d78d2149ce76a440",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/develop/reference/index.md"
-      ]
+      "chunkPaths": ["docs/develop/reference/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/develop/reference/apis.md",
@@ -10506,9 +10404,7 @@
       "url": "https://developer.dynatrace.com/develop/reference/apis/classic-apis.md",
       "downloadHash": "be643427ab0e4d705557d27cd9e1bda78a915e23993d30a7aed7c8481341e42a",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
-      "chunkPaths": [
-        "docs/develop/reference/apis/classic-apis/index.md"
-      ]
+      "chunkPaths": ["docs/develop/reference/apis/classic-apis/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/develop/reference/apis/latest-apis.md",
@@ -10658,9 +10554,7 @@
       "url": "https://developer.dynatrace.com/develop/sdks.md",
       "downloadHash": "33bd73657cdc4756acd241812d644bb23a7bf81761772380d542f74157f219f2",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/develop/sdks/index.md"
-      ]
+      "chunkPaths": ["docs/develop/sdks/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/develop/sdks/addons.md",
@@ -19568,17 +19462,13 @@
       "url": "https://developer.dynatrace.com/develop/test-and-troubleshoot.md",
       "downloadHash": "061ff2a6210834b34e9c56beb357a9194ee9d84e7a331fa8aa42a27e5ed60297",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/develop/test-and-troubleshoot/index.md"
-      ]
+      "chunkPaths": ["docs/develop/test-and-troubleshoot/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/develop/test-and-troubleshoot/test.md",
       "downloadHash": "c60408aed38963a3b5ad7a83e0261047b119d9dc3dade2e692243eb9a80e14c7",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/develop/test-and-troubleshoot/test/index.md"
-      ]
+      "chunkPaths": ["docs/develop/test-and-troubleshoot/test/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/develop/test-and-troubleshoot/test/create-end-to-end-tests.md",
@@ -19619,9 +19509,7 @@
       "url": "https://developer.dynatrace.com/develop/test-and-troubleshoot/troubleshoot.md",
       "downloadHash": "afd78153adda8d13b1af41606a8767f5541414eede3e66d69b9b24ec7c6d223e",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/develop/test-and-troubleshoot/troubleshoot/index.md"
-      ]
+      "chunkPaths": ["docs/develop/test-and-troubleshoot/troubleshoot/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/develop/test-and-troubleshoot/troubleshoot/debug-apps.md",
@@ -19705,34 +19593,25 @@
       "url": "https://developer.dynatrace.com/developer-terms-of-use.md",
       "downloadHash": "e8188e00326d97282548a5525eb5cefb15d83567afab0a06b3438fe45e01c1f5",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
-      "chunkPaths": [
-        "docs/developer-terms-of-use/index.md"
-      ]
+      "chunkPaths": ["docs/developer-terms-of-use/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/help.md",
       "downloadHash": "297aecdd6e6186c37deb6123185886a1b161583b0e7299039730208e724abb58",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/help/ask-questions.md",
-        "docs/help/keep-learning.md"
-      ]
+      "chunkPaths": ["docs/help/ask-questions.md", "docs/help/keep-learning.md"]
     },
     {
       "url": "https://developer.dynatrace.com/index.md",
       "downloadHash": "da08df99d6e9be4ee2cd6882c6cbccb553e501618f725131b5505d0740c9b68b",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
-      "chunkPaths": [
-        "docs/index/home.md"
-      ]
+      "chunkPaths": ["docs/index/home.md"]
     },
     {
       "url": "https://developer.dynatrace.com/plan.md",
       "downloadHash": "24a3348522e491d4ef882893574c9996f2a425aae660a4007830595934bb8845",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/plan/index.md"
-      ]
+      "chunkPaths": ["docs/plan/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/plan/about-appengine.md",
@@ -19758,18 +19637,13 @@
       "url": "https://developer.dynatrace.com/plan/tech-radar.md",
       "downloadHash": "1ab57226b94a86ef7e4581ff8e3709526fb08dcb190968cb6476f2d941f68710",
       "downloadedAt": "2026-11-12T12:26:38.649Z",
-      "chunkPaths": [
-        "docs/plan/tech-radar/index.md"
-      ]
+      "chunkPaths": ["docs/plan/tech-radar/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/quickstart.md",
       "downloadHash": "6e7f6e1cb8cb463d00779a06a25b218fb2d96be34c7c34c2b058423780f30bb1",
       "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/quickstart/index.md",
-        "docs/quickstart/tools.md"
-      ]
+      "chunkPaths": ["docs/quickstart/index.md", "docs/quickstart/tools.md"]
     },
     {
       "url": "https://developer.dynatrace.com/quickstart/app-development-with-ai.md",
