@@ -1,4 +1,4 @@
-import { readIfPresent, writeIfChanged } from './files.ts';
+import { readIfPresent, writeJsonIfChanged } from './files.ts';
 import { UNKNOWN_CONTENT_HASH, toPagePath } from './sitemap.ts';
 import type {
   ChunkedDocument,
@@ -176,5 +176,5 @@ export async function writeMetadata(
   path: string,
   meta: KnowledgeBaseMetadata,
 ): Promise<boolean> {
-  return writeIfChanged(path, `${JSON.stringify(meta, undefined, 2)}\n`);
+  return writeJsonIfChanged(path, meta);
 }
