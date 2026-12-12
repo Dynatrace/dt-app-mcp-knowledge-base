@@ -24,8 +24,8 @@ export declare type MultiMeterBarSegmentProps = MultiMeterBarSegmentPropsWithAcc
 
 **`MultiMeterBarChartTooltipProps`**
 
-| Prop       | Type                                                       | Default    | Description                                                                  |
-| ---------- | ---------------------------------------------------------- | ---------- | ---------------------------------------------------------------------------- |
-| `hidden`   | `boolean`                                                  | `false`    | Hides the tooltip when true.                                                 |
-| `variant`  | `MultiMeterBarChartTooltipVariant`                         | `"single"` | Variant to be used for the multi meter bar chart tooltip                     |
-| `children` | `(payload: MultiMeterBarChartTooltipPayload) => ReactNode` |            | Custom render function. When provided, replaces the default tooltip content. |
+| Prop       | Type                                                       | Default    | Description                                                                                                                                                               |
+| ---------- | ---------------------------------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `hidden`   | `boolean`                                                  | `false`    | Hides the tooltip when true.                                                                                                                                              |
+| `variant`  | `MultiMeterBarChartTooltipVariant`                         | `"single"` | Variant to be used for the multi meter bar chart tooltip                                                                                                                  |
+| `children` | `(payload: MultiMeterBarChartTooltipPayload) => ReactNode` |            | Render function receiving the tooltip payload. Return JSX to render a custom tooltip, \`null\` to hide the tooltip, or \`undefined\` to fall back to the default tooltip. |

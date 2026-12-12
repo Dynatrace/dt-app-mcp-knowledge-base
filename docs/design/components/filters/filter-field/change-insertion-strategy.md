@@ -19,13 +19,50 @@ The following replacement strategies are supported:
 import { useState } from 'react';
 
 import { Button } from '@dynatrace/strato-components/buttons';
-import { FilterField } from '@dynatrace/strato-components/filters';
+import {
+  FilterField,
+  type FilterFieldSuggestion,
+} from '@dynatrace/strato-components/filters';
 import {
   FormField,
   FormFieldMessages,
 } from '@dynatrace/strato-components/forms';
 import { Grid } from '@dynatrace/strato-components/layouts';
 import { RefreshIcon, PlayIcon } from '@dynatrace/strato-icons';
+
+const insertionStrategySuggestions: FilterFieldSuggestion[] = [
+  {
+    value: 'unhealthy',
+    // highlight-next-line
+    insertionStrategy: 'replace-token',
+    details: 'Replace token',
+  },
+  {
+    value: 'cluster =',
+    // highlight-next-line
+    insertionStrategy: 'replace-statement',
+    details: 'Replace statement',
+  },
+  {
+    value: 'health = healthy and cluster = autopilot',
+    // highlight-next-line
+    insertionStrategy: 'replace-all',
+    details: 'Replace all',
+  },
+  {
+    value: 'addonmanager',
+    // highlight-next-line
+    insertionStrategy: 'insert',
+    trailing: '.',
+    details: 'Insert',
+  },
+  {
+    value: 'kubernetes.io',
+    // highlight-next-line
+    insertionStrategy: 'insert',
+    details: 'Insert',
+  },
+];
 
 /**
  * Shows the example of the FilterField with different suggestion insertion strategies.
@@ -48,39 +85,11 @@ const InsertionStrategies = () => {
             defaultValue={value}
             onChange={setValue}
             autoSuggestions
-          >
-            <FilterField.Suggestion
-              value="unhealthy"
-              // highlight-next-line
-              insertionStrategy="replace-token"
-              details="Replace token"
-            />
-            <FilterField.Suggestion
-              value="cluster ="
-              // highlight-next-line
-              insertionStrategy="replace-statement"
-              details="Replace statement"
-            />
-            <FilterField.Suggestion
-              value="health = healthy and cluster = autopilot"
-              // highlight-next-line
-              insertionStrategy="replace-all"
-              details="Replace all"
-            />
-            <FilterField.Suggestion
-              value="addonmanager"
-              // highlight-next-line
-              insertionStrategy="insert"
-              trailing="."
-              details="Insert"
-            />
-            <FilterField.Suggestion
-              value="kubernetes.io"
-              // highlight-next-line
-              insertionStrategy="insert"
-              details="Insert"
-            />
-          </FilterField>
+            // highlight-next-line
+            onSuggest={() => ({
+              value: { suggestions: insertionStrategySuggestions },
+            })}
+          />
           <Button
             variant={value !== submittedValue ? 'accent' : 'emphasized'}
             color={value !== submittedValue ? 'primary' : 'neutral'}

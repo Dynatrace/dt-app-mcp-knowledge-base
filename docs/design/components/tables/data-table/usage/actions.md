@@ -2,6 +2,8 @@
 
 `DataTable` supports actions at **table**, **column**, **row**, **selected row(s)**, and **cell level**. Place each action at the level that matches what it affects.
 
+For an accessible and consistent user experience, it's important to use the slots and built-in actions that `DataTable` provides for mouse, touch, and keyboard interactions. Overriding or moving the built-in actions, or replacing them with alternatives, breaks this consistency. Treat this guidance as the minimum and add more built-in `DataTable` features, if your use case requires.
+
 ### Table actions
 
 - Use table actions for operations that affect the entire dataset, such as filtering or exporting.

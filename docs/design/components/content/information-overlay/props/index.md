@@ -28,3 +28,11 @@ export declare type InformationOverlayProps = InformationOverlayBaseProps & (Inf
 | `defaultOpen`  | `boolean` | `false` | Determines whether the overlay is initially opened in an uncontrolled scenario. |
 | `open`         | `never`   |         | Determines whether the overlay is open in a controlled scenario.                |
 | `onOpenChange` | `never`   |         | Callback fired when the open attribute changes in a controlled scenario.        |
+
+### InformationOverlay.Content
+
+You can use the `InformationOverlay.Content` component to render any content inside the `InformationOverlay` overlay.
+
+### InformationOverlay.Trigger
+
+You can use the `InformationOverlay.Trigger` component to render a custom trigger for the `InformationOverlay` overlay.

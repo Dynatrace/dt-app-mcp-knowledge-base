@@ -10,5 +10,3 @@ export declare type ComboboxProps = PropsWithChildren<Omit<FormControlProps<stri
     createLabel?: string;
 };
 ```
-
-## Combobox components

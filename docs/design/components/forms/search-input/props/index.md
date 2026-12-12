@@ -8,3 +8,23 @@ export declare type SearchInputProps = Pick<BaseInputProps, 'variant' | 'onBlur'
     _messageTarget?: _MessageTarget | _MessageTarget[];
 };
 ```
+
+### SearchInput.Suffix
+
+Use the `SearchInput.Suffix` component to render content after the input.
+
+### SearchInput.Button
+
+Use the `SearchInput.Button` component to render a button inside the `SearchInput.Suffix` component.
+
+### SearchInput.Stepper
+
+Use the `SearchInput.Stepper` component to display match navigation controls inside the `SearchInput`.
+
+**`SearchInputStepperProps`**
+
+| Prop                         | Type                      | Default | Description                                        |
+| ---------------------------- | ------------------------- | ------- | -------------------------------------------------- |
+| `current` (required)         | `number`                  |         | The zero-based index of the current match.         |
+| `onCurrentChange` (required) | `(value: number) => void` |         | Called when the current match index should change. |
+| `total` (required)           | `number`                  |         | The total number of matches.                       |

@@ -1,6 +1,6 @@
 ## Use FilterField in a form
 
-The user can submit a filter statement using `Enter` or `Ctrl / Cmd + Enter`. This triggers the `onFilter` callback, which provides the string representation of the value, the syntax tree, and its validity state. Clearing the `FilterField` also triggers the `onFilter` callback.
+The user can submit a filter statement using `Enter` or `Ctrl / Cmd + Enter`. This triggers the `onFilter` callback. Clearing the `FilterField` calls `onChange`, but not `onFilter`.
 
 When the `FilterField` is the only control in a form and no `onFilter` handler is set, `Enter` submits the form, the way a lone text input does. Setting `onFilter` takes that over: the callback fires and the form is not submitted, so one keystroke is handled once.
 
@@ -58,3 +58,26 @@ const FormValidation = () => {
   );
 };
 ```
+
+### Read the validity on submit
+
+`onFilter` fires immediately, also while async validation is pending. Its `validity` is then `'pending'`, and `validationResult` is a `Promise` that resolves with the settled validity once async validation and key resolution finish. `isValid` is deprecated. It does not wait for async validation, so it can still be `true` while validation is pending.
+
+Gate your request on the settled validity:
+
+```tsx
+<FilterField
+  onFilter={async ({ value, validationResult, abortSignal }) => {
+    const { validity } = await validationResult;
+    if (validity === 'valid') {
+      await fetchData(value, { signal: abortSignal });
+    }
+  }}
+/>
+```
+
+If the user edits the filter before validation settles, `validationResult` resolves with `'aborted'`. A `'valid'` result therefore always describes the submitted `value`, and the example above skips the request for text that never passed validation.
+
+If you validate with synchronous validators only, `isValid` and `validity` agree on the syntax and the `validatorMap` rules, because synchronous validators never make the validity `pending`. They can still differ, for example with `required` and an empty value: `isValid` is `true`, while `validity` is `'invalid'`. To fetch data only for a complete, valid filter, gate on `validity` or `validationResult`. With async validators, use `validity` or `validationResult` as well.
+
+The `isValid` argument of `onChange` covers the syntax and the static `validatorMap` rules, not `validateValue` and `validateStatement`.

@@ -35,5 +35,3 @@ export declare type IntentButtonProps = Exclude<IntentProps, 'onSelect' | 'icon'
 | ----------------------- | -------------------------------------------- | ------- | ----------- |
 | `options` (required)    | `SendIntentWithResponseOptions<string>`      |         |             |
 | `onResponse` (required) | `(response: SuccessRes \| ErrorRes) => void` |         |             |
-
-## IntentButton components

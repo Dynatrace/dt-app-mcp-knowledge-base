@@ -5,7 +5,7 @@ Use app-wide actions if your app needs one or two custom actions that are visibl
 - Include `AppHeader.Logo`, `AppHeader.Navigation`, `AppHeader.ActionButton` for the app-wide actions, and the action items.
 - Use no more than two app-wide actions.
 - Use the default button style and a relevant Strato prefix icon. Don't use primary or accent colors.
-- Don't duplicate the help menu as an app-wide action.
+- Don't duplicate the [help menu](https://developer.dynatrace.com/design/components/layouts/HelpMenu/usage.md) as an app-wide action.
 
 Go to [Add app-wide actions](https://developer.dynatrace.com/design/components/layouts/AppHeader.md#add-app-wide-actions) for example code.
 

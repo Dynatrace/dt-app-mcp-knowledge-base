@@ -5,7 +5,7 @@ The `TreeMap` component expects a structured tree object with a value and an opt
 **Formatter**
 
 ```tsx
-import { units } from '@dynatrace-sdk/units';
+import { formatCurrency } from '@dynatrace-sdk/units';
 import { TreeMap, TreeMapData } from '@dynatrace/strato-components/charts';
 import { Flex } from '@dynatrace/strato-components/layouts';
 
@@ -729,11 +729,7 @@ const Formatter = () => {
 
       <TreeMap
         data={population}
-        formatter={{
-          // TODO: Adapt to non deprecated code - APPDEV-10743
-          // oxlint-disable-next-line typescript/no-deprecated
-          input: units.currency.usd,
-        }}
+        formatter={(value) => formatCurrency(value, 'USD')}
       />
     </Flex>
   );

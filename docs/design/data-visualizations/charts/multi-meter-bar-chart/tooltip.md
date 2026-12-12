@@ -29,7 +29,7 @@ const Tooltip = () => {
 };
 ```
 
-You can fully control the tooltip content by passing a render function as the children of `<MultiMeterBarChart.Tooltip>`. The function receives a `MultiMeterBarChartTooltipPayload` and must return a `ReactNode`. When provided, the built-in layout is replaced entirely and the `variant` prop is ignored — the template itself decides which data to display. Use `ChartTooltip` primitives to keep a consistent visual style.
+You can fully control the tooltip content by passing a render function as the children of `<MultiMeterBarChart.Tooltip>`. The function receives a `MultiMeterBarChartTooltipPayload` and must return a `ReactNode`. When it returns custom content, the built-in layout is replaced entirely and the `variant` prop is ignored — the template itself decides which data to display. Return `null` to hide the tooltip, or `undefined` to fall back to the default tooltip with its configured variant. Use `ChartTooltip` primitives to keep a consistent visual style.
 
 The `MultiMeterBarChartTooltipPayload` contains:
 

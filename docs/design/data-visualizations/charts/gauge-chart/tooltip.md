@@ -31,7 +31,7 @@ Pass a render function as the `GaugeChart.Tooltip` slot children to take full co
 - `name` — the name forwarded through the `GaugeChart.Tooltip` slot.
 - `unit` — the unit string used by the formatter, when available.
 
-You can compose the tooltip using `ChartTooltip` primitives (or any custom markup) — exactly the same building blocks used by other Strato charts. The render function can return `null` to suppress the tooltip body for a given value, while still preserving the default tooltip when no `children` are provided (backward compatible).
+You can compose the tooltip using `ChartTooltip` primitives (or any custom markup) — exactly the same building blocks used by other Strato charts. Return `null` to hide the tooltip, or `undefined` to fall back to the default tooltip.
 
 The example below combines `GaugeChart.ColorRule` with a render function that maps the current value to a status label and renders a structured `ChartTooltip.SeriesItem` row.
 

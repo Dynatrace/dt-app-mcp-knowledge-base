@@ -175,3 +175,116 @@ Both functions accept an optional `FilterFieldDqlOptions` object:
 
 - **`keyMap`** — rename a FilterField key to a different DQL field name before the fragment is rendered (for example `{ 'k8s.namespace.name': 'dt.kubernetes.namespace' }`).
 - **`overrides`** — a callback invoked for each statement, returning a custom DQL fragment string or `undefined` to fall back to the built-in mapping. Use this to handle statements that have no default DQL equivalent or that require additional logic.
+- **`validatorMap`** — the same `validatorMap` that you pass to `FilterField`. The conversion uses it to detect array keys and arrays of records. Without it, array keys are compared like any other key.
+
+### Convert nested keys to DQL
+
+Pass your `validatorMap` to the conversion so that array keys get contains semantics:
+
+```ts
+const dql = convertFilterFieldTreeToDql(tree, { validatorMap });
+```
+
+**NestedKeysDqlConversion**
+
+```tsx
+import { useState } from 'react';
+
+import { CodeSnippet } from '@dynatrace/strato-components/content';
+import {
+  convertFilterFieldTreeToDql,
+  convertStringToFilterFieldTree,
+  FilterField,
+  type FilterFieldValidatorMap,
+} from '@dynatrace/strato-components/filters';
+import { FormField, Label } from '@dynatrace/strato-components/forms';
+import { Flex } from '@dynatrace/strato-components/layouts';
+
+const DEFAULT_VALUE =
+  'dt.metadata[operator_version] = "1.2.3" aws.tags.env = prod process.listen_ports = 443 events[type] = error';
+
+const validatorMap: FilterFieldValidatorMap = {
+  keyPredicates: [
+    {
+      key: 'dt.metadata',
+      valueType: 'Record',
+      subkeys: [
+        { key: 'operator_version', valueType: 'String' },
+        { key: 'replicas', valueType: 'Number' },
+      ],
+    },
+    {
+      key: 'aws.tags',
+      valueType: 'Tag',
+      exhaustive: false,
+      subkeys: [
+        {
+          key: 'env',
+          valueType: 'String',
+          valuePredicate: ['prod', 'staging', 'dev'],
+        },
+      ],
+    },
+    { key: 'process.technology', valueType: 'Array', elementType: 'String' },
+    { key: 'process.listen_ports', valueType: 'Array', elementType: 'Number' },
+    {
+      key: 'events',
+      valueType: 'Array',
+      elementType: 'Record',
+      subkeys: [
+        { key: 'type', valueType: 'String' },
+        { key: 'count', valueType: 'Number' },
+      ],
+    },
+  ],
+};
+
+const parserConfig = { nestedKeysConversion: true };
+
+const NestedKeysDqlConversion = () => {
+  const [tree, setTree] = useState(
+    () =>
+      convertStringToFilterFieldTree(DEFAULT_VALUE, {
+        validatorMap,
+        parserConfig,
+      }).tree,
+  );
+
+  // highlight-next-line
+  const dql = convertFilterFieldTreeToDql(tree, { validatorMap });
+
+  return (
+    <Flex flexDirection="column" gap={16}>
+      <FormField>
+        <Label>Filter</Label>
+        <FilterField
+          aria-label="Nested keys DQL conversion demo"
+          defaultValue={DEFAULT_VALUE}
+          validatorMap={validatorMap}
+          parserConfig={parserConfig}
+          autoSuggestions
+          onChange={(_, newTree) => setTree(newTree)}
+        />
+      </FormField>
+      <FormField>
+        <Label>DQL statement</Label>
+        <CodeSnippet language="dql">
+          <CodeSnippet.ActionsMenu>
+            <CodeSnippet.Copy />
+          </CodeSnippet.ActionsMenu>
+          {dql || '(empty)'}
+        </CodeSnippet>
+      </FormField>
+    </Flex>
+  );
+};
+```
+
+| FilterField statement                     | DQL fragment                                           |
+| ----------------------------------------- | ------------------------------------------------------ |
+| `dt.metadata[operator_version] = "1.2.3"` | `matchesValue(dt.metadata[operator_version], "1.2.3")` |
+| `aws.tags.env = prod`                     | `matchesValue(aws.tags.env, "prod")`                   |
+| `process.listen_ports = 443`              | `in(443, process.listen_ports)`                        |
+| `events[type] = error`                    | `iAny(matchesValue(events[][type], "error"))`          |
+
+A path through more than one array of records has no DQL equivalent and produces no fragment. Use `overrides` to map it. To rename a tag with `keyMap`, use its complete name, for example `aws.tags.env`.

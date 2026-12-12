@@ -251,6 +251,8 @@ const RowActionsBasic = () => {
 };
 ```
 
+Every rendered row renders its row actions, so keep them lightweight. If you pass a `Menu`, the table renders only its trigger until the user opens it. Any other component renders right away in every row, including all the actions it contains. If such a component is expensive, for example because every action resolves an intent, render only a lightweight trigger until the user opens the menu for the first time, and render the full actions from then on.
+
 ### Configure selected row actions
 
 The `DataTable.SelectedRowsActions` component provides an additional slot where you can perform actions simultaneously on one or more selected rows. Actions passed to this slot are placed right above the table header and are shown only when at least one row is selected. If table actions exist, they are hidden when the selected rows actions menu is active.

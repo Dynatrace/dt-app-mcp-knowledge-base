@@ -119,14 +119,12 @@ function evaluateFilter(
 
       switch (comparisonOperator?.type) {
         case 'ComparisonOperator': {
-          if (
-            !(
-              key &&
-              comparisonOperator &&
-              value &&
-              isFilterFieldLeafNode(value)
-            )
-          ) {
+          if (!(
+            key &&
+            comparisonOperator &&
+            value &&
+            isFilterFieldLeafNode(value)
+          )) {
             return defaultReturn;
           }
           const { value: statementComparisonOperator } = comparisonOperator;
@@ -225,14 +223,12 @@ function evaluateFilter(
           }
         }
         case 'InclusionOperator': {
-          if (
-            !(
-              key &&
-              comparisonOperator &&
-              value &&
-              isFilterFieldListNode(value)
-            )
-          ) {
+          if (!(
+            key &&
+            comparisonOperator &&
+            value &&
+            isFilterFieldListNode(value)
+          )) {
             return defaultReturn;
           }
           const { value: statementComparisonOperator } = comparisonOperator;

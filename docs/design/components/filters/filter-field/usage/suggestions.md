@@ -39,6 +39,7 @@ Keys are filterable attributes or fields in a dataset that users can select to d
 
 - Always show key suggestions at the beginning of a new filter statement, for example, when the FilterField is empty or a complete filter statement is already present.
 - Indicate the data type with an icon.
+- For keys that hold nested data, such as records, tags, or arrays, list the known subkeys so users can discover them while typing. See [Enable nested keys](https://developer.dynatrace.com/design/components/filters/FilterField.md#enable-nested-keys).
 
 ![A FilterField suggestions overlay showing key suggestions, each prefixed
 with an icon indicating the data

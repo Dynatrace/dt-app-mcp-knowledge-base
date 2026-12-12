@@ -2,7 +2,7 @@
 
 ### In a composition
 
-If `TimeframeSelector` is part of a composition with a dedicated apply button, apply changes when that button is clicked.
+If `TimeframeSelector` is part of a composition with a dedicated apply button, users click the apply button to fetch the data for the first time. After the data has been fetched, apply changes immediately, without requiring another click on the apply button.
 
 ### Standalone
 

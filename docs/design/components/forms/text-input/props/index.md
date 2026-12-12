@@ -23,3 +23,11 @@ export declare type TextInputProps = Pick<BaseInputProps, 'autoComplete' | 'plac
 | -------------- | -------- | ------- | ------------------------------- |
 | `defaultValue` | `never`  |         | The default value of the input. |
 | `value`        | `string` |         | The value of the input.         |
+
+### TextInput.Prefix, TextInput.Suffix
+
+You can use the `TextInput.Prefix` component to render custom content in front of the input, or the `TextInput.Suffix` component if you need to render content after it.
+
+### TextInput.Button
+
+You can use the `TextInput.Button` component to render a button inside the `TextInput.Prefix` or `TextInput.Suffix` component.

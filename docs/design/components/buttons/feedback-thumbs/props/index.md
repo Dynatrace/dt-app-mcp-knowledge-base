@@ -1,0 +1,12 @@
+The `FeedbackThumbs` lets users rate a feature with thumbs up or down. The Dynatrace Hub records each rating. It only works within the AppShell context.
+
+**`FeedbackThumbsProps`**
+
+| Prop                     | Type                                   | Default | Description                                                                                                                                                                                                  |
+| ------------------------ | -------------------------------------- | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `featureName` (required) | `string`                               |         | Name of the rated feature. The Hub stores it as \`feedbackType\`, in lowercase with hyphens. Use the name that users see, keep it stable across releases, and don't add instance IDs such as a dashboard ID. |
+| `children`               | `ReactNode`                            |         | \`FeedbackThumbs.CommentForm\`, to open the comment form.                                                                                                                                                    |
+| `value`                  | `FeedbackThumbsValue \| null`          |         | Controlled selection. \`null\` means no selection. It shows the result from the Hub. It cannot prevent a recording, because the Hub records the rating before \`onChange\` is called.                        |
+| `defaultValue`           | `FeedbackThumbsValue \| null`          | `null`  | Initial selection when uncontrolled, for example a rating that the app stored earlier.                                                                                                                       |
+| `onChange`               | `(value: FeedbackThumbsValue) => void` |         | Called after the Hub recorded a rating, only if the recorded thumb is different from the current selection. Not called if the component unmounted before the Hub answered.                                   |
+| `disabled`               | `boolean`                              | `false` | Disables both buttons.                                                                                                                                                                                       |

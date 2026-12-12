@@ -12,7 +12,6 @@ import {
   FilterField,
   FilterFieldGroupedSuggestions,
   FilterFieldSuggestion,
-  FilterFieldSuggestionGroup,
   FilterFieldSuggestionsCallback,
   isFilterFieldListNode,
 } from '@dynatrace/strato-components/filters';
@@ -63,22 +62,15 @@ const FilteredAutoSuggestEntries = () => {
   const [value, setValue] = useState('');
   const [submittedValue, setSubmittedValue] = useState(value);
 
-  const [suggestions, setSuggestions] = useState<FilterFieldGroupedSuggestions>(
-    {},
-  );
   const getSuggestions: FilterFieldSuggestionsCallback = useCallback(
     (state) => {
       if (state === undefined) {
-        setSuggestions({});
         return;
       }
 
       const { currentTokens, currentStatement, groupedSuggestions } = state;
 
-      const suggestions: Record<
-        string,
-        FilterFieldSuggestionGroup | undefined
-      > = {};
+      const suggestions: FilterFieldGroupedSuggestions = {};
 
       for (const currentToken of currentTokens) {
         const { type, token } = currentToken;
@@ -129,7 +121,7 @@ const FilteredAutoSuggestEntries = () => {
                   ),
                 ],
               };
-              return;
+              return suggestions;
             }
 
             groupedSuggestions.comparisonOperator &&
@@ -138,8 +130,10 @@ const FilteredAutoSuggestEntries = () => {
             break;
           }
         }
-        setSuggestions(suggestions);
       }
+
+      // highlight-next-line
+      return suggestions;
     },
     [],
   );
@@ -159,17 +153,7 @@ const FilteredAutoSuggestEntries = () => {
             onChange={setValue}
             // highlight-next-line
             onSuggest={getSuggestions}
-          >
-            {Array.from(Object.values(suggestions)).map(
-              (suggestionGroup) =>
-                suggestionGroup && (
-                  <FilterField.SuggestionGroup
-                    key={suggestionGroup.id}
-                    {...suggestionGroup}
-                  />
-                ),
-            )}
-          </FilterField>
+          />
           <Button
             variant={value !== submittedValue ? 'accent' : 'emphasized'}
             color={value !== submittedValue ? 'primary' : 'neutral'}

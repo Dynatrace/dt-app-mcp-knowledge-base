@@ -74,3 +74,5 @@ Available types and their comparison operators are:
 ¹ Requires `parserConfig.matchesWildcardConversion: true`. See [Enable wildcard in middle](#enable-wildcard-in-middle).
 
 ² Must be explicitly enabled via `allowedOperators`. See [Enable matches phrase](#enable-matches-phrase-).
+
+The container types `Record`, `Tag`, and `Array` describe keys with subkeys and require `parserConfig.nestedKeysConversion: true`. See [Enable nested keys](#enable-nested-keys).

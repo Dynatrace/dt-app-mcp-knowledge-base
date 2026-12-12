@@ -5,11 +5,10 @@ To react to pasted content, implement an `onSuggest` callback and check whether 
 **PastedContent**
 
 ```tsx
-import { useState, useCallback } from 'react';
+import { useCallback } from 'react';
 
 import {
   FilterField,
-  type FilterFieldSuggestionGroup,
   type FilterFieldSuggestionsCallback,
   type FilterFieldValidatorMap,
 } from '@dynatrace/strato-components/filters';
@@ -36,23 +35,13 @@ const validatorMap: FilterFieldValidatorMap = {
 };
 
 const PastedContent = () => {
-  const [suggestions, setSuggestions] = useState<
-    Record<string, FilterFieldSuggestionGroup | undefined>
-  >({});
-
   const getSuggestions: FilterFieldSuggestionsCallback = useCallback(
     (state) => {
       if (state === undefined) {
-        setSuggestions({});
         return;
       }
 
       const { currentTokens } = state;
-
-      const suggestions: Record<
-        string,
-        FilterFieldSuggestionGroup | undefined
-      > = {};
 
       for (const currentToken of currentTokens) {
         const { type, token } = currentToken;
@@ -62,29 +51,29 @@ const PastedContent = () => {
           const matchesPhrase = `podName ~ ${token.textValue}`;
           const notMatchesPhrase = `podName !~ ${token.textValue}`;
 
-          suggestions.value = {
-            id: 'pasted-content-suggestions',
-            label: 'Pasted content suggestion group',
-            suggestions: [
-              {
-                value: matchesPhrase,
-                details: 'Matches phrase',
-                displayValue: matchesPhrase,
-                // highlight-next-line
-                insertionStrategy: 'replace-statement',
-              },
-              {
-                value: notMatchesPhrase,
-                details: 'Not matches phrase',
-                displayValue: notMatchesPhrase,
-                // highlight-next-line
-                insertionStrategy: 'replace-statement',
-              },
-            ],
+          return {
+            value: {
+              id: 'pasted-content-suggestions',
+              label: 'Pasted content suggestion group',
+              suggestions: [
+                {
+                  value: matchesPhrase,
+                  details: 'Matches phrase',
+                  displayValue: matchesPhrase,
+                  // highlight-next-line
+                  insertionStrategy: 'replace-statement',
+                },
+                {
+                  value: notMatchesPhrase,
+                  details: 'Not matches phrase',
+                  displayValue: notMatchesPhrase,
+                  // highlight-next-line
+                  insertionStrategy: 'replace-statement',
+                },
+              ],
+            },
           };
         }
-
-        setSuggestions(suggestions);
       }
     },
     [],
@@ -100,19 +89,7 @@ const PastedContent = () => {
           onSuggest={getSuggestions}
           validatorMap={validatorMap}
           autoSuggestions
-        >
-          <FilterField.Suggestions>
-            {Array.from(Object.values(suggestions)).map(
-              (suggestionGroup) =>
-                suggestionGroup && (
-                  <FilterField.SuggestionGroup
-                    key={suggestionGroup.id}
-                    {...suggestionGroup}
-                  />
-                ),
-            )}
-          </FilterField.Suggestions>
-        </FilterField>
+        />
         <FormFieldMessages />
       </FormField>
 

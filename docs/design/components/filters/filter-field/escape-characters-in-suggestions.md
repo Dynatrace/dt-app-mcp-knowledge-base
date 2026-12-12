@@ -2,7 +2,7 @@
 
 `FilterField` uses `space` as a delimiter between keys, comparison operators, values, and statements. Learn the [filter field syntax](https://docs.dynatrace.com/docs/get-started/dynatrace-ui/ui-filter-field).
 
-To avoid invalid syntax when suggestions are applied, use the `value` prop and the children of the `FilterField.Suggestion` component. The `value` is used to apply the suggestion, while the `children` are used to render the suggestion in the overlay.
+To avoid invalid syntax when suggestions are applied, keep the raw `value` separate from the label shown in the overlay. On a suggestion in the config returned from `onSuggest`, `value` is used to apply the suggestion and `displayValue` renders it in the overlay.
 
 In general, the following characters need to be escaped, either by wrapping the whole value in double quotes, or by using a `\` to escape single characters:
 

@@ -545,7 +545,7 @@ The `scale` option can be used to choose between linear and logarithmic scale. T
 **XAxisLogScale**
 
 ```tsx
-import { units } from '@dynatrace-sdk/units';
+import { formatCurrency } from '@dynatrace-sdk/units';
 import { AnnotationsChart } from '@dynatrace/strato-components/charts';
 
 const wealthAffordability = [
@@ -672,11 +672,7 @@ const XAxisLogScale = () => {
       <AnnotationsChart.XAxis
         // highlight-next-line
         type="log"
-        formatter={{
-          // TODO: Adapt to non deprecated code - APPDEV-10743
-          // oxlint-disable-next-line typescript/no-deprecated
-          input: units.currency.eur,
-        }}
+        formatter={(value) => formatCurrency(value, 'EUR')}
       />
     </AnnotationsChart>
   );

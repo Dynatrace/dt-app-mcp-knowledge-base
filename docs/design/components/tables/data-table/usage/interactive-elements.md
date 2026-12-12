@@ -4,7 +4,7 @@
 
 - Use interactive rows to show in-context information, such as a detail view, modal, or overlay.
 - Don't use interactive rows to move users to a different context, such as a different page. Use a link in a cell instead. See [Interactive content in cells](#interactive-content-in-cells).
-- If showing in-context information isn't the primary action, use [row actions](#row-actions) instead.
+- Use interactive rows for the primary action of a row only. Offer secondary actions as [row actions](#row-actions), and if showing in-context information isn't the primary action, use row actions instead.
 - In data-heavy tables, [enable interactive rows](https://developer.dynatrace.com/design/components/tables/DataTable.md#enable-interactive-rows) to highlight the row, even if you don't define a primary action.
 
 ![A DataTable with a highlighted row under the pointer, showing that a click anywhere on the row triggers an action.](https://developer.dynatrace.com/assets/images/datatable-row-click-light-804c18ac33d1de9830cceea167f9a7f0.webp)

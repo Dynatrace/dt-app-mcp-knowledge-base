@@ -7,7 +7,7 @@ Note that the `formatter` and the `unit` props will be applied only to numeric d
 **FormatterAndUnit**
 
 ```tsx
-import { units, type Unit } from '@dynatrace-sdk/units';
+import { formatCurrency, type Unit } from '@dynatrace-sdk/units';
 import {
   type ChartData,
   HoneycombChart,
@@ -49,12 +49,8 @@ const FormatterAndUnit = () => {
     `${Math.round(value)} custom units`;
   const customFormatterWithUnit = (value: number, unit?: string | Unit) =>
     `${unit} ${Math.round(value)}`;
-  const formattingOptionsObject = {
-    minimumFractionDigits: 1,
-    // TODO: Adapt to non deprecated code - APPDEV-10743
-    // oxlint-disable-next-line typescript/no-deprecated
-    input: units.currency.usd,
-  };
+  const currencyFormatter = (value: number) =>
+    formatCurrency(value, 'USD', { minimumFractionDigits: 1 });
 
   return (
     <>
@@ -78,7 +74,7 @@ const FormatterAndUnit = () => {
         data={honeycombTileNumericData}
         colorPalette="turquoise"
         // highlight-start
-        formatter={formattingOptionsObject}
+        formatter={currencyFormatter}
         unit="nodes"
         // highlight-end
       />

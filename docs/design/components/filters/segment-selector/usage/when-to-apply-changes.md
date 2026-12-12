@@ -2,7 +2,7 @@
 
 ### With external apply button
 
-If `SegmentSelector` is part of a filter composition, changes are applied to the dataset immediately each time data is fetched — no additional action is needed.
+If `SegmentSelector` is part of a filter composition with an apply button, users click the apply button to fetch the data for the first time. After the data has been fetched, apply changes immediately, without requiring another click on the apply button.
 
 ### Without external apply button
 

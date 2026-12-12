@@ -1,6 +1,6 @@
 ## Add settings and help menus
 
-To provide an app-specific help menu for users to find additional help and information, render the `HelpMenu` component within `AppHeader.Menus`. Optionally, you can also supply a custom settings button next to the `HelpMenu`.
+Provide an app-specific help menu so users can find additional help and information in a predictable way. Render the `HelpMenu` component within `AppHeader.Menus`. Optionally, you can also supply a custom settings button next to the `HelpMenu`. Be sure to follow the guidance in [HelpMenu usage](https://developer.dynatrace.com/design/components/layouts/HelpMenu/usage.md) to ensure a consistent user experience.
 
 **Menus**
 
@@ -36,5 +36,3 @@ const Menus = () => {
   );
 };
 ```
-
-Read more about `HelpMenu` in the [HelpMenu](https://developer.dynatrace.com/design/components/layouts/HelpMenu.md) docs.
