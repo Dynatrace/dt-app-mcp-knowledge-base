@@ -8,7 +8,7 @@ import { credentialVaultEntriesClient } from '@dynatrace-sdk/client-credential-v
 
 **credentialVaultEntriesClient.createCredentialVaultEntry(config): Promise\<[CredentialsId](#credentialsid)>**
 
-Creates a new credential entry. | maturity=EARLY_ADOPTER
+Creates a new credential entry.
 
 **Required scope:** credential-vault:entries:write
 
@@ -53,11 +53,11 @@ const data =
 
 **credentialVaultEntriesClient.deleteCredentialVaultEntry(config): Promise\<void>**
 
-Deletes the specified credential entry. | maturity=EARLY_ADOPTER
+Deletes the specified credential entry.
 
-**Required scope:** credential-vault:entries:admin
+**Required scope:** credential-vault:entries:write
 
-Provide the credential ID in the path.
+Provide the credential ID in the path. Requires `credential-vault:entries:admin` to delete an entry owned by another user.
 
 #### Parameters
 
@@ -92,11 +92,11 @@ const data =
 
 **credentialVaultEntriesClient.getCredentialVaultEntry(config): Promise\<[CredentialsResponseElement](#credentialsresponseelement)>**
 
-Gets the metadata of the specified credential entry. | maturity=EARLY_ADOPTER
+Gets the metadata of the specified credential entry.
 
 **Required scope:** credential-vault:entries:read
 
-The credential entry itself (e.g. username/certificate and password) is not included in the response.
+The credential entry itself (e.g. username/certificate and password) is not included in the response. Requires `credential-vault:entries:admin` to read an entry owned by another user.
 
 #### Parameters
 
@@ -168,22 +168,22 @@ const data =
 
 **credentialVaultEntriesClient.listCredentialVaultEntries(config): Promise\<[CredentialsList](#credentialslist)>**
 
-Lists all credential entries in your environment. | maturity=EARLY_ADOPTER
+Lists all credential entries in your environment.
 
 **Required scope:** credential-vault:entries:read
 
-The credential entry itself (username/certificate and password) is not included in the response.
+The credential entry itself (username/certificate and password) is not included in the response. Entries owned by other users are listed only with `credential-vault:entries:admin`.
 
 #### Parameters
 
-| Name            | Type                                                                                                                            | Description                                                                                                                                                                                                                                                                                                 |
-| --------------- | ------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| config.name     | string                                                                                                                          | Filters the result by name. Enclose the value in quotation marks to match the whole phrase. Case-insensitive.                                                                                                                                                                                               |
-| config.pageKey  | string                                                                                                                          | The cursor for the next page of results. You can find it in the **nextPageKey** field of the previous response. The first page is always returned if you don't specify the **page-key** query parameter. When the **page-key** is set to obtain subsequent pages, you must omit all other query parameters. |
-| config.pageSize | number                                                                                                                          | The amount of credential vault entries in a single response payload. The maximal allowed page size is 500. If not set, 100 is used.                                                                                                                                                                         |
-| config.scope    | string                                                                                                                          | Filters the result by the specified scope.                                                                                                                                                                                                                                                                  |
-| config.type     | "AWS_MONITORING_KEY_BASED" \| "AWS_MONITORING_ROLE_BASED" \| "CERTIFICATE" \| "TOKEN" \| "USERNAME_PASSWORD" \| "SNMPV3" | Filters the result by the specified credential type.                                                                                                                                                                                                                                                        |
-| config.user     | string                                                                                                                          | Filters the result to credentials accessible to the specified user (those they own or those shared with everyone).                                                                                                                                                                                          |
+| Name            | Type                                                                                                                                                     | Description                                                                                                                                                                                                                                                                                                 |
+| --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| config.name     | string                                                                                                                                                   | Filters the result by name. Enclose the value in quotation marks to match the whole phrase. Case-insensitive.                                                                                                                                                                                               |
+| config.pageKey  | string                                                                                                                                                   | The cursor for the next page of results. You can find it in the **nextPageKey** field of the previous response. The first page is always returned if you don't specify the **page-key** query parameter. When the **page-key** is set to obtain subsequent pages, you must omit all other query parameters. |
+| config.pageSize | number                                                                                                                                                   | The amount of credential vault entries in a single response payload. The maximal allowed page size is 500. If not set, 100 is used.                                                                                                                                                                         |
+| config.scope    | string                                                                                                                                                   | Filters the result by the specified scope.                                                                                                                                                                                                                                                                  |
+| config.type     | "AWS_MONITORING_KEY_BASED" \| "AWS_MONITORING_ROLE_BASED" \| "CERTIFICATE" \| "PUBLIC_CERTIFICATE" \| "TOKEN" \| "USERNAME_PASSWORD" \| "SNMPV3" | Filters the result by the specified credential type.                                                                                                                                                                                                                                                        |
+| config.user     | string                                                                                                                                                   | Filters the result to credentials accessible to the specified user (those they own or those shared with everyone).                                                                                                                                                                                          |
 
 #### Returns
 
@@ -245,11 +245,11 @@ const data =
 
 **credentialVaultEntriesClient.updateCredentialVaultEntry(config): Promise\<void>**
 
-Updates the specified credential entry. | maturity=EARLY_ADOPTER
+Updates the specified credential entry.
 
-**Required scope:** credential-vault:entries:admin
+**Required scope:** credential-vault:entries:write
 
-The body must not provide an ID. The ID should be provided in the path.
+The body must not provide an ID. The ID should be provided in the path. Requires `credential-vault:entries:admin` to update an entry owned by another user.
 
 #### Parameters
 

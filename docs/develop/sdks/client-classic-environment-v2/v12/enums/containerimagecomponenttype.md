@@ -7,4 +7,4 @@ Container image component type.
 
 #### Enum keys
 
-`Activegate` | `Codemodules` | `DatabaseDatasourceExecutor` | `DynatraceSqlExtensionExecutor` | `EdgeConnect` | `Eec` | `Logmodule` | `Ncc` | `Oneagent` | `OtelCollector` | `SqlExtensionExecutor` | `TargetAllocator`
+`Activegate` | `Codemodules` | `DatabaseDatasourceExecutor` | `Dbdot` | `DbdotSlim` | `DynatraceSqlExtensionExecutor` | `EdgeConnect` | `Eec` | `Logmodule` | `Ncc` | `Oneagent` | `OtelCollector` | `SqlExtensionExecutor` | `TargetAllocator`

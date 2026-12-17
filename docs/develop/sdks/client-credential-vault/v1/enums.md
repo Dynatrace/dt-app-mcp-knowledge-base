@@ -54,7 +54,7 @@ Defines the actual set of fields depending on the value. See one of the followin
 > ⚠️ **Deprecated**
 > Use literal values.
 
-The scope of the credentials set.
+Deprecated, use `scopes` instead.
 
 #### Enum keys
 
@@ -87,7 +87,7 @@ The type of the credentials set.
 > ⚠️ **Deprecated**
 > Use literal values.
 
-The scope of the credentials set.
+Deprecated, use `scopes` instead. Ignored if `scopes` is set.
 
 #### Enum keys
 
@@ -99,6 +99,14 @@ The scope of the credentials set.
 > Use literal values.
 
 The set of scopes of the credentials set.
+
+Supported scopes per credential type:
+
+- `CERTIFICATE` -> `SYNTHETIC`, `APP_ENGINE`
+- `PUBLIC_CERTIFICATE` -> `EXTENSION`, `APP_ENGINE`
+- `USERNAME_PASSWORD` -> `SYNTHETIC`, `EXTENSION_AUTHENTICATION`, `APP_ENGINE`
+- `TOKEN` -> `SYNTHETIC`, `EXTENSION_AUTHENTICATION`, `APP_ENGINE`
+- `SNMPV3` -> `EXTENSION_AUTHENTICATION`
 
 Limitations: `CredentialsScope.APP_ENGINE` is only available on the new Dynatrace SaaS platform - it's not available on managed or non-Grail SaaS environments.
 
@@ -188,4 +196,4 @@ Defines the actual set of fields depending on the value. See one of the followin
 
 #### Enum keys
 
-`AwsMonitoringKeyBased` | `AwsMonitoringRoleBased` | `Certificate` | `Snmpv3` | `Token` | `UsernamePassword`
+`AwsMonitoringKeyBased` | `AwsMonitoringRoleBased` | `Certificate` | `PublicCertificate` | `Snmpv3` | `Token` | `UsernamePassword`

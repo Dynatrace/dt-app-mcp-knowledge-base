@@ -170,6 +170,17 @@ Type also defines which properties are available.
 
 `Length`
 
+### ~~MaxObjectCountMultiScopeConstraintType~~
+
+> ⚠️ **Deprecated**
+> Use literal values.
+
+Type also defines which properties are available.
+
+#### Enum keys
+
+`MultiScopeMaxObjectCount`
+
 ### ~~NoWhitespaceConstraintType~~
 
 > ⚠️ **Deprecated**

@@ -5577,6 +5577,11 @@
       "path": "docs/changelogs/sdks/client-app-engine-edge-connect/index.md"
     },
     {
+      "name": "AppEngine - EdgeConnect - changelog: 1.7.2 (2026-12-14) {#172}",
+      "description": "Patch changes",
+      "path": "docs/changelogs/sdks/client-app-engine-edge-connect/1-7-2-2026-12-14-172.md"
+    },
+    {
       "name": "AppEngine - EdgeConnect - changelog: 1.7.1 (2026-10-20) {#171}",
       "description": "Patch changes",
       "path": "docs/changelogs/sdks/client-app-engine-edge-connect/1-7-1-2026-10-20-171.md"
@@ -5725,6 +5730,11 @@
       "name": "AppEngine - registry - changelog",
       "description": "@dynatrace-sdk/client-app-engine-registry",
       "path": "docs/changelogs/sdks/client-app-engine-registry/index.md"
+    },
+    {
+      "name": "AppEngine - registry - changelog: 5.1.1 (2026-12-14) {#511}",
+      "description": "Patch changes",
+      "path": "docs/changelogs/sdks/client-app-engine-registry/5-1-1-2026-12-14-511.md"
     },
     {
       "name": "AppEngine - registry - changelog: 5.1.0 (2026-11-16) {#510}",
@@ -6007,6 +6017,11 @@
       "path": "docs/changelogs/sdks/client-app-settings/index.md"
     },
     {
+      "name": "App settings v1 - changelog: 1.10.2 (2026-12-14) {#1102}",
+      "description": "Patch changes",
+      "path": "docs/changelogs/sdks/client-app-settings/1-10-2-2026-12-14-1102.md"
+    },
+    {
       "name": "App settings v1 - changelog: 1.10.1 (2026-10-20) {#1101}",
       "description": "Patch changes",
       "path": "docs/changelogs/sdks/client-app-settings/1-10-1-2026-10-20-1101.md"
@@ -6222,6 +6237,11 @@
       "path": "docs/changelogs/sdks/client-app-settings-v2/index.md"
     },
     {
+      "name": "App settings v2 - changelog: 1.3.4 (2026-12-14) {#134}",
+      "description": "Patch changes",
+      "path": "docs/changelogs/sdks/client-app-settings-v2/1-3-4-2026-12-14-134.md"
+    },
+    {
       "name": "App settings v2 - changelog: 1.3.3 (2026-11-16) {#133}",
       "description": "Patch changes",
       "path": "docs/changelogs/sdks/client-app-settings-v2/1-3-3-2026-11-16-133.md"
@@ -6345,6 +6365,11 @@
       "name": "Grail storage management API - changelog",
       "description": "@dynatrace-sdk/client-bucket-management",
       "path": "docs/changelogs/sdks/client-bucket-management/index.md"
+    },
+    {
+      "name": "Grail storage management API - changelog: 3.8.4 (2026-12-14) {#384}",
+      "description": "Patch changes",
+      "path": "docs/changelogs/sdks/client-bucket-management/3-8-4-2026-12-14-384.md"
     },
     {
       "name": "Grail storage management API - changelog: 3.8.3 (2026-11-02) {#383}",
@@ -6587,6 +6612,11 @@
       "path": "docs/changelogs/sdks/client-classic-environment-v1/index.md"
     },
     {
+      "name": "Classic environment v1 - changelog: 3.0.2 (2026-12-14) {#302}",
+      "description": "Patch changes",
+      "path": "docs/changelogs/sdks/client-classic-environment-v1/3-0-2-2026-12-14-302.md"
+    },
+    {
       "name": "Classic environment v1 - changelog: 3.0.1 (2026-10-20) {#301}",
       "description": "Patch changes",
       "path": "docs/changelogs/sdks/client-classic-environment-v1/3-0-1-2026-10-20-301.md"
@@ -6800,6 +6830,16 @@
       "name": "Classic environment v2 - changelog",
       "description": "@dynatrace-sdk/client-classic-environment-v2",
       "path": "docs/changelogs/sdks/client-classic-environment-v2/index.md"
+    },
+    {
+      "name": "Classic environment v2 - changelog: 12.1.0 (2026-12-15) {#1210}",
+      "description": "Minor changes",
+      "path": "docs/changelogs/sdks/client-classic-environment-v2/12-1-0-2026-12-15-1210.md"
+    },
+    {
+      "name": "Classic environment v2 - changelog: 12.0.1 (2026-12-14) {#1201}",
+      "description": "Patch changes",
+      "path": "docs/changelogs/sdks/client-classic-environment-v2/12-0-1-2026-12-14-1201.md"
     },
     {
       "name": "Classic environment v2 - changelog: 12.0.0 (2026-12-10) {#1200}",
@@ -7212,6 +7252,16 @@
       "path": "docs/changelogs/sdks/client-credential-vault/index.md"
     },
     {
+      "name": "Credential vault - changelog: 1.2.0 (2026-12-15) {#120}",
+      "description": "Minor changes; Patch changes",
+      "path": "docs/changelogs/sdks/client-credential-vault/1-2-0-2026-12-15-120.md"
+    },
+    {
+      "name": "Credential vault - changelog: 1.1.3 (2026-12-14) {#113}",
+      "description": "Patch changes",
+      "path": "docs/changelogs/sdks/client-credential-vault/1-1-3-2026-12-14-113.md"
+    },
+    {
       "name": "Credential vault - changelog: 1.1.2 (2026-10-20) {#112}",
       "description": "Patch changes",
       "path": "docs/changelogs/sdks/client-credential-vault/1-1-2-2026-10-20-112.md"
@@ -7240,6 +7290,11 @@
       "name": "Davis AI - predictive and causal - changelog",
       "description": "@dynatrace-sdk/client-davis-analyzers",
       "path": "docs/changelogs/sdks/client-davis-analyzers/index.md"
+    },
+    {
+      "name": "Davis AI - predictive and causal - changelog: 1.13.3 (2026-12-14) {#1133}",
+      "description": "Patch changes",
+      "path": "docs/changelogs/sdks/client-davis-analyzers/1-13-3-2026-12-14-1133.md"
     },
     {
       "name": "Davis AI - predictive and causal - changelog: 1.13.2 (2026-10-20) {#1132}",
@@ -7450,6 +7505,11 @@
       "name": "Document - changelog",
       "description": "@dynatrace-sdk/client-document",
       "path": "docs/changelogs/sdks/client-document/index.md"
+    },
+    {
+      "name": "Document - changelog: 1.36.1 (2026-12-14) {#1361}",
+      "description": "Patch changes",
+      "path": "docs/changelogs/sdks/client-document/1-36-1-2026-12-14-1361.md"
     },
     {
       "name": "Document - changelog: 1.36.0 (2026-11-03) {#1360}",
@@ -7832,6 +7892,11 @@
       "path": "docs/changelogs/sdks/client-extensions-v2/index.md"
     },
     {
+      "name": "Extensions 2.0 - changelog: 3.8.1 (2026-12-14) {#381}",
+      "description": "Patch changes",
+      "path": "docs/changelogs/sdks/client-extensions-v2/3-8-1-2026-12-14-381.md"
+    },
+    {
       "name": "Extensions 2.0 - changelog: 3.8.0 (2026-11-23) {#380}",
       "description": "Minor changes",
       "path": "docs/changelogs/sdks/client-extensions-v2/3-8-0-2026-11-23-380.md"
@@ -7920,6 +7985,11 @@
       "name": "Grail filter segments API - changelog",
       "description": "@dynatrace-sdk/client-filter-segment-management",
       "path": "docs/changelogs/sdks/client-filter-segment-management/index.md"
+    },
+    {
+      "name": "Grail filter segments API - changelog: 2.0.4 (2026-12-14) {#204}",
+      "description": "Patch changes",
+      "path": "docs/changelogs/sdks/client-filter-segment-management/2-0-4-2026-12-14-204.md"
     },
     {
       "name": "Grail filter segments API - changelog: 2.0.3 (2026-11-02) {#203}",
@@ -8072,6 +8142,11 @@
       "path": "docs/changelogs/sdks/client-fleet-management/index.md"
     },
     {
+      "name": "Fleet management - changelog: 1.1.7 (2026-12-14) {#117}",
+      "description": "Patch changes",
+      "path": "docs/changelogs/sdks/client-fleet-management/1-1-7-2026-12-14-117.md"
+    },
+    {
       "name": "Fleet management - changelog: 1.1.6 (2026-10-22) {#116}",
       "description": "Patch changes",
       "path": "docs/changelogs/sdks/client-fleet-management/1-1-6-2026-10-22-116.md"
@@ -8150,6 +8225,11 @@
       "name": "Hub - changelog",
       "description": "@dynatrace-sdk/client-hub",
       "path": "docs/changelogs/sdks/client-hub/index.md"
+    },
+    {
+      "name": "Hub - changelog: 2.1.2 (2026-12-14) {#212}",
+      "description": "Patch changes",
+      "path": "docs/changelogs/sdks/client-hub/2-1-2-2026-12-14-212.md"
     },
     {
       "name": "Hub - changelog: 2.1.1 (2026-10-20) {#211}",
@@ -8372,6 +8452,11 @@
       "path": "docs/changelogs/sdks/client-iam/index.md"
     },
     {
+      "name": "Identity and access management - changelog: 1.1.2 (2026-12-14) {#112}",
+      "description": "Patch changes",
+      "path": "docs/changelogs/sdks/client-iam/1-1-2-2026-12-14-112.md"
+    },
+    {
       "name": "Identity and access management - changelog: 1.1.1 (2026-10-20) {#111}",
       "description": "Patch changes",
       "path": "docs/changelogs/sdks/client-iam/1-1-1-2026-10-20-111.md"
@@ -8390,6 +8475,11 @@
       "name": "Notification - changelog",
       "description": "@dynatrace-sdk/client-notification",
       "path": "docs/changelogs/sdks/client-notification/index.md"
+    },
+    {
+      "name": "Notification - changelog: 3.0.1 (2026-12-14) {#301}",
+      "description": "Patch changes",
+      "path": "docs/changelogs/sdks/client-notification/3-0-1-2026-12-14-301.md"
     },
     {
       "name": "Notification - changelog: 3.0.0 (2026-12-09) {#300}",
@@ -8582,6 +8672,11 @@
       "path": "docs/changelogs/sdks/client-notification-v2/index.md"
     },
     {
+      "name": "Notification v2 - changelog: 3.0.1 (2026-12-14) {#301}",
+      "description": "Patch changes",
+      "path": "docs/changelogs/sdks/client-notification-v2/3-0-1-2026-12-14-301.md"
+    },
+    {
       "name": "Notification v2 - changelog: 3.0.0 (2026-12-02) {#300}",
       "description": "Major changes; Minor changes; Patch changes",
       "path": "docs/changelogs/sdks/client-notification-v2/3-0-0-2026-12-02-300.md"
@@ -8710,6 +8805,11 @@
       "name": "Platform management - changelog",
       "description": "@dynatrace-sdk/client-platform-management-service",
       "path": "docs/changelogs/sdks/client-platform-management-service/index.md"
+    },
+    {
+      "name": "Platform management - changelog: 1.9.2 (2026-12-14) {#192}",
+      "description": "Patch changes",
+      "path": "docs/changelogs/sdks/client-platform-management-service/1-9-2-2026-12-14-192.md"
     },
     {
       "name": "Platform management - changelog: 1.9.1 (2026-10-20) {#191}",
@@ -8892,6 +8992,11 @@
       "path": "docs/changelogs/sdks/client-resource-store/index.md"
     },
     {
+      "name": "Grail resource store API - changelog: 2.0.1 (2026-12-14) {#201}",
+      "description": "Patch changes",
+      "path": "docs/changelogs/sdks/client-resource-store/2-0-1-2026-12-14-201.md"
+    },
+    {
       "name": "Grail resource store API - changelog: 2.0.0 (2026-11-10) {#200}",
       "description": "Major changes; Patch changes",
       "path": "docs/changelogs/sdks/client-resource-store/2-0-0-2026-11-10-200.md"
@@ -8922,6 +9027,11 @@
       "path": "docs/changelogs/sdks/client-service-level-objectives/index.md"
     },
     {
+      "name": "Service-Level objectives - changelog: 1.1.2 (2026-12-14) {#112}",
+      "description": "Patch changes",
+      "path": "docs/changelogs/sdks/client-service-level-objectives/1-1-2-2026-12-14-112.md"
+    },
+    {
       "name": "Service-Level objectives - changelog: 1.1.1 (2026-10-20) {#111}",
       "description": "Patch changes",
       "path": "docs/changelogs/sdks/client-service-level-objectives/1-1-1-2026-10-20-111.md"
@@ -8940,6 +9050,11 @@
       "name": "Settings - changelog",
       "description": "@dynatrace-sdk/client-settings",
       "path": "docs/changelogs/sdks/client-settings/index.md"
+    },
+    {
+      "name": "Settings - changelog: 2.2.1 (2026-12-14) {#221}",
+      "description": "Patch changes",
+      "path": "docs/changelogs/sdks/client-settings/2-2-1-2026-12-14-221.md"
     },
     {
       "name": "Settings - changelog: 2.2.0 (2026-11-18) {#220}",
@@ -9005,6 +9120,11 @@
       "name": "State - changelog",
       "description": "@dynatrace-sdk/client-state",
       "path": "docs/changelogs/sdks/client-state/index.md"
+    },
+    {
+      "name": "State - changelog: 1.11.2 (2026-12-14) {#1112}",
+      "description": "Patch changes",
+      "path": "docs/changelogs/sdks/client-state/1-11-2-2026-12-14-1112.md"
     },
     {
       "name": "State - changelog: 1.11.1 (2026-10-20) {#1111}",

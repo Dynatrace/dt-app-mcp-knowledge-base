@@ -156,6 +156,7 @@ An effective settings value.
 | Name             | Type                                  | Description                                                                                                                        |
 | ---------------- | ------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
 | classicOrigin    | string                                | The origin of the settings value in a classic format. Either a scope or **default**.<br /><br />**Example:** `environment`         |
+| dtSpace          | string                                | The space the object is assigned to.<br /><br />**Example:** `myspace`                                                             |
 | modificationInfo | [ModificationInfo](#modificationinfo) | Modification information about the setting.                                                                                        |
 | origin           | string                                | The origin of the settings value. Either a scope or **default**.<br /><br />**Example:** `environment`                             |
 | schemaId         | string                                | The schema on which the object is based.<br /><br />**Example:** `jira-connection`                                                 |
@@ -288,6 +289,14 @@ Error object for an incomplete response
 | minLength       | number   | For `type` = `LENGTH` and string values.           |
 | type (required) | "LENGTH" | Type also defines which properties are available.  |
 
+### MaxObjectCountMultiScopeConstraint
+
+| Name                      | Type                               | Description                                                             |
+| ------------------------- | ---------------------------------- | ----------------------------------------------------------------------- |
+| customMessage             | string                             | Message to be displayed if constraint is violated.                      |
+| maxObjectCount (required) | number                             | For `type` = `MULTI_SCOPE_MAX_OBJECT_COUNT`<br /><br />**Minimum:** `0` |
+| type (required)           | "MULTI_SCOPE_MAX_OBJECT_COUNT" | Type also defines which properties are available.                       |
+
 ### MetaData
 
 **type**: Record\<string, string>
@@ -296,24 +305,24 @@ Error object for an incomplete response
 
 Modification information about the setting.
 
-| Name               | Type   | Description                                                                                                                                  |
-| ------------------ | ------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| createdBy          | string | The unique identifier of the user who created the setting.<br /><br />**Example:** `fab17b7a-2eb2-4c95-b818-743d94be2c30`                    |
-| createdTime        | Date   | Timestamp when the setting was created in ISO 8601 format (yyyy-MM-dd'T'HH:mm:ss.SSS'Z')                                                     |
-| lastModifiedBy     | string | The unique identifier of the user who performed the most recent modification.<br /><br />**Example:** `fab17b7a-2eb2-4c95-b818-743d94be2c30` |
-| lastModifiedReason | string | The reason for the most recent modification, if available.                                                                                   |
-| lastModifiedTime   | Date   | Timestamp when the setting was last modified in ISO 8601 format (yyyy-MM-dd'T'HH:mm:ss.SSS'Z')                                               |
+| Name               | Type   | Description                                                                                                                                                                     |
+| ------------------ | ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| createdBy          | string | The unique identifier of the user who created the setting.<br /><br />**Example:** `fab17b7a-2eb2-4c95-b818-743d94be2c30`                                                       |
+| createdTime        | Date   | Timestamp when the setting was created in ISO 8601 format (yyyy-MM-dd'T'HH:mm:ss.SSS'Z')                                                                                        |
+| lastModifiedBy     | string | The unique identifier of the user who performed the most recent modification.<br /><br />**Example:** `fab17b7a-2eb2-4c95-b818-743d94be2c30`                                    |
+| lastModifiedReason | string | The reason for the most recent modification, if available.                                                                                                                      |
+| lastModifiedTime   | Date   | Timestamp when the setting was last modified in ISO 8601 format (yyyy-MM-dd'T'HH:mm:ss.SSS'Z'). Internal migrations also change the timestamp, not only modifications by users. |
 
 ### ModificationInfoHistory
 
 Modification information about the setting.
 
-| Name               | Type   | Description                                                                                                                      |
-| ------------------ | ------ | -------------------------------------------------------------------------------------------------------------------------------- |
-| lastModifiedBy     | string | The unique identifier of the user who performed the modification.<br /><br />**Example:** `fab17b7a-2eb2-4c95-b818-743d94be2c30` |
-| lastModifiedReason | string | The reason for the modification, if available.                                                                                   |
-| lastModifiedTime   | Date   | Timestamp when the setting was modified in ISO 8601 format (yyyy-MM-dd'T'HH:mm:ss.SSS'Z')                                        |
-| lastModifiedToken  | string | The token id of the modification, if applicable.                                                                                 |
+| Name               | Type   | Description                                                                                                                                                                |
+| ------------------ | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| lastModifiedBy     | string | The unique identifier of the user who performed the modification.<br /><br />**Example:** `fab17b7a-2eb2-4c95-b818-743d94be2c30`                                           |
+| lastModifiedReason | string | The reason for the modification, if available.                                                                                                                             |
+| lastModifiedTime   | Date   | Timestamp when the setting was modified in ISO 8601 format (yyyy-MM-dd'T'HH:mm:ss.SSS'Z'). Internal migrations also change the timestamp, not only modifications by users. |
+| lastModifiedToken  | string | The token id of the modification, if applicable.                                                                                                                           |
 
 ### Modifications
 
@@ -519,6 +528,8 @@ The diff between two revisions.
 | Name                        | Type                                                          | Description                                                                                   |
 | --------------------------- | ------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
 | appId                       | string                                                        | The id of the app which changed the settings object.                                          |
+| dtSpaceAfter                | string                                                        | The new value of the changed dt.space.                                                        |
+| dtSpaceBefore               | string                                                        | The previous value of the changed dt.space.                                                   |
 | jsonAfter                   | string                                                        | The new value of the changed settings value or null if the value has been deleted.            |
 | jsonBefore                  | string                                                        | The previous value of the changed settings value or null if the value has been newly created. |
 | jsonPatch                   | null \| Array\<[JsonPatch](#jsonpatch)>                       | The JSON Patch for this value. May be null if the diff type isn't UPDATE.                     |
@@ -596,6 +607,7 @@ A settings object.
 | Name                | Type                                  | Description                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | ------------------- | ------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | classicScope        | string                                | The classic scope that the object targets. For more details, see [Dynatrace Documentation](https://dt-url.net/ky03459).                                                                                                                                                                                                                                                                                                       |
+| dtSpace             | string                                | The space the object is assigned to.<br /><br />**Example:** `myspace`                                                                                                                                                                                                                                                                                                                                                        |
 | externalId          | string                                | The externalId of the object.<br /><br />**Example:** `myExternalId`                                                                                                                                                                                                                                                                                                                                                          |
 | modificationInfo    | [ModificationInfo](#modificationinfo) | Modification information about the setting.                                                                                                                                                                                                                                                                                                                                                                                   |
 | objectId (required) | string                                | The ID of the settings object.<br /><br />**Example:** `Y2ktaGdyb3VwLTEyMythZjhjOThlOS0wN2I0LTMyMGEtOTQzNi02NTEyMmVlNWY4NGQ=`                                                                                                                                                                                                                                                                                                 |
@@ -613,15 +625,16 @@ A settings object.
 
 Configuration of a new settings object.
 
-| Name                | Type                                     | Description                                                                                                                                                                                                      |
-| ------------------- | ---------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| externalId          | string                                   | External id for upserts.<br /><br />**Example:** `myExternalId`                                                                                                                                                  |
-| insertNeighbor      | string                                   | The position of the new object based on the objectId of the neighbor. Only for insertPosition `after`and `before`<br /><br />**Example:** `Y2ktaGdyb3VwLTEyMythZjhjOThlOS0wN2I0LTMyMGEtOTQzNi02NTEyMmVlNWY4NGQ=` |
-| insertPosition      | "first" \| "last" \| "after" \| "before" |                                                                                                                                                                                                                  |
-| schemaId (required) | string                                   | The schema on which the object is based.<br /><br />**Example:** `jira-connection`                                                                                                                               |
-| schemaVersion       | string                                   | The version of the schema on which the object is based.<br /><br />**Example:** `1.0`                                                                                                                            |
-| scope (required)    | string                                   | The scope of the settings object.<br /><br />**Example:** `environment`                                                                                                                                          |
-| value (required)    | [SettingsValue](#settingsvalue)          | The value of the setting. It defines the actual values of settings' parameters. The actual content depends on the object's schema.                                                                               |
+| Name                | Type                                     | Description                                                                                                                                                                                                                                                                |
+| ------------------- | ---------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| dtSpace             | null \| string                           | The space this object should be assigned to. Only for environment-scoped and space-aware settings. If you leave out the property, the current space assignment doesn't change. If you set it to `null`, the space assignment is removed.<br /><br />**Example:** `myspace` |
+| externalId          | string                                   | External id for upserts.<br /><br />**Example:** `myExternalId`                                                                                                                                                                                                            |
+| insertNeighbor      | string                                   | The position of the new object based on the objectId of the neighbor. Only for insertPosition `after`and `before`<br /><br />**Example:** `Y2ktaGdyb3VwLTEyMythZjhjOThlOS0wN2I0LTMyMGEtOTQzNi02NTEyMmVlNWY4NGQ=`                                                           |
+| insertPosition      | "first" \| "last" \| "after" \| "before" |                                                                                                                                                                                                                                                                            |
+| schemaId (required) | string                                   | The schema on which the object is based.<br /><br />**Example:** `jira-connection`                                                                                                                                                                                         |
+| schemaVersion       | string                                   | The version of the schema on which the object is based.<br /><br />**Example:** `1.0`                                                                                                                                                                                      |
+| scope (required)    | string                                   | The scope of the settings object.<br /><br />**Example:** `environment`                                                                                                                                                                                                    |
+| value (required)    | [SettingsValue](#settingsvalue)          | The value of the setting. It defines the actual values of settings' parameters. The actual content depends on the object's schema.                                                                                                                                         |
 
 ### SettingsObjectResponse
 
@@ -662,13 +675,14 @@ The summaries of the child properties by their name.
 
 An update of a settings object.
 
-| Name             | Type                                     | Description                                                                                                                                                                                                      |
-| ---------------- | ---------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| externalId       | string                                   | External identifier for the object being updated                                                                                                                                                                 |
-| insertNeighbor   | string                                   | The position of the new object based on the objectId of the neighbor. Only for insertPosition `after`and `before`<br /><br />**Example:** `Y2ktaGdyb3VwLTEyMythZjhjOThlOS0wN2I0LTMyMGEtOTQzNi02NTEyMmVlNWY4NGQ=` |
-| insertPosition   | "first" \| "last" \| "after" \| "before" |                                                                                                                                                                                                                  |
-| schemaVersion    | string                                   | The version of the schema on which the object is based.<br /><br />**Example:** `1.0.0`                                                                                                                          |
-| value (required) | [SettingsValue](#settingsvalue)          | The value of the setting. It defines the actual values of settings' parameters. The actual content depends on the object's schema.                                                                               |
+| Name             | Type                                     | Description                                                                                                                                                                                                                                                                |
+| ---------------- | ---------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| dtSpace          | null \| string                           | The space this object should be assigned to. Only for environment-scoped and space-aware settings. If you leave out the property, the current space assignment doesn't change. If you set it to `null`, the space assignment is removed.<br /><br />**Example:** `myspace` |
+| externalId       | string                                   | External identifier for the object being updated                                                                                                                                                                                                                           |
+| insertNeighbor   | string                                   | The position of the new object based on the objectId of the neighbor. Only for insertPosition `after`and `before`<br /><br />**Example:** `Y2ktaGdyb3VwLTEyMythZjhjOThlOS0wN2I0LTMyMGEtOTQzNi02NTEyMmVlNWY4NGQ=`                                                           |
+| insertPosition   | "first" \| "last" \| "after" \| "before" |                                                                                                                                                                                                                                                                            |
+| schemaVersion    | string                                   | The version of the schema on which the object is based.<br /><br />**Example:** `1.0.0`                                                                                                                                                                                    |
+| value (required) | [SettingsValue](#settingsvalue)          | The value of the setting. It defines the actual values of settings' parameters. The actual content depends on the object's schema.                                                                                                                                         |
 
 ### SettingsObjectsList
 
@@ -836,4 +850,4 @@ optional generic set of context data
 
 ### SchemaConstraint
 
-**type**: [UniqueSchemaPropertiesConstraint](#uniqueschemapropertiesconstraint) | [UniqueMultiScopeSchemaPropertiesConstraint](#uniquemultiscopeschemapropertiesconstraint) | [CustomSchemaValidatorReferenceConstraint](#customschemavalidatorreferenceconstraint) | [ByteSizeLimitConstraint](#bytesizelimitconstraint)
+**type**: [UniqueSchemaPropertiesConstraint](#uniqueschemapropertiesconstraint) | [UniqueMultiScopeSchemaPropertiesConstraint](#uniquemultiscopeschemapropertiesconstraint) | [CustomSchemaValidatorReferenceConstraint](#customschemavalidatorreferenceconstraint) | [ByteSizeLimitConstraint](#bytesizelimitconstraint) | [MaxObjectCountMultiScopeConstraint](#maxobjectcountmultiscopeconstraint)

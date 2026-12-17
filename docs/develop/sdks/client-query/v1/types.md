@@ -194,7 +194,7 @@ The possible type of a field in DQL.
 
 | Name            | Type                                                                                                                                                                                                    |
 | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| type (required) | "string" \| "boolean" \| "undefined" \| "binary" \| "double" \| "long" \| "timestamp" \| "timeframe" \| "duration" \| "ip_address" \| "geo_point" \| "array" \| "record" \| "uid" \| "smartscape_id" |
+| type (required) | "string" \| "boolean" \| "undefined" \| "double" \| "long" \| "timestamp" \| "timeframe" \| "duration" \| "binary" \| "ip_address" \| "geo_point" \| "array" \| "record" \| "uid" \| "smartscape_id" |
 | types           | Array\<[RangedFieldTypes](#rangedfieldtypes)>                                                                                                                                                           |
 
 ### FilterSegment

@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/dynatrace/dt-app-mcp-knowledge-base/main/schemas/meta.schema.json",
-  "generatedAt": "2026-12-12T03:29:35.290Z",
+  "generatedAt": "2026-12-17T03:22:32.231Z",
   "sources": [
     {
       "url": "https://developer.dynatrace.com/blog.md",
@@ -1534,10 +1534,11 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-app-engine-edge-connect.md",
-      "downloadHash": "fc6cb954c3a464bd58323115ff7cca5b2bdcc5a8314761e2685d801a6588e05e",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "3660ab2f992fbf0271a648941182a6ce1187c7da5829f4e165ace1990f367250",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-app-engine-edge-connect/index.md",
+        "docs/changelogs/sdks/client-app-engine-edge-connect/1-7-2-2026-12-14-172.md",
         "docs/changelogs/sdks/client-app-engine-edge-connect/1-7-1-2026-10-20-171.md",
         "docs/changelogs/sdks/client-app-engine-edge-connect/1-7-0-2026-09-10-170.md",
         "docs/changelogs/sdks/client-app-engine-edge-connect/1-6-9-2025-09-05-169.md",
@@ -1571,10 +1572,11 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-app-engine-registry.md",
-      "downloadHash": "2ba6cfb8344662166c568ffb3159888f6f593a637327794b8a1cd7024dc32121",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "e3fbcbf030f8e661271dde274ba1f1cbb01ce8db9b5c9045c9afff9cc1936462",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-app-engine-registry/index.md",
+        "docs/changelogs/sdks/client-app-engine-registry/5-1-1-2026-12-14-511.md",
         "docs/changelogs/sdks/client-app-engine-registry/5-1-0-2026-11-16-510.md",
         "docs/changelogs/sdks/client-app-engine-registry/5-0-0-2026-11-04-500.md",
         "docs/changelogs/sdks/client-app-engine-registry/4-0-1-2026-10-20-401.md",
@@ -1634,10 +1636,11 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-app-settings-v2.md",
-      "downloadHash": "887fdb3b5ba03ebc4ee130ed54da1c1443d49990e8cc30210b9e86a3ed88144f",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "c5947069e778d79a7fa9d8ed8d44a2a7840da759d5be9c498945b621406ce29e",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-app-settings-v2/index.md",
+        "docs/changelogs/sdks/client-app-settings-v2/1-3-4-2026-12-14-134.md",
         "docs/changelogs/sdks/client-app-settings-v2/1-3-3-2026-11-16-133.md",
         "docs/changelogs/sdks/client-app-settings-v2/1-3-2-2026-10-20-132.md",
         "docs/changelogs/sdks/client-app-settings-v2/1-3-1-2026-10-02-131.md",
@@ -1664,10 +1667,11 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-app-settings.md",
-      "downloadHash": "28d26af0900c0d3208bd8c200dce9ce2f6cd20e90ab0318f0356c7694d5c60e1",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "e86f60f225c515844f1d07fa86ac485e197f6c6b6c3ca4b8682e8f880654cecc",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-app-settings/index.md",
+        "docs/changelogs/sdks/client-app-settings/1-10-2-2026-12-14-1102.md",
         "docs/changelogs/sdks/client-app-settings/1-10-1-2026-10-20-1101.md",
         "docs/changelogs/sdks/client-app-settings/1-10-0-2026-09-10-1100.md",
         "docs/changelogs/sdks/client-app-settings/1-9-8-2025-09-05-198.md",
@@ -1714,8 +1718,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-automation.md",
-      "downloadHash": "f6e2631539ccf2ae1571f304a072f33d0ddba85e8d6c8cc2390915dc5e468237",
-      "downloadedAt": "2026-12-10T03:31:57.975Z",
+      "downloadHash": "750850287b2a03ae6798a852550b569ba7e9fb7a103f36c44ba2b355fb109db4",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-automation/index.md",
         "docs/changelogs/sdks/client-automation/minor-changes.md"
@@ -1723,10 +1727,11 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-bucket-management.md",
-      "downloadHash": "b91013e8b3b9d0a4b525e8e10e36227ecfad6b48d2fed0264029977243793640",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "905b817704375fd6c2358873bde3c72f82045ed9c45fc2869c1fc1f8b0efc1b0",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-bucket-management/index.md",
+        "docs/changelogs/sdks/client-bucket-management/3-8-4-2026-12-14-384.md",
         "docs/changelogs/sdks/client-bucket-management/3-8-3-2026-11-02-383.md",
         "docs/changelogs/sdks/client-bucket-management/3-8-2-2026-10-20-382.md",
         "docs/changelogs/sdks/client-bucket-management/3-8-1-2026-09-10-381.md",
@@ -1778,10 +1783,11 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-classic-environment-v1.md",
-      "downloadHash": "1502b33a3fc9ad4df2385f17e253b26e3b3f57f931815e10215f4648d6d91dcd",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "26fdde414e58cb88aa90807859b6542783ca6f55e40a505a263df82b34bf9c6b",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-classic-environment-v1/index.md",
+        "docs/changelogs/sdks/client-classic-environment-v1/3-0-2-2026-12-14-302.md",
         "docs/changelogs/sdks/client-classic-environment-v1/3-0-1-2026-10-20-301.md",
         "docs/changelogs/sdks/client-classic-environment-v1/3-0-0-2026-10-05-300.md",
         "docs/changelogs/sdks/client-classic-environment-v1/2-2-0-2026-09-10-220.md",
@@ -1828,10 +1834,12 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-classic-environment-v2.md",
-      "downloadHash": "5793cce8bd93bd0dc5dceeaeeb81964b92616dc6574c6a23ddb458273122419d",
-      "downloadedAt": "2026-12-11T03:31:10.083Z",
+      "downloadHash": "fa750dded8d5418ca3dc54fad026a1f48ee207172d53310ca76b32d041668a19",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-classic-environment-v2/index.md",
+        "docs/changelogs/sdks/client-classic-environment-v2/12-1-0-2026-12-15-1210.md",
+        "docs/changelogs/sdks/client-classic-environment-v2/12-0-1-2026-12-14-1201.md",
         "docs/changelogs/sdks/client-classic-environment-v2/12-0-0-2026-12-10-1200.md",
         "docs/changelogs/sdks/client-classic-environment-v2/11-1-0-2026-10-30-1110.md",
         "docs/changelogs/sdks/client-classic-environment-v2/11-0-1-2026-10-20-1101.md",
@@ -1917,10 +1925,12 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-credential-vault.md",
-      "downloadHash": "a5d1b7e54b7e7f3487388c205c2fb6501fe41de4e887949bc66cae6aca69e619",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "6c69e19f1a714406e2bd9692b9dcb4c47e553cd81c98d8aef8f6c45229062724",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-credential-vault/index.md",
+        "docs/changelogs/sdks/client-credential-vault/1-2-0-2026-12-15-120.md",
+        "docs/changelogs/sdks/client-credential-vault/1-1-3-2026-12-14-113.md",
         "docs/changelogs/sdks/client-credential-vault/1-1-2-2026-10-20-112.md",
         "docs/changelogs/sdks/client-credential-vault/1-1-1-2026-09-10-111.md",
         "docs/changelogs/sdks/client-credential-vault/1-1-0-2026-09-01-110.md",
@@ -1930,10 +1940,11 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-davis-analyzers.md",
-      "downloadHash": "49ab60da9c0f8f2f186068ab8f6d26f4943da20b1a6d392b8e08130c9e4ced8c",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "33737ff28383a1a233926bea579e308b3d62d47b890e015856d59de54a0ab894",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-davis-analyzers/index.md",
+        "docs/changelogs/sdks/client-davis-analyzers/1-13-3-2026-12-14-1133.md",
         "docs/changelogs/sdks/client-davis-analyzers/1-13-2-2026-10-20-1132.md",
         "docs/changelogs/sdks/client-davis-analyzers/1-13-1-2026-09-10-1131.md",
         "docs/changelogs/sdks/client-davis-analyzers/1-13-0-2026-08-27-1130.md",
@@ -1979,10 +1990,11 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-document.md",
-      "downloadHash": "270afc43e3c21f6efa5a4c007e5abe5555b285123310ee8602036f53b78e79b3",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "043ae76f671b0766b97af76582c050be91ccd0a410d89ae5a3fe3da0f8ea5b64",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-document/index.md",
+        "docs/changelogs/sdks/client-document/1-36-1-2026-12-14-1361.md",
         "docs/changelogs/sdks/client-document/1-36-0-2026-11-03-1360.md",
         "docs/changelogs/sdks/client-document/1-35-2-2026-10-20-1352.md",
         "docs/changelogs/sdks/client-document/1-35-1-2026-09-10-1351.md",
@@ -2062,10 +2074,11 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-extensions-v2.md",
-      "downloadHash": "fee9ce5f66be384b0ab9ff429a37cda54925ca37c4c83da4583e22e78f099e39",
-      "downloadedAt": "2026-11-25T03:27:30.657Z",
+      "downloadHash": "6dad415352d2c4b84aecd3d69076478642c84485cbc6d7a9e72522c6a4ed6ae5",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-extensions-v2/index.md",
+        "docs/changelogs/sdks/client-extensions-v2/3-8-1-2026-12-14-381.md",
         "docs/changelogs/sdks/client-extensions-v2/3-8-0-2026-11-23-380.md",
         "docs/changelogs/sdks/client-extensions-v2/3-7-0-2026-11-10-370.md",
         "docs/changelogs/sdks/client-extensions-v2/3-6-0-2026-10-28-360.md",
@@ -2087,10 +2100,11 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-filter-segment-management.md",
-      "downloadHash": "b11b55c2e55dc9e47f776b78583762acc8f28a749dafbfbc597a4bae762a57b1",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "b6469a8f5b4a04646446120c0ba2d3bb19500da92e35917f4d8697ae4867fea7",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-filter-segment-management/index.md",
+        "docs/changelogs/sdks/client-filter-segment-management/2-0-4-2026-12-14-204.md",
         "docs/changelogs/sdks/client-filter-segment-management/2-0-3-2026-11-02-203.md",
         "docs/changelogs/sdks/client-filter-segment-management/2-0-2-2026-10-20-202.md",
         "docs/changelogs/sdks/client-filter-segment-management/2-0-1-2026-09-10-201.md",
@@ -2124,10 +2138,11 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-fleet-management.md",
-      "downloadHash": "41e84d339f02b019a36b025c60caf772cf291bd14629a557af3f6bd66a2410db",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "fbcf6166066a4bb7b3135fce3cebaaafc163b8405c325695d58580e111dc099a",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-fleet-management/index.md",
+        "docs/changelogs/sdks/client-fleet-management/1-1-7-2026-12-14-117.md",
         "docs/changelogs/sdks/client-fleet-management/1-1-6-2026-10-22-116.md",
         "docs/changelogs/sdks/client-fleet-management/1-1-5-2026-10-20-115.md",
         "docs/changelogs/sdks/client-fleet-management/1-1-4-2026-10-20-114.md",
@@ -2147,10 +2162,11 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-hub.md",
-      "downloadHash": "03c6ea013cbebb9b51ce05944c1ec22c092d4d801bf9ab5014451dffc2370afb",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "562e9caff78c8f0bcd99d6881675b83c378071f210bd866753bc4863b06ddab7",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-hub/index.md",
+        "docs/changelogs/sdks/client-hub/2-1-2-2026-12-14-212.md",
         "docs/changelogs/sdks/client-hub/2-1-1-2026-10-20-211.md",
         "docs/changelogs/sdks/client-hub/2-1-0-2026-09-10-210.md",
         "docs/changelogs/sdks/client-hub/2-0-0-2026-04-20-200.md",
@@ -2198,10 +2214,11 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-iam.md",
-      "downloadHash": "f884d5edd972bb256c1571b493812a017829060ff662026730e1e7157445d5a2",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "94d577614f65070715e697423fa3cd586d6e0f00714457e832df000bf581fc7f",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-iam/index.md",
+        "docs/changelogs/sdks/client-iam/1-1-2-2026-12-14-112.md",
         "docs/changelogs/sdks/client-iam/1-1-1-2026-10-20-111.md",
         "docs/changelogs/sdks/client-iam/1-1-0-2026-09-10-110.md",
         "docs/changelogs/sdks/client-iam/1-0-0-2026-02-11-100.md"
@@ -2209,10 +2226,11 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-notification-v2.md",
-      "downloadHash": "c56516e67b76d68b583f90405198c006200a305b44fcbdb59b3fa86c3d35c5e4",
-      "downloadedAt": "2026-12-03T03:34:25.821Z",
+      "downloadHash": "c160b55194888f6a3cbd986c30f4ee9b76487b16be5de0f2867ea37321419cf9",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-notification-v2/index.md",
+        "docs/changelogs/sdks/client-notification-v2/3-0-1-2026-12-14-301.md",
         "docs/changelogs/sdks/client-notification-v2/3-0-0-2026-12-02-300.md",
         "docs/changelogs/sdks/client-notification-v2/2-7-1-2026-10-20-271.md",
         "docs/changelogs/sdks/client-notification-v2/2-7-0-2026-09-30-270.md",
@@ -2242,10 +2260,11 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-notification.md",
-      "downloadHash": "3354aff6810e7c72326bb542cd380857d784952c6d66a7e23682a35a3454202c",
-      "downloadedAt": "2026-12-10T03:31:57.975Z",
+      "downloadHash": "8c908cab45f84f0e1408e90799f19f0a16bc81dbe414e9639c4b48c81f0385af",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-notification/index.md",
+        "docs/changelogs/sdks/client-notification/3-0-1-2026-12-14-301.md",
         "docs/changelogs/sdks/client-notification/3-0-0-2026-12-09-300.md",
         "docs/changelogs/sdks/client-notification/2-10-1-2026-10-20-2101.md",
         "docs/changelogs/sdks/client-notification/2-10-0-2026-09-24-2100.md",
@@ -2287,10 +2306,11 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-platform-management-service.md",
-      "downloadHash": "2c764061e0ade932241fe1fd1be8bd8489b811ae847bf520c1ee49b62368c673",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "11e4d532a752244b1cb8bbb03e0d11060372e3c3f2b10862965ae2af0adf041c",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-platform-management-service/index.md",
+        "docs/changelogs/sdks/client-platform-management-service/1-9-2-2026-12-14-192.md",
         "docs/changelogs/sdks/client-platform-management-service/1-9-1-2026-10-20-191.md",
         "docs/changelogs/sdks/client-platform-management-service/1-9-0-2026-08-03-190.md",
         "docs/changelogs/sdks/client-platform-management-service/1-8-1-2026-06-22-181.md",
@@ -2328,8 +2348,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-query.md",
-      "downloadHash": "153dfb03769ef06947a25dfbf10ad3a964a86f7d28570902a6fbdf9becf3acbb",
-      "downloadedAt": "2026-11-25T03:27:30.657Z",
+      "downloadHash": "74ae58d26706e8528d7f01188d3264e570c37252f40aaa2e60669ee471484d1f",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-query/index.md",
         "docs/changelogs/sdks/client-query/enriched-autocomplete-suggestion-parts.md"
@@ -2337,10 +2357,11 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-resource-store.md",
-      "downloadHash": "5c8cf2f5a718f735acb968f3440500bda230483278509ca38af0b3ee0cd0887d",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "6e83cf11e1ad0da20c469f76b20bc425301a9fcb9aebd8445c721a62e23dd23d",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-resource-store/index.md",
+        "docs/changelogs/sdks/client-resource-store/2-0-1-2026-12-14-201.md",
         "docs/changelogs/sdks/client-resource-store/2-0-0-2026-11-10-200.md",
         "docs/changelogs/sdks/client-resource-store/1-2-1-2026-10-20-121.md",
         "docs/changelogs/sdks/client-resource-store/1-2-0-2026-09-22-120.md",
@@ -2350,10 +2371,11 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-service-level-objectives.md",
-      "downloadHash": "6108e4533b909f48df0d27657d7a4c3fe0a490c52f1277314dc819cef0d5b891",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "78139f58a6004b9c40499fe50b1329c1125912d1ea07e7925a7f106867197e73",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-service-level-objectives/index.md",
+        "docs/changelogs/sdks/client-service-level-objectives/1-1-2-2026-12-14-112.md",
         "docs/changelogs/sdks/client-service-level-objectives/1-1-1-2026-10-20-111.md",
         "docs/changelogs/sdks/client-service-level-objectives/1-1-0-2026-09-10-110.md",
         "docs/changelogs/sdks/client-service-level-objectives/1-0-0-2026-04-29-100.md"
@@ -2361,10 +2383,11 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-settings.md",
-      "downloadHash": "1860ed912c03bf52196b62f9fc35a8ca8c6deeb78c02ed75e49a07dcef8dc711",
-      "downloadedAt": "2026-11-22T03:25:18.875Z",
+      "downloadHash": "693e6725dcc2adf6947fd5bad4e4ba68c9b51a4b606cf751282742bc45947d05",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-settings/index.md",
+        "docs/changelogs/sdks/client-settings/2-2-1-2026-12-14-221.md",
         "docs/changelogs/sdks/client-settings/2-2-0-2026-11-18-220.md",
         "docs/changelogs/sdks/client-settings/2-1-0-2026-11-03-210.md",
         "docs/changelogs/sdks/client-settings/2-0-1-2026-10-20-201.md",
@@ -2381,10 +2404,11 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-state.md",
-      "downloadHash": "eec5bd2ece79c45f390b41fcfa314beb7f43a3afbf37fe00afbe93441c3df5b1",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "34c1e3fea595b618f63522685f2a0db6135a4920f2dbdb0a48c3c7b1453b9812",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-state/index.md",
+        "docs/changelogs/sdks/client-state/1-11-2-2026-12-14-1112.md",
         "docs/changelogs/sdks/client-state/1-11-1-2026-10-20-1111.md",
         "docs/changelogs/sdks/client-state/1-11-0-2026-09-10-1110.md",
         "docs/changelogs/sdks/client-state/1-10-0-2026-06-25-1100.md",
@@ -2437,8 +2461,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-synthetic.md",
-      "downloadHash": "846f23b162b1e690383a7771f7d719bcd4e13b469f0c833ccf6bed279bfba50d",
-      "downloadedAt": "2026-12-02T03:33:28.127Z",
+      "downloadHash": "3a6143b9fbe70c2741f8506d0e53d9d82eaddf5ea5509f744d47637a80dbf071",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-synthetic/index.md",
         "docs/changelogs/sdks/client-synthetic/release-notes.md"
@@ -13062,8 +13086,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/develop/sdks/client-classic-environment-v2/v12/enums.md",
-      "downloadHash": "f012d18a6d4c6bdb0dde4243518dacc3bce1b57d2e30ddb81ee2d27a499672c4",
-      "downloadedAt": "2026-12-11T03:31:10.083Z",
+      "downloadHash": "4d24930436029fd90e02bff5380931df91f9c3f2882022de70c04bbb5627874e",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/develop/sdks/client-classic-environment-v2/v12/enums/index.md",
         "docs/develop/sdks/client-classic-environment-v2/v12/enums/abstractcredentialsresponseelementscope.md",
@@ -13333,8 +13357,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/develop/sdks/client-classic-environment-v2/v12/types.md",
-      "downloadHash": "26b7bfb90c4cfed37869c29c1135e0a78d9bd322f52f1e67c4138048e6d5a44f",
-      "downloadedAt": "2026-12-11T03:31:10.083Z",
+      "downloadHash": "28a09cc5b65f8e59bb2ab7659e553de9a97a741264a89085b11c1cef6c3ec902",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/develop/sdks/client-classic-environment-v2/v12/types/index.md",
         "docs/develop/sdks/client-classic-environment-v2/v12/types/awskeybasedcredentialsdto.md",
@@ -18482,8 +18506,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/develop/sdks/client-credential-vault/v1.md",
-      "downloadHash": "026351a01f04e8247aa412b532bed2d4eccbaf7bf08b7fafbb8208a4d22eecdd",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "decc56ab7b2985251c1689221fb26a1acb5e92d0f6562bc23f1dc5ceb6f191c4",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/develop/sdks/client-credential-vault/v1/index.md",
         "docs/develop/sdks/client-credential-vault/v1/credentialvaultentriesclient.md",
@@ -18791,8 +18815,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/develop/sdks/client-query/v1.md",
-      "downloadHash": "54b60e126d7682939273f259b8540a63e3437cf3fc19fbaf1ed8cf7010d4c223",
-      "downloadedAt": "2026-11-27T03:25:58.322Z",
+      "downloadHash": "a5647d905316b2abfcac4bde93a4cef70554892ca379d2c096e97c31a51e3e73",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/develop/sdks/client-query/v1/index.md",
         "docs/develop/sdks/client-query/v1/queryassistanceclient.md",
@@ -18887,8 +18911,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/develop/sdks/client-settings/v2.md",
-      "downloadHash": "2e9908616c645c259558165bdf15c09958065ea8b67d313c88c2b0b8a6c53388",
-      "downloadedAt": "2026-12-01T03:35:55.051Z",
+      "downloadHash": "9931d605bbf1f4292ee3ebd4ab736d67a5aba9e527ebb47fc76cb6d5c42334a2",
+      "downloadedAt": "2026-12-17T03:22:32.231Z",
       "chunkPaths": [
         "docs/develop/sdks/client-settings/v2/index.md",
         "docs/develop/sdks/client-settings/v2/settingshistoryclient.md",
