@@ -932,6 +932,11 @@
       "path": "docs/changelogs/design-system/index.md"
     },
     {
+      "name": "Components changelog: 3.20.1 (2026-12-14) {#3201}",
+      "description": "Updates; Layouts; PageLayout",
+      "path": "docs/changelogs/design-system/components-changelog/3-20-1-2026-12-14-3201.md"
+    },
+    {
       "name": "Components changelog: 3.20.0 (2026-12-10) {#3200}",
       "description": "Agentic upgrade instructions",
       "path": "docs/changelogs/design-system/components-changelog/3-20-0-2026-12-10-3200.md"
@@ -3340,6 +3345,11 @@
       "name": "Design tokens changelog: 0.12.0 (2023-04-11) {#0120}",
       "description": "Colors",
       "path": "docs/changelogs/design-system/design-tokens-changelog/0-12-0-2023-04-11-0120.md"
+    },
+    {
+      "name": "Geo changelog: 4.3.1 (2026-12-14) {#431}",
+      "description": "Dependency updates",
+      "path": "docs/changelogs/design-system/geo-changelog/4-3-1-2026-12-14-431.md"
     },
     {
       "name": "Geo changelog: 4.3.0 (2026-12-10) {#430}",
@@ -18210,6 +18220,11 @@
       "name": "PageLayout - changelog",
       "description": "Use the PageLayout to structure app pages with persistent header, sidebar, content, and details panel slots, including responsive breakpoint handling and resizable panels.",
       "path": "docs/design/components/layouts/page-layout/changelog/index.md"
+    },
+    {
+      "name": "PageLayout - changelog: 3.20.1 (2026-12-14) {#3201}",
+      "description": "Updates",
+      "path": "docs/design/components/layouts/page-layout/changelog/3-20-1-2026-12-14-3201.md"
     },
     {
       "name": "PageLayout - changelog: 3.20.0 (2026-12-10) {#3200}",
