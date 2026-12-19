@@ -1,5 +1,18 @@
 @dynatrace-sdk/client-synthetic
 
+## 5.0.0 (2026-12-16) \{#500}
+
+### Major changes
+
+- BREAKING: Change `SyntheticLocationsClient.addLocation` to accept the new `SyntheticPrivateLocationRequest` body instead of `SyntheticPrivateLocationDto`. The request type has no response-only fields (`id`, `countryName`, `regionName`, `geoLocationId`, `nodeNames`), and its `type` is `'CLUSTER' | 'PRIVATE'`. `nodes` is optional. Build the body as a `SyntheticPrivateLocationRequest`.
+- BREAKING: Remove `WEBFORM` from `AuthenticationDto.type` and remove the `AuthenticationDtoType.Webform` enum member. Remove any code that sets or checks it.
+
+### Minor changes
+
+- Add the `SyntheticPrivateLocationRequest` type, plus its deprecated enum companions `SyntheticPrivateLocationRequestDeploymentType`, `…FipsMode`, `…NodeSize`, `…Status` and `…Type`.
+- Add the optional `trustedEvents` field to `BrowserMonitorConfigurationDto`.
+- Make `SyntheticPrivateLocationUpdateRequest.nodes` optional.
+
 ## 4.3.1 (2026-12-14) \{#431}
 
 ### Patch changes

@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/dynatrace/dt-app-mcp-knowledge-base/main/schemas/meta.schema.json",
-  "generatedAt": "2026-12-18T03:24:06.929Z",
+  "generatedAt": "2026-12-19T03:23:33.486Z",
   "sources": [
     {
       "url": "https://developer.dynatrace.com/blog.md",
@@ -357,9 +357,10 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/app-toolkit.md",
-      "downloadHash": "f149fac9c89e68e31dd24857719cdee52c2c2930a166f9df94d15c0dc5fd6bd7",
-      "downloadedAt": "2026-12-12T03:29:35.290Z",
+      "downloadHash": "d78b1feedeaf88fbc57e6077490892d66044da896dbaba021845b6b5f5440343",
+      "downloadedAt": "2026-12-19T03:23:33.486Z",
       "chunkPaths": [
+        "docs/changelogs/app-toolkit/1-24-0-2026-12-10-1240.md",
         "docs/changelogs/app-toolkit/1-23-0-2026-12-01-1230.md",
         "docs/changelogs/app-toolkit/1-22-0-2026-11-18-1220.md",
         "docs/changelogs/app-toolkit/1-21-0-2026-10-19-1210.md",
@@ -1729,10 +1730,11 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-bucket-management.md",
-      "downloadHash": "905b817704375fd6c2358873bde3c72f82045ed9c45fc2869c1fc1f8b0efc1b0",
-      "downloadedAt": "2026-12-17T03:22:32.231Z",
+      "downloadHash": "8a9a265ac0ecceafc6a5bf6f1b9c18c0c91d8d7d37bda283616e58fd38c30f57",
+      "downloadedAt": "2026-12-19T03:23:33.486Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-bucket-management/index.md",
+        "docs/changelogs/sdks/client-bucket-management/4-0-0-2026-12-17-400.md",
         "docs/changelogs/sdks/client-bucket-management/3-8-4-2026-12-14-384.md",
         "docs/changelogs/sdks/client-bucket-management/3-8-3-2026-11-02-383.md",
         "docs/changelogs/sdks/client-bucket-management/3-8-2-2026-10-20-382.md",
@@ -2463,8 +2465,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-synthetic.md",
-      "downloadHash": "3a6143b9fbe70c2741f8506d0e53d9d82eaddf5ea5509f744d47637a80dbf071",
-      "downloadedAt": "2026-12-17T03:22:32.231Z",
+      "downloadHash": "b2613ec051ebc0ab706ac1a95a8364e75d4a4eadfcaff50db690c585b351259e",
+      "downloadedAt": "2026-12-19T03:23:33.486Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-synthetic/index.md",
         "docs/changelogs/sdks/client-synthetic/release-notes.md"
@@ -10546,6 +10548,16 @@
         "docs/develop/sdks/client-bucket-management/v3/index.md",
         "docs/develop/sdks/client-bucket-management/v3/attention-this-operation-is-irreversible.md",
         "docs/develop/sdks/client-bucket-management/v3/attention-this-operation-is-irreversibly.md"
+      ]
+    },
+    {
+      "url": "https://developer.dynatrace.com/develop/sdks/client-bucket-management/v4.md",
+      "downloadHash": "8b3b5f56c1dc454f740b06df9fad8f485246339656a6e7b83c59590f209e3d0c",
+      "downloadedAt": "2026-12-19T03:23:33.486Z",
+      "chunkPaths": [
+        "docs/develop/sdks/client-bucket-management/v4/index.md",
+        "docs/develop/sdks/client-bucket-management/v4/attention-this-operation-is-irreversible.md",
+        "docs/develop/sdks/client-bucket-management/v4/attention-this-operation-is-irreversibly.md"
       ]
     },
     {
@@ -19010,6 +19022,21 @@
         "docs/develop/sdks/client-synthetic/v4/syntheticondemandmonitorexecutionsclient.md",
         "docs/develop/sdks/client-synthetic/v4/types.md",
         "docs/develop/sdks/client-synthetic/v4/enums.md"
+      ]
+    },
+    {
+      "url": "https://developer.dynatrace.com/develop/sdks/client-synthetic/v5.md",
+      "downloadHash": "d0502844c07a0c17a545192f2989d592faaff5072d7dea4d7a593e425cc18557",
+      "downloadedAt": "2026-12-19T03:23:33.486Z",
+      "chunkPaths": [
+        "docs/develop/sdks/client-synthetic/v5/index.md",
+        "docs/develop/sdks/client-synthetic/v5/syntheticconfigurationclient.md",
+        "docs/develop/sdks/client-synthetic/v5/syntheticlocationsclient.md",
+        "docs/develop/sdks/client-synthetic/v5/syntheticmonitorsclient.md",
+        "docs/develop/sdks/client-synthetic/v5/syntheticnodesclient.md",
+        "docs/develop/sdks/client-synthetic/v5/syntheticondemandmonitorexecutionsclient.md",
+        "docs/develop/sdks/client-synthetic/v5/types.md",
+        "docs/develop/sdks/client-synthetic/v5/enums.md"
       ]
     },
     {

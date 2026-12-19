@@ -437,6 +437,11 @@
       "path": "docs/changelogs/index.md"
     },
     {
+      "name": "Dynatrace App Toolkit changelog: 1.24.0 (2026-12-10) {#1240}",
+      "description": "Features; Bugfixes",
+      "path": "docs/changelogs/app-toolkit/1-24-0-2026-12-10-1240.md"
+    },
+    {
       "name": "Dynatrace App Toolkit changelog: 1.23.0 (2026-12-01) {#1230}",
       "description": "Features; Bugfixes",
       "path": "docs/changelogs/app-toolkit/1-23-0-2026-12-01-1230.md"
@@ -6375,6 +6380,11 @@
       "name": "Grail storage management API - changelog",
       "description": "@dynatrace-sdk/client-bucket-management",
       "path": "docs/changelogs/sdks/client-bucket-management/index.md"
+    },
+    {
+      "name": "Grail storage management API - changelog: 4.0.0 (2026-12-17) {#400}",
+      "description": "Major changes",
+      "path": "docs/changelogs/sdks/client-bucket-management/4-0-0-2026-12-17-400.md"
     },
     {
       "name": "Grail storage management API - changelog: 3.8.4 (2026-12-14) {#384}",
@@ -27615,6 +27625,21 @@
       "name": "Grail storage management API: V3:  ATTENTION - This operation is irreversibly",
       "description": "Truncate can be used to empty a bucket. This operation will remove the content of a given bucket.",
       "path": "docs/develop/sdks/client-bucket-management/v3/attention-this-operation-is-irreversibly.md"
+    },
+    {
+      "name": "Grail storage management API: V4",
+      "description": "This API allows you to manage storage for Grail. Data is organizied in buckets. To get familiar with the data model within Grail check the Grail data model documentation.",
+      "path": "docs/develop/sdks/client-bucket-management/v4/index.md"
+    },
+    {
+      "name": "Grail storage management API: V4:  ATTENTION - This operation is irreversible",
+      "description": "Delete can be used to delete a bucket. This operation will remove the content of a given bucket and then delete the bucket itself.",
+      "path": "docs/develop/sdks/client-bucket-management/v4/attention-this-operation-is-irreversible.md"
+    },
+    {
+      "name": "Grail storage management API: V4:  ATTENTION - This operation is irreversibly",
+      "description": "Truncate can be used to empty a bucket. This operation will remove the content of a given bucket.",
+      "path": "docs/develop/sdks/client-bucket-management/v4/attention-this-operation-is-irreversibly.md"
     },
     {
       "name": "Classic environment v1",
@@ -67520,6 +67545,46 @@
       "name": "Synthetic: V4: Enums",
       "description": "~~AuthenticationDtoInputType~~; Enum keys; ~~AuthenticationDtoType~~; Enum keys; ~~BaseWaitConditionDtoType~~; Enum keys; ~~BrowserMonitorRequestType~~; Enum keys; ~~BrowserMonitorResponseType~~; Enum…",
       "path": "docs/develop/sdks/client-synthetic/v4/enums.md"
+    },
+    {
+      "name": "Synthetic: V5",
+      "description": "Manage synthetic monitors, locations, nodes, and on-demand executions.",
+      "path": "docs/develop/sdks/client-synthetic/v5/index.md"
+    },
+    {
+      "name": "Synthetic: V5: syntheticConfigurationClient",
+      "description": "getConfiguration; Returns; Throws; updateConfiguration; Parameters; Returns; Throws",
+      "path": "docs/develop/sdks/client-synthetic/v5/syntheticconfigurationclient.md"
+    },
+    {
+      "name": "Synthetic: V5: syntheticLocationsClient",
+      "description": "addLocation; Parameters; Returns; Throws; getLocation; Parameters; Returns; Throws; getLocationDeploymentYaml; Parameters; Returns; Throws; getLocations; Parameters; Returns; Throws…",
+      "path": "docs/develop/sdks/client-synthetic/v5/syntheticlocationsclient.md"
+    },
+    {
+      "name": "Synthetic: V5: syntheticMonitorsClient",
+      "description": "createMonitor; Parameters; Returns; Throws; deleteMonitor; Parameters; Returns; Throws; getMonitor; Parameters; Returns; Throws; getMonitors; Parameters; Returns; Throws; updateMonitor; Parameters…",
+      "path": "docs/develop/sdks/client-synthetic/v5/syntheticmonitorsclient.md"
+    },
+    {
+      "name": "Synthetic: V5: syntheticNodesClient",
+      "description": "getNode; Parameters; Returns; Throws; getNodes; Parameters; Returns; Throws",
+      "path": "docs/develop/sdks/client-synthetic/v5/syntheticnodesclient.md"
+    },
+    {
+      "name": "Synthetic: V5: syntheticOnDemandMonitorExecutionsClient",
+      "description": "executeOnDemand; Parameters; Returns; Throws; rerunOnDemandExecution; Parameters; Returns; Throws",
+      "path": "docs/develop/sdks/client-synthetic/v5/syntheticondemandmonitorexecutionsclient.md"
+    },
+    {
+      "name": "Synthetic: V5: Types",
+      "description": "AuthenticationDto; BaseWaitConditionDto; BrowserMonitorConfigurationDto; BrowserMonitorPropertyDto; BrowserMonitorRequest; BrowserMonitorResponse; BrowserMonitorStepDto; BrowserPermissionsDto…",
+      "path": "docs/develop/sdks/client-synthetic/v5/types.md"
+    },
+    {
+      "name": "Synthetic: V5: Enums",
+      "description": "~~AuthenticationDtoInputType~~; Enum keys; ~~AuthenticationDtoType~~; Enum keys; ~~BaseWaitConditionDtoType~~; Enum keys; ~~BrowserMonitorRequestType~~; Enum keys; ~~BrowserMonitorResponseType~~; Enum…",
+      "path": "docs/develop/sdks/client-synthetic/v5/enums.md"
     },
     {
       "name": "Navigation",
