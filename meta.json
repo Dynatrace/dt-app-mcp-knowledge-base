@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/dynatrace/dt-app-mcp-knowledge-base/main/schemas/meta.schema.json",
-  "generatedAt": "2026-12-19T03:23:33.486Z",
+  "generatedAt": "2026-12-22T03:24:26.591Z",
   "sources": [
     {
       "url": "https://developer.dynatrace.com/blog.md",
@@ -19247,8 +19247,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/help.md",
-      "downloadHash": "297aecdd6e6186c37deb6123185886a1b161583b0e7299039730208e724abb58",
-      "downloadedAt": "2026-12-02T03:33:28.127Z",
+      "downloadHash": "c6164febe5d847935aeaeadd0873e81fc4590f2140c93db39b7297428ac7e5c9",
+      "downloadedAt": "2026-12-22T03:24:26.591Z",
       "chunkPaths": ["docs/help/ask-questions.md", "docs/help/keep-learning.md"]
     },
     {
@@ -19437,8 +19437,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/quickstart/tutorial/next-steps.md",
-      "downloadHash": "8d2645a461450085083ae79de7d4fd37e389ab064e28c66e3bac2576116450f7",
-      "downloadedAt": "2026-12-02T03:33:28.127Z",
+      "downloadHash": "39a8d9769e810d090e754c403161d297bc6ae07f90beffa118875c45633c0db4",
+      "downloadedAt": "2026-12-22T03:24:26.591Z",
       "chunkPaths": [
         "docs/quickstart/tutorial/next-steps/index.md",
         "docs/quickstart/tutorial/next-steps/build-different-types-of-apps.md",
