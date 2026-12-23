@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/dynatrace/dt-app-mcp-knowledge-base/main/schemas/meta.schema.json",
-  "generatedAt": "2026-12-22T03:24:26.591Z",
+  "generatedAt": "2026-12-23T03:24:45.845Z",
   "sources": [
     {
       "url": "https://developer.dynatrace.com/blog.md",
@@ -234,12 +234,6 @@
     },
     {
       "url": "https://developer.dynatrace.com/blog/tags/design.md",
-      "downloadHash": "0000000000000000000000000000000000000000000000000000000000000000",
-      "downloadedAt": "1970-01-01T00:00:00.000Z",
-      "chunkPaths": []
-    },
-    {
-      "url": "https://developer.dynatrace.com/blog/tags/dev-newsletter.md",
       "downloadHash": "0000000000000000000000000000000000000000000000000000000000000000",
       "downloadedAt": "1970-01-01T00:00:00.000Z",
       "chunkPaths": []
@@ -8940,8 +8934,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/design/strato-versioning.md",
-      "downloadHash": "c25de7ef9f8b1fc4446468b76a9d5ec29985b45d4d7de4ecfaba3482534b1762",
-      "downloadedAt": "2026-12-02T03:33:28.127Z",
+      "downloadHash": "2ad560e8cf8f480ff193869a2700c0fa0630086e3c1d88d1557219d20c46ad24",
+      "downloadedAt": "2026-12-23T03:24:45.845Z",
       "chunkPaths": [
         "docs/design/strato-versioning/index.md",
         "docs/design/strato-versioning/versioning.md",
@@ -8957,23 +8951,58 @@
     },
     {
       "url": "https://developer.dynatrace.com/develop.md",
-      "downloadHash": "5b8c54b39f5e1ac018c1530fb102f778c05c7d154b20f275d2854697850daea3",
-      "downloadedAt": "2026-12-02T03:33:28.127Z",
+      "downloadHash": "3bcfb69b5c89f74fd7dd25ad575487d7c3e956b26f23a106e2804e826d32faea",
+      "downloadedAt": "2026-12-23T03:24:45.845Z",
       "chunkPaths": ["docs/develop/index.md"]
     },
     {
-      "url": "https://developer.dynatrace.com/develop/extensions.md",
-      "downloadHash": "c7e52d23005e1a70094ef46bc2df5ee77b523a0feb251ced23bace2b411fde67",
-      "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": ["docs/develop/extensions/index.md"]
+      "url": "https://developer.dynatrace.com/develop/app-toolkit.md",
+      "downloadHash": "e6bb3ac6fda7a4250590b3392b8fa194be42712ca41fe2c32dc8100b237624ae",
+      "downloadedAt": "2026-12-23T03:24:45.845Z",
+      "chunkPaths": [
+        "docs/develop/app-toolkit/index.md",
+        "docs/develop/app-toolkit/where-to-start.md",
+        "docs/develop/app-toolkit/explore-the-app-toolkit.md"
+      ]
     },
     {
-      "url": "https://developer.dynatrace.com/develop/extensions/about-extensions-v2.md",
-      "downloadHash": "977900e0fb4393c77bc5d5220fd621f1a77d3aa9f8c1982dcad4edc5fcb7a38c",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "url": "https://developer.dynatrace.com/develop/app-toolkit/dt-app-cli.md",
+      "downloadHash": "7b9e1341cb72aa7a2ef9e417ffd983844db2cd75043b49e32eeb0fa47af19629",
+      "downloadedAt": "2026-12-23T03:24:45.845Z",
       "chunkPaths": [
-        "docs/develop/extensions/about-extensions-v2/index.md",
-        "docs/develop/extensions/about-extensions-v2/troubleshooting.md"
+        "docs/develop/app-toolkit/dt-app-cli/index.md",
+        "docs/develop/app-toolkit/dt-app-cli/dt-app-cli-requirements.md",
+        "docs/develop/app-toolkit/dt-app-cli/get-started.md",
+        "docs/develop/app-toolkit/dt-app-cli/good-to-know.md"
+      ]
+    },
+    {
+      "url": "https://developer.dynatrace.com/develop/app-toolkit/dt-app-cli/dt-app-commands.md",
+      "downloadHash": "e62d518dfd4772b69dd65b0cb2a40c625be17b590257d921c4ed08df97495a8f",
+      "downloadedAt": "2026-12-23T03:24:45.845Z",
+      "chunkPaths": [
+        "docs/develop/app-toolkit/dt-app-cli/dt-app-commands/dt-app-cli-reference.md"
+      ]
+    },
+    {
+      "url": "https://developer.dynatrace.com/develop/app-toolkit/dynatrace-apps-vscode-extension.md",
+      "downloadHash": "d22aee4550eb5ddc7c38e44f74835e07aa23a06ce9eeed9ff88777ce75ab21f7",
+      "downloadedAt": "2026-12-23T03:24:45.845Z",
+      "chunkPaths": [
+        "docs/develop/app-toolkit/dynatrace-apps-vscode-extension/index.md",
+        "docs/develop/app-toolkit/dynatrace-apps-vscode-extension/requirements.md",
+        "docs/develop/app-toolkit/dynatrace-apps-vscode-extension/installation.md",
+        "docs/develop/app-toolkit/dynatrace-apps-vscode-extension/build-an-app-with-the-app-toolkit.md",
+        "docs/develop/app-toolkit/dynatrace-apps-vscode-extension/query-data-from-within-the-extension.md"
+      ]
+    },
+    {
+      "url": "https://developer.dynatrace.com/develop/extensions.md",
+      "downloadHash": "9889c39ece4d1d739441d3b294d32d16d7a1bc9721d4fc0e5ea85db9ae17a98e",
+      "downloadedAt": "2026-12-23T03:24:45.845Z",
+      "chunkPaths": [
+        "docs/develop/extensions/index.md",
+        "docs/develop/extensions/troubleshooting.md"
       ]
     },
     {
@@ -9218,8 +9247,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/develop/guides/code-optimization/lazy-loading.md",
-      "downloadHash": "e3aaa2a4ae1c4f5269e1b5fa04678124be45943fdec2e5e1d83ff80844c778d0",
-      "downloadedAt": "2026-12-02T03:33:28.127Z",
+      "downloadHash": "404e44615f65b61778d1baf3991b58ec2659876007773670460e92d98f92fa85",
+      "downloadedAt": "2026-12-23T03:24:45.845Z",
       "chunkPaths": [
         "docs/develop/guides/code-optimization/lazy-loading/index.md",
         "docs/develop/guides/code-optimization/lazy-loading/how-it-works.md",
@@ -9306,8 +9335,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/develop/guides/data/ingest-data.md",
-      "downloadHash": "6c1743564e810d9430aa4cf689531be7d6ff6c2210bc0a1c5afb8224a03bedc4",
-      "downloadedAt": "2026-12-02T03:33:28.127Z",
+      "downloadHash": "abecf641d4346781a807e73c559521381a81163a7106abb3c43332a345c29d8b",
+      "downloadedAt": "2026-12-23T03:24:45.845Z",
       "chunkPaths": [
         "docs/develop/guides/data/ingest-data/index.md",
         "docs/develop/guides/data/ingest-data/metrics.md",
@@ -19265,8 +19294,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/plan/about-appengine.md",
-      "downloadHash": "e2377b33a2d70c98caf328405abca7e0129e59a579796e16f4cdcb08d6636394",
-      "downloadedAt": "2026-12-02T03:33:28.127Z",
+      "downloadHash": "e690cdec87d92a4c70dbb611c53f96671f78e1bd5acfa72f4c5c1da7253909e7",
+      "downloadedAt": "2026-12-23T03:24:45.845Z",
       "chunkPaths": [
         "docs/plan/about-appengine/index.md",
         "docs/plan/about-appengine/why-appengine.md",
@@ -19275,8 +19304,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/plan/appshell.md",
-      "downloadHash": "afe68a91609082dd3f99a0e9ee5ac71c9ea67a62b9348d90118802bc76c02049",
-      "downloadedAt": "2026-12-02T03:33:28.127Z",
+      "downloadHash": "4764386ba581f0b13ddebfd758250d096c05610640edce8d59c5e7d485503da2",
+      "downloadedAt": "2026-12-23T03:24:45.845Z",
       "chunkPaths": [
         "docs/plan/appshell/index.md",
         "docs/plan/appshell/local-development.md",
@@ -19291,9 +19320,9 @@
     },
     {
       "url": "https://developer.dynatrace.com/quickstart.md",
-      "downloadHash": "6e7f6e1cb8cb463d00779a06a25b218fb2d96be34c7c34c2b058423780f30bb1",
-      "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": ["docs/quickstart/index.md", "docs/quickstart/tools.md"]
+      "downloadHash": "731779b9f1dd581d2bac54950d24035f56be657fc731128ceb3586aa6fc7f6f3",
+      "downloadedAt": "2026-12-23T03:24:45.845Z",
+      "chunkPaths": ["docs/quickstart/index.md"]
     },
     {
       "url": "https://developer.dynatrace.com/quickstart/app-development-with-ai.md",
@@ -19306,28 +19335,6 @@
         "docs/quickstart/app-development-with-ai/available-tools.md",
         "docs/quickstart/app-development-with-ai/start-vibe-coding.md",
         "docs/quickstart/app-development-with-ai/keep-learning.md"
-      ]
-    },
-    {
-      "url": "https://developer.dynatrace.com/quickstart/app-toolkit.md",
-      "downloadHash": "cbf53d28cce6b298f75610ba12166468cf3dfca9a4b2710eb127b65a022031aa",
-      "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/quickstart/app-toolkit/getting-started.md",
-        "docs/quickstart/app-toolkit/app-toolkit-requirements.md",
-        "docs/quickstart/app-toolkit/additional-information.md"
-      ]
-    },
-    {
-      "url": "https://developer.dynatrace.com/quickstart/dynatrace-apps-vscode-extension.md",
-      "downloadHash": "154bcab231d2c61a81bcb1fa7ad9c70eeab9a344d6b0dbf500fc991e4e168469",
-      "downloadedAt": "2026-12-02T03:33:28.127Z",
-      "chunkPaths": [
-        "docs/quickstart/dynatrace-apps-vscode-extension/index.md",
-        "docs/quickstart/dynatrace-apps-vscode-extension/requirements.md",
-        "docs/quickstart/dynatrace-apps-vscode-extension/installation.md",
-        "docs/quickstart/dynatrace-apps-vscode-extension/build-an-app-with-the-app-toolkit.md",
-        "docs/quickstart/dynatrace-apps-vscode-extension/query-data-from-within-the-extension.md"
       ]
     },
     {
@@ -19385,8 +19392,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/quickstart/tutorial/access-dynatrace-data.md",
-      "downloadHash": "203f13595c380c4c4ef475c153c411ab092ec19717fe14f919c5de3f5a390612",
-      "downloadedAt": "2026-12-02T03:33:28.127Z",
+      "downloadHash": "2e4576d100b765b1bfaa153fe775434d19f614a48bb8c7d69b193b4bd8c81ef8",
+      "downloadedAt": "2026-12-23T03:24:45.845Z",
       "chunkPaths": [
         "docs/quickstart/tutorial/access-dynatrace-data/index.md",
         "docs/quickstart/tutorial/access-dynatrace-data/1-create-our-first-component.md",
@@ -19395,8 +19402,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/quickstart/tutorial/access-external-data.md",
-      "downloadHash": "22be72d1eeb4fc11fd1b1eea35ca6804412f34b80aebacb78fa63112c346f96d",
-      "downloadedAt": "2026-12-02T03:33:28.127Z",
+      "downloadHash": "1d9837d7d31f6771b7c984c6fdf35694985292f11c0f6087c5f8311f28bbb52e",
+      "downloadedAt": "2026-12-23T03:24:45.845Z",
       "chunkPaths": [
         "docs/quickstart/tutorial/access-external-data/index.md",
         "docs/quickstart/tutorial/access-external-data/1-create-app-function.md",
@@ -19406,8 +19413,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/quickstart/tutorial/create-new-dynatrace-app.md",
-      "downloadHash": "7673262ac6a750f451dca1e8012f393fc4bae1bc9bc21261e70796c8c1754221",
-      "downloadedAt": "2026-12-02T03:33:28.127Z",
+      "downloadHash": "97ef83d7baef777bd2892a88b3b6183ef4b00b8648f30e11441654eaa94fc9d7",
+      "downloadedAt": "2026-12-23T03:24:45.845Z",
       "chunkPaths": [
         "docs/quickstart/tutorial/create-new-dynatrace-app/index.md",
         "docs/quickstart/tutorial/create-new-dynatrace-app/1-set-up-our-development-environment.md",
@@ -19437,8 +19444,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/quickstart/tutorial/next-steps.md",
-      "downloadHash": "39a8d9769e810d090e754c403161d297bc6ae07f90beffa118875c45633c0db4",
-      "downloadedAt": "2026-12-22T03:24:26.591Z",
+      "downloadHash": "ff5aefd28372a4fcb4d6ebd33b3c865d51006481acaf7aaee6cc5965aad3d187",
+      "downloadedAt": "2026-12-23T03:24:45.845Z",
       "chunkPaths": [
         "docs/quickstart/tutorial/next-steps/index.md",
         "docs/quickstart/tutorial/next-steps/build-different-types-of-apps.md",

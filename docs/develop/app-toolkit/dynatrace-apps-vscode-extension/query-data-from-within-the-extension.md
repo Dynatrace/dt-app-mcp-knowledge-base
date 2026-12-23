@@ -4,7 +4,7 @@
 
 The [Dynatrace Query Language (DQL)](https://docs.dynatrace.com/docs/shortlink/dql-dynatrace-query-language-hub) is a powerful tool to explore, filter, and aggregate data stored in Dynatrace. To query data from within the IDE, you need to create and open a file with a **.dql** postfix (**logQuery.dql**) and insert your query. Below, you can see an example DQL statement that shows the first 100 log entries:
 
-```dql
+```dql untestable
 fetch logs
 | limit 100
 ```
@@ -15,7 +15,7 @@ When you start typing, the auto-completion will suggest available [DQL commands]
 
 You can also create multiple queries to trigger them individually or use them within TypeScript, as in the example below. To do so, you need to add a name for each of them:
 
-```text
+```dql untestable
 @name("GetLogs")
 fetch logs
 | limit 100
@@ -38,7 +38,7 @@ Typically, parameters are handled as strings and incorporated into the DQL query
 
 #### Number
 
-```text
+```dql untestable
 @name('getLogsWithLimit')
 @param('number', '100')
 fetch logs
@@ -47,7 +47,7 @@ fetch logs
 
 #### String
 
-```text
+```dql untestable
 @name('getLogsForIP')
 @param('ip', '192.168.0.1:3300')
 fetch logs
@@ -56,7 +56,7 @@ fetch logs
 
 #### String array
 
-```text
+```dql untestable
 @name('getLogsPGs')
 @param('processGroupsArray', '"PROCESS_GROUP_INSTANCE-88ABDA243011B3E4", "PROCESS_GROUP_INSTANCE-60F7BE8EE694B067"')
 fetch logs
@@ -66,7 +66,7 @@ fetch logs
 
 #### Number array
 
-```text
+```dql untestable
 @name('numberArray')
 @param('numberFilterArr', '4,5,6,7')
 data record(val = 2),
@@ -77,6 +77,6 @@ data record(val = 2),
 ```
 
 :::note Permissions
-The extension has all permissions to query DQL data, so the preview function returns data immediately. When you use the generated typescript function for this query, include the query scope in your [**app.config.json**](https://developer.dynatrace.com/quickstart/app-toolkit.md#configuration).
+The extension has all permissions to query DQL data, so the preview function returns data immediately. When you use the generated TypeScript function for this query, include the query scope in your [**app.config.json**](https://developer.dynatrace.com/develop/app-toolkit/dt-app-cli.md#configuration).
 It requires either the `storage:events:read` or `storage:logs:read` permission.
 :::

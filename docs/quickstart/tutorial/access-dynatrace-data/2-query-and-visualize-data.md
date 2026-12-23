@@ -4,7 +4,7 @@ Now, we can query and display the CPU information in the `HostList` component.
 
 ### 1. Set the permissions
 
-First, set the permissions in the [app config file](https://developer.dynatrace.com/contents/docs/quickstart/app-toolkit/index.mdx/#configuration) that the app needs to work. In this case, the app requires access to metrics and entities. Add the necessary permissions in the `app.config.json` file as follows:
+First, set the permissions in the [app config file](https://developer.dynatrace.com/contents/docs/develop/app-toolkit/dt-app-cli/index.mdx/#configuration) that the app needs to work. In this case, the app requires access to metrics and entities. Add the necessary permissions in the `app.config.json` file as follows:
 
 ```json testable-app-config-json
 {

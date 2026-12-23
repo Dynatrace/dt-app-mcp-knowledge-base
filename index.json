@@ -24197,19 +24197,79 @@
       "path": "docs/develop/index.md"
     },
     {
+      "name": "App Toolkit",
+      "description": "The Dynatrace App Toolkit is the suite of tools for building Dynatrace apps. It encompasses everything we ship to help you create, develop, and deploy apps, from your first scaffold to an app running…",
+      "path": "docs/develop/app-toolkit/index.md"
+    },
+    {
+      "name": "App Toolkit: Where to start",
+      "description": "New to Dynatrace apps? Build an app in minutes with First app in 5 minutes.; Prefer the terminal? Start with the dt-app CLI.; Prefer your IDE? Install the VS Code and Cursor extension.; Building with…",
+      "path": "docs/develop/app-toolkit/where-to-start.md"
+    },
+    {
+      "name": "App Toolkit: Explore the App Toolkit",
+      "description": "dt-app CLI: Use this powerful CLI toolkit to streamline your development workflow and create, develop, and deploy apps in Dynatrace.; Dynatrace Apps extension for VS Code and Cursor: Use the Dynatrace…",
+      "path": "docs/develop/app-toolkit/explore-the-app-toolkit.md"
+    },
+    {
+      "name": "dt-app CLI",
+      "description": "The dt-app CLI is the command-line interface for building apps in Dynatrace. It covers the whole app lifecycle, from the first scaffold to a deployed app in your Dynatrace environment, so you can…",
+      "path": "docs/develop/app-toolkit/dt-app-cli/index.md"
+    },
+    {
+      "name": "dt-app CLI: dt-app CLI requirements",
+      "description": "To use the dt-app CLI, ensure your environment meets the following prerequisites.",
+      "path": "docs/develop/app-toolkit/dt-app-cli/dt-app-cli-requirements.md"
+    },
+    {
+      "name": "dt-app CLI: Get started",
+      "description": "Once you meet the requirements, you can go from an empty folder to a deployed app with three commands. Run them from your terminal, without the need of a global installation.",
+      "path": "docs/develop/app-toolkit/dt-app-cli/get-started.md"
+    },
+    {
+      "name": "dt-app CLI: Good to know",
+      "description": "Keep these in mind as you set up your application. Knowing about them early will save you debugging time later.",
+      "path": "docs/develop/app-toolkit/dt-app-cli/good-to-know.md"
+    },
+    {
+      "name": "dt-app CLI reference",
+      "description": "Look up the commands, options, and arguments of the Dynatrace App Toolkit CLI to create, develop, build, and deploy your apps.",
+      "path": "docs/develop/app-toolkit/dt-app-cli/dt-app-commands/dt-app-cli-reference.md"
+    },
+    {
+      "name": "Dynatrace Apps extension for VS Code and Cursor",
+      "description": "Build smarter and faster for the Dynatrace platform with the Dynatrace Apps extension, which helps you create, test, and debug apps for the Dynatrace platform directly in your favorite IDE.",
+      "path": "docs/develop/app-toolkit/dynatrace-apps-vscode-extension/index.md"
+    },
+    {
+      "name": "Dynatrace Apps extension for VS Code and Cursor: Requirements",
+      "description": "Before you start, be sure you meet the following requirements to use the Dynatrace Apps extension in Visual Studio Code or Cursor",
+      "path": "docs/develop/app-toolkit/dynatrace-apps-vscode-extension/requirements.md"
+    },
+    {
+      "name": "Dynatrace Apps extension for VS Code and Cursor: Installation",
+      "description": "You can install the Dynatrace Apps extension for Visual Studio Code from the Microsoft Visual Studio Code Marketplace or directly from the extensions tab inside VS Code.",
+      "path": "docs/develop/app-toolkit/dynatrace-apps-vscode-extension/installation.md"
+    },
+    {
+      "name": "Dynatrace Apps extension for VS Code and Cursor: Build an app with the App Toolkit",
+      "description": "The extension wraps essential functionality from the App Toolkit, such as configuring or starting the server, building and deploying apps, or generating app functions.",
+      "path": "docs/develop/app-toolkit/dynatrace-apps-vscode-extension/build-an-app-with-the-app-toolkit.md"
+    },
+    {
+      "name": "Dynatrace Apps extension for VS Code and Cursor: Query data from within the extension",
+      "description": "Write queries; Call dynamic queries from within your app; Parameter data types; Number; String; String array; Number array",
+      "path": "docs/develop/app-toolkit/dynatrace-apps-vscode-extension/query-data-from-within-the-extension.md"
+    },
+    {
       "name": "Extensions",
-      "description": "About extensions: Introduction to ingesting data into Dynatrace with Extensions; Add-on for VS Code: Introduction to the Dynatrace Extensions add-on for VS Code",
+      "description": "Get your data into Dynatrace with Extensions 2.0.",
       "path": "docs/develop/extensions/index.md"
     },
     {
-      "name": "About extensions",
-      "description": "Get your data into Dynatrace with Extensions 2.0.",
-      "path": "docs/develop/extensions/about-extensions-v2/index.md"
-    },
-    {
-      "name": "About extensions: Troubleshooting",
+      "name": "Extensions: Troubleshooting",
       "description": "See the troubleshooting articles available in Dynatrace Community.",
-      "path": "docs/develop/extensions/about-extensions-v2/troubleshooting.md"
+      "path": "docs/develop/extensions/troubleshooting.md"
     },
     {
       "name": "Add-on for VS Code",
@@ -68017,11 +68077,6 @@
       "path": "docs/quickstart/index.md"
     },
     {
-      "name": "Get started: Tools",
-      "description": "App toolkit: A powerful CLI toolkit for creating, developing, and deploying Dynatrace Apps. Streamline your development workflow.; Dynatrace Apps extension for VS Code and Cursor: Install the…",
-      "path": "docs/quickstart/tools.md"
-    },
-    {
       "name": "Build apps with AI",
       "description": "Build Dynatrace apps faster with an AI assistant that knows the platform. The Dynatrace App Development MCP (Model Context Protocol) server gives your AI assistant live access to Strato components…",
       "path": "docs/quickstart/app-development-with-ai/index.md"
@@ -68050,46 +68105,6 @@
       "name": "Build apps with AI: Keep learning",
       "description": "To see a hands-on example, using AI coding agents, that turns Dynatrace data into a domain-specific application for detecting suspicious trades, check out this video",
       "path": "docs/quickstart/app-development-with-ai/keep-learning.md"
-    },
-    {
-      "name": "App toolkit: Getting started",
-      "description": "Build apps with AI: Connect your AI assistant to Dynatrace app development resources and prompt your way to a working app.",
-      "path": "docs/quickstart/app-toolkit/getting-started.md"
-    },
-    {
-      "name": "App toolkit: App Toolkit requirements",
-      "description": "To use the App Toolkit, ensure your environment meets the following prerequisites",
-      "path": "docs/quickstart/app-toolkit/app-toolkit-requirements.md"
-    },
-    {
-      "name": "App toolkit: Additional information",
-      "description": "Supported file types; Logs; Migrating from v0.x to v1.x",
-      "path": "docs/quickstart/app-toolkit/additional-information.md"
-    },
-    {
-      "name": "Dynatrace Apps extension for VS Code and Cursor",
-      "description": "Build smarter and faster for the Dynatrace platform: The Dynatrace Apps extension for Visual Studio Code and Cursor helps developers create, test, and debug apps for the Dynatrace platform directly in…",
-      "path": "docs/quickstart/dynatrace-apps-vscode-extension/index.md"
-    },
-    {
-      "name": "Dynatrace Apps extension for VS Code and Cursor: Requirements",
-      "description": "Before you start, be sure you meet the following requirements to use the Dynatrace Apps extension in Visual Studio Code or Cursor",
-      "path": "docs/quickstart/dynatrace-apps-vscode-extension/requirements.md"
-    },
-    {
-      "name": "Dynatrace Apps extension for VS Code and Cursor: Installation",
-      "description": "You can install the Dynatrace Apps extension for Visual Studio Code from the Microsoft Visual Studio Code Marketplace or directly from the extensions tab inside your VS Code IDE.",
-      "path": "docs/quickstart/dynatrace-apps-vscode-extension/installation.md"
-    },
-    {
-      "name": "Dynatrace Apps extension for VS Code and Cursor: Build an app with the App Toolkit",
-      "description": "The extension wraps essential functionality from the App Toolkit, such as configuring or starting the server, building and deploying apps, or generating app functions.",
-      "path": "docs/quickstart/dynatrace-apps-vscode-extension/build-an-app-with-the-app-toolkit.md"
-    },
-    {
-      "name": "Dynatrace Apps extension for VS Code and Cursor: Query data from within the extension",
-      "description": "Write queries; Call dynamic queries from within your app; Parameter data types; Number; String; String array; Number array",
-      "path": "docs/quickstart/dynatrace-apps-vscode-extension/query-data-from-within-the-extension.md"
     },
     {
       "name": "First app in 5 minutes: Build a basic Dynatrace App in only 5 minutes",
