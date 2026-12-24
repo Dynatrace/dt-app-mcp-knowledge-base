@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/dynatrace/dt-app-mcp-knowledge-base/main/schemas/meta.schema.json",
-  "generatedAt": "2026-12-23T03:24:45.845Z",
+  "generatedAt": "2026-12-24T03:25:06.237Z",
   "sources": [
     {
       "url": "https://developer.dynatrace.com/blog.md",
@@ -1633,10 +1633,11 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-app-settings-v2.md",
-      "downloadHash": "c5947069e778d79a7fa9d8ed8d44a2a7840da759d5be9c498945b621406ce29e",
-      "downloadedAt": "2026-12-17T03:22:32.231Z",
+      "downloadHash": "88dafe4d3934d88091599f1a5539b4a3c5a38aae427063c3cb3c657c8642a5a2",
+      "downloadedAt": "2026-12-24T03:25:06.237Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-app-settings-v2/index.md",
+        "docs/changelogs/sdks/client-app-settings-v2/1-4-0-2026-12-22-140.md",
         "docs/changelogs/sdks/client-app-settings-v2/1-3-4-2026-12-14-134.md",
         "docs/changelogs/sdks/client-app-settings-v2/1-3-3-2026-11-16-133.md",
         "docs/changelogs/sdks/client-app-settings-v2/1-3-2-2026-10-20-132.md",
@@ -1715,8 +1716,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-automation.md",
-      "downloadHash": "750850287b2a03ae6798a852550b569ba7e9fb7a103f36c44ba2b355fb109db4",
-      "downloadedAt": "2026-12-17T03:22:32.231Z",
+      "downloadHash": "d7aa48452c7f0eeeb97f3cb532da27857088115dd98cd887a49c5a5b15ef4e16",
+      "downloadedAt": "2026-12-24T03:25:06.237Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-automation/index.md",
         "docs/changelogs/sdks/client-automation/minor-changes.md"
@@ -2381,10 +2382,11 @@
     },
     {
       "url": "https://developer.dynatrace.com/changelogs/sdks/client-settings.md",
-      "downloadHash": "693e6725dcc2adf6947fd5bad4e4ba68c9b51a4b606cf751282742bc45947d05",
-      "downloadedAt": "2026-12-17T03:22:32.231Z",
+      "downloadHash": "966ed66710871a3610f5adfdc6ab61d65764ee660258aa8e117ec03c5f2b1e0b",
+      "downloadedAt": "2026-12-24T03:25:06.237Z",
       "chunkPaths": [
         "docs/changelogs/sdks/client-settings/index.md",
+        "docs/changelogs/sdks/client-settings/2-3-0-2026-12-22-230.md",
         "docs/changelogs/sdks/client-settings/2-2-1-2026-12-14-221.md",
         "docs/changelogs/sdks/client-settings/2-2-0-2026-11-18-220.md",
         "docs/changelogs/sdks/client-settings/2-1-0-2026-11-03-210.md",
@@ -8986,8 +8988,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/develop/app-toolkit/dynatrace-apps-vscode-extension.md",
-      "downloadHash": "d22aee4550eb5ddc7c38e44f74835e07aa23a06ce9eeed9ff88777ce75ab21f7",
-      "downloadedAt": "2026-12-23T03:24:45.845Z",
+      "downloadHash": "6e68111aeefb3c917903bf108c835b4f803508976f610b74c45eef3fed9540bc",
+      "downloadedAt": "2026-12-24T03:25:06.237Z",
       "chunkPaths": [
         "docs/develop/app-toolkit/dynatrace-apps-vscode-extension/index.md",
         "docs/develop/app-toolkit/dynatrace-apps-vscode-extension/requirements.md",
@@ -10298,11 +10300,13 @@
     },
     {
       "url": "https://developer.dynatrace.com/develop/sdks/client-app-engine-registry.md",
-      "downloadHash": "522f6357024d20ab1dcb20fce8240fc3958461a8469e52884414fc9c07effee9",
-      "downloadedAt": "2026-11-12T12:26:38.649Z",
+      "downloadHash": "f4980dd0525a4a2f7e681388285006bb9211fc40dbaef200a1732e2fc78b777a",
+      "downloadedAt": "2026-12-24T03:25:06.237Z",
       "chunkPaths": [
         "docs/develop/sdks/client-app-engine-registry/index.md",
+        "docs/develop/sdks/client-app-engine-registry/appengineregistryactionsclient.md",
         "docs/develop/sdks/client-app-engine-registry/appengineregistryappsclient.md",
+        "docs/develop/sdks/client-app-engine-registry/appengineregistrydefaultcspclient.md",
         "docs/develop/sdks/client-app-engine-registry/appengineregistryschemamanifestclient.md",
         "docs/develop/sdks/client-app-engine-registry/types.md",
         "docs/develop/sdks/client-app-engine-registry/enums.md"
@@ -10435,8 +10439,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/develop/sdks/client-automation/v12.md",
-      "downloadHash": "bdc6bea3e4496856770e51adf073b5ee3746d85de0bbb00508e84e7a4c8d52ef",
-      "downloadedAt": "2026-12-10T03:31:57.975Z",
+      "downloadHash": "c37b01a7e2fdbdec558bc8b1046cb1e94fd6a19dcba286e0d230854819b934df",
+      "downloadedAt": "2026-12-24T03:25:06.237Z",
       "chunkPaths": [
         "docs/develop/sdks/client-automation/v12/index.md",
         "docs/develop/sdks/client-automation/v12/actionexecutionsclient.md",
@@ -18955,8 +18959,8 @@
     },
     {
       "url": "https://developer.dynatrace.com/develop/sdks/client-settings/v2.md",
-      "downloadHash": "9931d605bbf1f4292ee3ebd4ab736d67a5aba9e527ebb47fc76cb6d5c42334a2",
-      "downloadedAt": "2026-12-17T03:22:32.231Z",
+      "downloadHash": "5636efedf8b851d20738a535c7a959da3f4f2da5c9c6467cece9e6a0dbb327a0",
+      "downloadedAt": "2026-12-24T03:25:06.237Z",
       "chunkPaths": [
         "docs/develop/sdks/client-settings/v2/index.md",
         "docs/develop/sdks/client-settings/v2/settingshistoryclient.md",

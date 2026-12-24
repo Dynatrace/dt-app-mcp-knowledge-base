@@ -6252,6 +6252,11 @@
       "path": "docs/changelogs/sdks/client-app-settings-v2/index.md"
     },
     {
+      "name": "App settings v2 - changelog: 1.4.0 (2026-12-22) {#140}",
+      "description": "Minor changes",
+      "path": "docs/changelogs/sdks/client-app-settings-v2/1-4-0-2026-12-22-140.md"
+    },
+    {
       "name": "App settings v2 - changelog: 1.3.4 (2026-12-14) {#134}",
       "description": "Patch changes",
       "path": "docs/changelogs/sdks/client-app-settings-v2/1-3-4-2026-12-14-134.md"
@@ -9070,6 +9075,11 @@
       "name": "Settings - changelog",
       "description": "@dynatrace-sdk/client-settings",
       "path": "docs/changelogs/sdks/client-settings/index.md"
+    },
+    {
+      "name": "Settings - changelog: 2.3.0 (2026-12-22) {#230}",
+      "description": "Minor changes",
+      "path": "docs/changelogs/sdks/client-settings/2-3-0-2026-12-22-230.md"
     },
     {
       "name": "Settings - changelog: 2.2.1 (2026-12-14) {#221}",
@@ -26872,18 +26882,28 @@
       "path": "docs/develop/sdks/client-app-engine-registry/index.md"
     },
     {
+      "name": "AppEngine - registry: appEngineRegistryActionsClient",
+      "description": "getAppAction; Parameters; Returns; Throws; getAppActions; Parameters; Returns; Throws",
+      "path": "docs/develop/sdks/client-app-engine-registry/appengineregistryactionsclient.md"
+    },
+    {
       "name": "AppEngine - registry: appEngineRegistryAppsClient",
-      "description": "getApp; Parameters; Returns; Throws; getApps; Parameters; Returns; Throws; installApp; Parameters; Returns; Throws; searchActions; Parameters; Returns; Throws; uninstallApp; Parameters; Returns…",
+      "description": "getApp; Parameters; Returns; Throws; getApps; Parameters; Returns; Throws; installApp; Parameters; Returns; Throws; ~~searchActions~~; Parameters; Returns; Throws; uninstallApp; Parameters; Returns…",
       "path": "docs/develop/sdks/client-app-engine-registry/appengineregistryappsclient.md"
     },
     {
+      "name": "AppEngine - registry: appEngineRegistryDefaultCspClient",
+      "description": "getDefaultCspProperties; Returns; Throws",
+      "path": "docs/develop/sdks/client-app-engine-registry/appengineregistrydefaultcspclient.md"
+    },
+    {
       "name": "AppEngine - registry: appEngineRegistrySchemaManifestClient",
-      "description": "getAppManifestSchema; Returns; Throws; getDefaultCspProperties; Returns; Throws",
+      "description": "getAppManifestSchema; Returns; Throws",
       "path": "docs/develop/sdks/client-app-engine-registry/appengineregistryschemamanifestclient.md"
     },
     {
       "name": "AppEngine - registry: Types",
-      "description": "AppDefaultCsp; AppDefaultCspPolicyDirectives; AppIcon; AppInfo; AppInfoList; AppIsolatedUri; AppSignatureInfo; AppStub; ConstraintViolation; ConstraintViolationErrorCodeProperties; Error…",
+      "description": "ActionApp; ActionDefinition; ActionDetails; ActionList; ActionStub; AppDefaultCsp; AppDefaultCspPolicyDirectives; AppIcon; AppInfo; AppInfoList; AppIsolatedUri; AppManifest; AppManifestAction…",
       "path": "docs/develop/sdks/client-app-engine-registry/types.md"
     },
     {
@@ -27258,7 +27278,7 @@
     },
     {
       "name": "Automation: V12: eventTriggersClient",
-      "description": "~~previewFilter~~; Parameters; Returns; Throws",
+      "description": "~~previewFilter~~; Parameters; Returns; Throws; validateEventTrigger; Parameters; Returns; Throws",
       "path": "docs/develop/sdks/client-automation/v12/eventtriggersclient.md"
     },
     {

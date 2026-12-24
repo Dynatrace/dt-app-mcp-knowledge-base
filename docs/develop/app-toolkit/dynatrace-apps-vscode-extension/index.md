@@ -6,7 +6,7 @@ The Dynatrace Apps extension is available for **Visual Studio Code**, **Cursor**
 
 With the Dynatrace Apps extension, you can:
 
-- Configure, build, and deploy apps with the [App Toolkit](https://developer.dynatrace.com/develop/app-toolkit/dt-app-cli.md).
+- Configure, build, and deploy apps with the [`dt-app` CLI](https://developer.dynatrace.com/develop/app-toolkit/dt-app-cli.md).
 - Test your app on a local development server without redeploying.
 - Keep your Dynatrace dependencies up to date.
 - Generate and test app functions.

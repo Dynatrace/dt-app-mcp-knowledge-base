@@ -42,7 +42,7 @@ The deployment status of the app's sub resource:
 
 - `FAILED`: The deployment of the app's sub resources failed.
 
-- `NO_RESOURCES`: The app bundle does not contain any sub resources of this type
+- `NO_RESOURCES`: The app bundle doesn't contain any sub resources of this type
 
 #### Enum keys
 

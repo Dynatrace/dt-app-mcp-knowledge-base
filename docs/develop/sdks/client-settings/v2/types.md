@@ -139,11 +139,12 @@ The request payload for a custom validation of a single property value.
 
 ### EffectivePermission
 
-| Name                  | Type                                    |
-| --------------------- | --------------------------------------- |
-| context               | [PermissionContext](#permissioncontext) |
-| granted (required)    | "true" \| "false" \| "condition"        |
-| permission (required) | string                                  |
+| Name                  | Type                                      | Description                                                                                   |
+| --------------------- | ----------------------------------------- | --------------------------------------------------------------------------------------------- |
+| context               | [PermissionContext](#permissioncontext)   |                                                                                               |
+| granted (required)    | "true" \| "false" \| "condition"          |                                                                                               |
+| grantedDtSpaces       | Array\<[GrantedDtSpace](#granteddtspace)> | The spaces in which the permission is granted. Only returned if requested via **add-fields**. |
+| permission (required) | string                                    |                                                                                               |
 
 ### EffectivePermissions
 
@@ -246,6 +247,16 @@ Error object for an incomplete response
 | Name             | Type            | Description             |
 | ---------------- | --------------- | ----------------------- |
 | error (required) | [Error](#error) | Standard error response |
+
+### GrantedDtSpace
+
+A space in which the requested permission is granted.
+
+| Name       | Type    | Description                                                                                 |
+| ---------- | ------- | ------------------------------------------------------------------------------------------- |
+| id         | string  | The ID of the space. Not set for the unassigned space.<br /><br />**Example:** `myspace`    |
+| name       | string  | The name of the space. Not set for the unassigned space.<br /><br />**Example:** `My Space` |
+| unassigned | boolean | `true` for the unassigned space, which contains everything that isn't assigned to a space.  |
 
 ### Identity
 
@@ -380,10 +391,11 @@ The additional modification details for this settings object.
 
 ### PermissionContext
 
-| Name                | Type   |
-| ------------------- | ------ |
-| schemaId (required) | string |
-| scope (required)    | string |
+| Name                | Type   | Description                                                                                                                                                 |
+| ------------------- | ------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| dtSpace             | string | The space to resolve the permission for. Only accepted for space-enabled schemas, and only if **scope** is `environment`.<br /><br />**Example:** `myspace` |
+| schemaId (required) | string |                                                                                                                                                             |
+| scope (required)    | string |                                                                                                                                                             |
 
 ### PermissionsList
 

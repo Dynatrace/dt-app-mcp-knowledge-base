@@ -1,5 +1,14 @@
 @dynatrace-sdk/client-automation
 
+## 12.1.0 (2026-12-23) \{#1210}
+
+### Minor changes
+
+- Add `EventTriggersClient.validateEventTrigger` to validate an event trigger configuration in a single call without saving it. It takes an `EventTriggerValidateRequest` and returns an `EventTriggerValidationResponse`.
+- Add the models `EventTriggerValidateRequest`, `EventTriggerValidationResponse`, `EventTriggerValidationErrorDetails`, `MatcherError`, `MatcherErrorField` (deprecated enum), `MatcherErrorPosition`, `MatcherLength` and `MatcherLengthSections`.
+- Add the optional `primaryFieldsTags` (new `PrimaryFieldsTags` type) and `primaryFieldsTagsMatch` (`'all' | 'any'`) properties to `DavisEventConfig` and `DavisProblemConfig`, to match Davis events and problems by primary Grail fields and tags.
+- Clarify in the docs for `customFilter` and `query` that only DQL matcher expressions are supported, not the full DQL feature set.
+
 ## 12.0.1 (2026-12-14) \{#1201}
 
 ### Patch changes

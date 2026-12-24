@@ -1,8 +1,8 @@
-The Registry is mainly responsible for
+The Registry is mainly responsible for:
 
-- installing / updating / storing apps
-- uninstalling / removing apps
-- getting apps
+- installing / updating apps
+- uninstalling apps
+- getting detailed app information
 
 ### Asynchronous behavior
 

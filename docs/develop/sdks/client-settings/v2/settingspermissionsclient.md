@@ -277,9 +277,10 @@ Get the effective settings permissions of the calling user in the environment
 
 #### Parameters
 
-| Name                   | Type                                    |
-| ---------------------- | --------------------------------------- |
-| config.body (required) | [ResolutionRequest](#resolutionrequest) |
+| Name                   | Type                                    | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| ---------------------- | --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| config.addFields       | string                                  | A list of fields to be included in the response. The provided set of fields extends the default set. Specify the required top-level fields, separated by commas (for example, **grantedDtSpaces**). Supported fields: **grantedDtSpaces**. **grantedDtSpaces** lists the spaces in which the permission is granted. It's only returned for space-enabled schemas and if the **scope** of the context is `environment`. If you set **dtSpace** in the context, the list has at most one entry. The unassigned space is represented as `{"unassigned": true}`. |
+| config.body (required) | [ResolutionRequest](#resolutionrequest) |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 
 #### Throws
 

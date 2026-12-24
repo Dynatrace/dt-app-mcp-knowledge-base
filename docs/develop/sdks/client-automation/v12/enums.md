@@ -212,6 +212,17 @@ Specifies when to trigger based on maintenance window status.
 
 `Always` | `Inside` | `Outside`
 
+### ~~MatcherErrorField~~
+
+> ⚠️ **Deprecated**
+> Use literal values.
+
+The input field holding the matcher text the finding belongs to.
+
+#### Enum keys
+
+`CustomFilter` | `Query`
+
 ### ~~Model~~
 
 > ⚠️ **Deprecated**

@@ -51,10 +51,11 @@ Permanently delete a workflow that is in the trash. Returns 404 if the workflow 
 
 #### Parameters
 
-| Name                 | Type    | Description                                                                                                                     |
-| -------------------- | ------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| config.adminAccess   | boolean | Allow access to all workflows/executions - additionally requires **automation:workflows:admin**<br /><br />**Default:** `false` |
-| config.id (required) | string  | A UUID string identifying this workflow.                                                                                        |
+| Name                            | Type    | Description                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ------------------------------- | ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| config.adminAccess              | boolean | Allow access to all workflows/executions - additionally requires **automation:workflows:admin**<br /><br />**Default:** `false`                                                                                                                                                                                                                                                                                                          |
+| config.id (required)            | string  | A UUID string identifying this workflow.                                                                                                                                                                                                                                                                                                                                                                                                 |
+| config.optimisticLockingVersion | string  | Token from `optimisticLockingVersion` of the last read of the workflow. If it differs from the current one, e.g. because someone else modified the workflow or its draft, nothing is changed and the request fails with status 409 and error code `optimisticLockingConflict`. The error details contain the sent value as `expectedVersion` and the current one as `currentVersion`. Without this parameter the write is unconditional. |
 
 #### Returns
 
@@ -88,11 +89,12 @@ Move the workflow to trash (`trash=true`) or permanently delete it (`trash=false
 
 #### Parameters
 
-| Name                 | Type    | Description                                                                                                                                                                   |
-| -------------------- | ------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| config.adminAccess   | boolean | Allow access to all workflows/executions - additionally requires **automation:workflows:admin**<br /><br />**Default:** `false`                                               |
-| config.id (required) | string  | A UUID string identifying this workflow.                                                                                                                                      |
-| config.trash         | boolean | When `true`, moves the workflow to trash instead of permanently deleting it. Trashed workflows are hidden from all list and detail endpoints.<br /><br />**Default:** `false` |
+| Name                            | Type    | Description                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ------------------------------- | ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| config.adminAccess              | boolean | Allow access to all workflows/executions - additionally requires **automation:workflows:admin**<br /><br />**Default:** `false`                                                                                                                                                                                                                                                                                                          |
+| config.id (required)            | string  | A UUID string identifying this workflow.                                                                                                                                                                                                                                                                                                                                                                                                 |
+| config.optimisticLockingVersion | string  | Token from `optimisticLockingVersion` of the last read of the workflow. If it differs from the current one, e.g. because someone else modified the workflow or its draft, nothing is changed and the request fails with status 409 and error code `optimisticLockingConflict`. The error details contain the sent value as `expectedVersion` and the current one as `currentVersion`. Without this parameter the write is unconditional. |
+| config.trash                    | boolean | When `true`, moves the workflow to trash instead of permanently deleting it. Trashed workflows are hidden from all list and detail endpoints.<br /><br />**Default:** `false`                                                                                                                                                                                                                                                            |
 
 #### Returns
 
@@ -126,10 +128,11 @@ Delete the workflow draft. If the workflow is undeployed, it will be deleted as 
 
 #### Parameters
 
-| Name                 | Type    | Description                                                                                                                     |
-| -------------------- | ------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| config.adminAccess   | boolean | Allow access to all workflows/executions - additionally requires **automation:workflows:admin**<br /><br />**Default:** `false` |
-| config.id (required) | string  |                                                                                                                                 |
+| Name                            | Type    | Description                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ------------------------------- | ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| config.adminAccess              | boolean | Allow access to all workflows/executions - additionally requires **automation:workflows:admin**<br /><br />**Default:** `false`                                                                                                                                                                                                                                                                                                          |
+| config.id (required)            | string  |                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| config.optimisticLockingVersion | string  | Token from `optimisticLockingVersion` of the last read of the workflow. If it differs from the current one, e.g. because someone else modified the workflow or its draft, nothing is changed and the request fails with status 409 and error code `optimisticLockingConflict`. The error details contain the sent value as `expectedVersion` and the current one as `currentVersion`. Without this parameter the write is unconditional. |
 
 #### Returns
 
@@ -166,10 +169,11 @@ the errors keyed by the invalid property, e.g. `{"title": ["This field is requir
 
 #### Parameters
 
-| Name                 | Type    | Description                                                                                                                     |
-| -------------------- | ------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| config.adminAccess   | boolean | Allow access to all workflows/executions - additionally requires **automation:workflows:admin**<br /><br />**Default:** `false` |
-| config.id (required) | string  |                                                                                                                                 |
+| Name                            | Type    | Description                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ------------------------------- | ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| config.adminAccess              | boolean | Allow access to all workflows/executions - additionally requires **automation:workflows:admin**<br /><br />**Default:** `false`                                                                                                                                                                                                                                                                                                          |
+| config.id (required)            | string  |                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| config.optimisticLockingVersion | string  | Token from `optimisticLockingVersion` of the last read of the workflow. If it differs from the current one, e.g. because someone else modified the workflow or its draft, nothing is changed and the request fails with status 409 and error code `optimisticLockingConflict`. The error details contain the sent value as `expectedVersion` and the current one as `currentVersion`. Without this parameter the write is unconditional. |
 
 #### Returns
 
@@ -629,7 +633,7 @@ const data = await workflowsClient.getWorkflowDraft({
 
 ### getWorkflowHistoryRecord
 
-**workflowsClient.getWorkflowHistoryRecord(config): Promise\<[Workflow](#workflow)>**
+**workflowsClient.getWorkflowHistoryRecord(config): Promise\<[WorkflowHistoryRecord](#workflowhistoryrecord)>**
 
 **Required scope:** automation:workflows:read
 
@@ -643,9 +647,9 @@ const data = await workflowsClient.getWorkflowDraft({
 
 #### Returns
 
-| Return type           | Status code | Description |
-| --------------------- | ----------- | ----------- |
-| [Workflow](#workflow) | 200         |             |
+| Return type                                     | Status code | Description |
+| ----------------------------------------------- | ----------- | ----------- |
+| [WorkflowHistoryRecord](#workflowhistoryrecord) | 200         |             |
 
 #### Throws
 
@@ -831,11 +835,12 @@ const data = await workflowsClient.getWorkflows();
 
 #### Parameters
 
-| Name                   | Type                              | Description                                                                                                                     |
-| ---------------------- | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| config.adminAccess     | boolean                           | Allow access to all workflows/executions - additionally requires **automation:workflows:admin**<br /><br />**Default:** `false` |
-| config.body (required) | [WorkflowUpdate](#workflowupdate) |                                                                                                                                 |
-| config.id (required)   | string                            | A UUID string identifying this workflow.                                                                                        |
+| Name                            | Type                              | Description                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ------------------------------- | --------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| config.adminAccess              | boolean                           | Allow access to all workflows/executions - additionally requires **automation:workflows:admin**<br /><br />**Default:** `false`                                                                                                                                                                                                                                                                                                          |
+| config.body (required)          | [WorkflowUpdate](#workflowupdate) |                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| config.id (required)            | string                            | A UUID string identifying this workflow.                                                                                                                                                                                                                                                                                                                                                                                                 |
+| config.optimisticLockingVersion | string                            | Token from `optimisticLockingVersion` of the last read of the workflow. If it differs from the current one, e.g. because someone else modified the workflow or its draft, nothing is changed and the request fails with status 409 and error code `optimisticLockingConflict`. The error details contain the sent value as `expectedVersion` and the current one as `currentVersion`. Without this parameter the write is unconditional. |
 
 #### Returns
 
@@ -868,10 +873,11 @@ const data = await workflowsClient.patchWorkflow({
 
 #### Parameters
 
-| Name                 | Type    | Description                                                                                                                     |
-| -------------------- | ------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| config.adminAccess   | boolean | Allow access to all workflows/executions - additionally requires **automation:workflows:admin**<br /><br />**Default:** `false` |
-| config.id (required) | string  | A UUID string identifying this workflow.                                                                                        |
+| Name                            | Type    | Description                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ------------------------------- | ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| config.adminAccess              | boolean | Allow access to all workflows/executions - additionally requires **automation:workflows:admin**<br /><br />**Default:** `false`                                                                                                                                                                                                                                                                                                          |
+| config.id (required)            | string  | A UUID string identifying this workflow.                                                                                                                                                                                                                                                                                                                                                                                                 |
+| config.optimisticLockingVersion | string  | Token from `optimisticLockingVersion` of the last read of the workflow. If it differs from the current one, e.g. because someone else modified the workflow or its draft, nothing is changed and the request fails with status 409 and error code `optimisticLockingConflict`. The error details contain the sent value as `expectedVersion` and the current one as `currentVersion`. Without this parameter the write is unconditional. |
 
 #### Returns
 
@@ -905,11 +911,12 @@ Restore a trashed workflow back to the active workflow list. When `isDeployed` i
 
 #### Parameters
 
-| Name                   | Type                                              | Description                                                                                                                     |
-| ---------------------- | ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| config.adminAccess     | boolean                                           | Allow access to all workflows/executions - additionally requires **automation:workflows:admin**<br /><br />**Default:** `false` |
-| config.body (required) | [RestoreTrashedWorkflow](#restoretrashedworkflow) |                                                                                                                                 |
-| config.id (required)   | string                                            | A UUID string identifying this workflow.                                                                                        |
+| Name                            | Type                                              | Description                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ------------------------------- | ------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| config.adminAccess              | boolean                                           | Allow access to all workflows/executions - additionally requires **automation:workflows:admin**<br /><br />**Default:** `false`                                                                                                                                                                                                                                                                                                          |
+| config.body (required)          | [RestoreTrashedWorkflow](#restoretrashedworkflow) |                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| config.id (required)            | string                                            | A UUID string identifying this workflow.                                                                                                                                                                                                                                                                                                                                                                                                 |
+| config.optimisticLockingVersion | string                                            | Token from `optimisticLockingVersion` of the last read of the workflow. If it differs from the current one, e.g. because someone else modified the workflow or its draft, nothing is changed and the request fails with status 409 and error code `optimisticLockingConflict`. The error details contain the sent value as `expectedVersion` and the current one as `currentVersion`. Without this parameter the write is unconditional. |
 
 #### Returns
 
@@ -936,7 +943,7 @@ const data = await workflowsClient.restoreTrashedWorkflow({
 
 ### restoreWorkflowHistoryRecord
 
-**workflowsClient.restoreWorkflowHistoryRecord(config): Promise\<void>**
+**workflowsClient.restoreWorkflowHistoryRecord(config): Promise\<[Workflow](#workflow)>**
 
 **Required scope:** automation:workflows:write
 
@@ -944,17 +951,18 @@ Restores the workflow to the specified history version which is deployed afterwa
 
 #### Parameters
 
-| Name                      | Type    | Description                                                                                                                     |
-| ------------------------- | ------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| config.adminAccess        | boolean | Allow access to all workflows/executions - additionally requires **automation:workflows:admin**<br /><br />**Default:** `false` |
-| config.id (required)      | string  | A UUID string identifying this workflow.                                                                                        |
-| config.version (required) | string  | Pattern: `^[\d]+$`                                                                                                              |
+| Name                            | Type    | Description                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ------------------------------- | ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| config.adminAccess              | boolean | Allow access to all workflows/executions - additionally requires **automation:workflows:admin**<br /><br />**Default:** `false`                                                                                                                                                                                                                                                                                                          |
+| config.id (required)            | string  | A UUID string identifying this workflow.                                                                                                                                                                                                                                                                                                                                                                                                 |
+| config.optimisticLockingVersion | string  | Token from `optimisticLockingVersion` of the last read of the workflow. If it differs from the current one, e.g. because someone else modified the workflow or its draft, nothing is changed and the request fails with status 409 and error code `optimisticLockingConflict`. The error details contain the sent value as `expectedVersion` and the current one as `currentVersion`. Without this parameter the write is unconditional. |
+| config.version (required)       | string  | Pattern: `^[\d]+$`                                                                                                                                                                                                                                                                                                                                                                                                                       |
 
 #### Returns
 
-| Return type | Status code | Description      |
-| ----------- | ----------- | ---------------- |
-| void        | 200         | No response body |
+| Return type           | Status code | Description |
+| --------------------- | ----------- | ----------- |
+| [Workflow](#workflow) | 200         |             |
 
 #### Throws
 
@@ -1065,11 +1073,12 @@ const data = await workflowsClient.runWorkflowDraft({
 
 #### Parameters
 
-| Name                   | Type                              | Description                                                                                                                     |
-| ---------------------- | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| config.adminAccess     | boolean                           | Allow access to all workflows/executions - additionally requires **automation:workflows:admin**<br /><br />**Default:** `false` |
-| config.body (required) | [WorkflowUpdate](#workflowupdate) |                                                                                                                                 |
-| config.id (required)   | string                            | A UUID string identifying this workflow.                                                                                        |
+| Name                            | Type                              | Description                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ------------------------------- | --------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| config.adminAccess              | boolean                           | Allow access to all workflows/executions - additionally requires **automation:workflows:admin**<br /><br />**Default:** `false`                                                                                                                                                                                                                                                                                                          |
+| config.body (required)          | [WorkflowUpdate](#workflowupdate) |                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| config.id (required)            | string                            | A UUID string identifying this workflow.                                                                                                                                                                                                                                                                                                                                                                                                 |
+| config.optimisticLockingVersion | string                            | Token from `optimisticLockingVersion` of the last read of the workflow. If it differs from the current one, e.g. because someone else modified the workflow or its draft, nothing is changed and the request fails with status 409 and error code `optimisticLockingConflict`. The error details contain the sent value as `expectedVersion` and the current one as `currentVersion`. Without this parameter the write is unconditional. |
 
 #### Returns
 
@@ -1110,11 +1119,12 @@ the errors keyed by the invalid property, e.g. `{"title": ["This field is requir
 
 #### Parameters
 
-| Name                   | Type                                          | Description                                                                                                                     |
-| ---------------------- | --------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| config.adminAccess     | boolean                                       | Allow access to all workflows/executions - additionally requires **automation:workflows:admin**<br /><br />**Default:** `false` |
-| config.body (required) | [WorkflowDraftRequest](#workflowdraftrequest) |                                                                                                                                 |
-| config.id (required)   | string                                        |                                                                                                                                 |
+| Name                            | Type                                          | Description                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ------------------------------- | --------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| config.adminAccess              | boolean                                       | Allow access to all workflows/executions - additionally requires **automation:workflows:admin**<br /><br />**Default:** `false`                                                                                                                                                                                                                                                                                                          |
+| config.body (required)          | [WorkflowDraftRequest](#workflowdraftrequest) |                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| config.id (required)            | string                                        |                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| config.optimisticLockingVersion | string                                        | Token from `optimisticLockingVersion` of the last read of the workflow. If it differs from the current one, e.g. because someone else modified the workflow or its draft, nothing is changed and the request fails with status 409 and error code `optimisticLockingConflict`. The error details contain the sent value as `expectedVersion` and the current one as `currentVersion`. Without this parameter the write is unconditional. |
 
 #### Returns
 
